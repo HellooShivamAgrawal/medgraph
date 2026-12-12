@@ -1,0 +1,25 @@
+{
+  "prompt": "This is a synthetic DDXPlus teaching exercise, not a real patient. Predict the one recorded dataset label and two alternatives in order. Choose from the numbered vocabulary. Use the stated observations, and any interview replies provided. Initial omissions are unknown. If a training-based shortlist is provided, it is only a suggestion and may be wrong. Return only JSON [first,second,third] as three different integer choice numbers. No prose.",
+  "arms": [
+    "note",
+    "fixed",
+    "adaptive",
+    "shortlist"
+  ],
+  "models": [
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-120b"
+  ],
+  "provider": "CoreWeave",
+  "dataset": "d74eb8a1326aab4bd4d1d8874d7f9bf5a62097df60a6ed5b9255e2cfd3088c46",
+  "promptHash": "20408c4d85d94416570bfaeb43de28a09cc7f2f3db0b89e0942eafe023843a9b",
+  "temperature": 0,
+  "maxTokens": 420,
+  "reasoning": "low",
+  "sources": {
+    "diagnostic_study.py": "5ff4a4227ab1a2669edec61c757918cf0a221a7fd7ae31d5116bca9d6e7ff8e7",
+    "diagnostic_cases.py": "cec431fdbea1ec9cb798c63b87aa07ce4b856c236de9f0e8d6b85070487e69cc",
+    "tool_models.py": "42f98d1fa322ebe659c46bf34da887398bb36d49e57cff9d20300cf66dbf89b5"
+  },
+  "frozenAt": "2026-12-11T22:06:22+00:00"
+}

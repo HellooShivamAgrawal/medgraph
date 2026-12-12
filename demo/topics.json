@@ -1,0 +1,265 @@
+{
+  "references": [
+    {
+      "id": "icmr-jaundice",
+      "topic": "HP:0000952",
+      "kind": "Clinical workflow",
+      "title": "Jaundice standard treatment workflow",
+      "publisher": "Indian Council of Medical Research",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_jaundice.pdf#page=1",
+      "summary": "A clinician-facing reference covering common causes, supporting tests and referral criteria."
+    },
+    {
+      "id": "nhs-jaundice",
+      "topic": "HP:0000952",
+      "kind": "Public guidance",
+      "title": "Jaundice overview",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/jaundice/",
+      "summary": "Patient-facing information about yellowing of the skin or eyes, possible causes and when to seek help."
+    },
+    {
+      "id": "cdc-hav-prevention",
+      "topic": "MONDO:0005790",
+      "kind": "Prevention",
+      "title": "Hepatitis A prevention",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/hepatitis-a/prevention/index.html",
+      "summary": "Disease-specific prevention guidance, including hepatitis A vaccination."
+    },
+    {
+      "id": "cdc-hbv-prevention",
+      "topic": "MONDO:0005344",
+      "kind": "Prevention",
+      "title": "Hepatitis B prevention",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/hepatitis-b/prevention/index.html",
+      "summary": "Disease-specific prevention guidance, including hepatitis B vaccination."
+    },
+    {
+      "id": "who-malaria",
+      "topic": "MONDO:0005136",
+      "kind": "Clinical guideline",
+      "title": "WHO guidelines for malaria",
+      "publisher": "WHO · September 2026",
+      "url": "https://www.who.int/publications/i/item/guidelines-for-malaria",
+      "summary": "The consolidated WHO recommendations for prevention, diagnosis and treatment."
+    },
+    {
+      "id": "who-malaria-prevention",
+      "topic": "MONDO:0005136",
+      "kind": "Prevention",
+      "title": "Malaria prevention",
+      "publisher": "WHO",
+      "url": "https://www.who.int/teams/global-malaria-programme/prevention",
+      "summary": "WHO’s overview of malaria prevention and vector control."
+    },
+    {
+      "id": "nhs-pneumonia",
+      "topic": "MONDO:0005249",
+      "kind": "Public guidance",
+      "title": "Pneumonia overview",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/pneumonia/",
+      "summary": "The NHS describes pneumonia as a lung infection. Its overview lists symptoms and explains when to seek medical help."
+    },
+    {
+      "id": "nice-pneumonia",
+      "topic": "MONDO:0005249",
+      "kind": "Clinical guideline",
+      "title": "Pneumonia: diagnosis and management",
+      "publisher": "NICE · NG250",
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/Recommendations",
+      "summary": "NICE provides separate recommendations for community-acquired and hospital-acquired pneumonia, with assessment guidance for children and adults."
+    },
+    {
+      "id": "cdc-pneumonia",
+      "topic": "MONDO:0005249",
+      "kind": "Prevention",
+      "title": "Pneumonia prevention and control",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/pneumonia/prevention/",
+      "summary": "The CDC describes immunizations against some infections that can cause pneumonia, along with hand hygiene and reducing exposure to tobacco smoke."
+    },
+    {
+      "id": "cdc-pneumonia-context",
+      "topic": "MONDO:0005249",
+      "kind": "Risk factors",
+      "title": "Risk factors for pneumonia",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/pneumonia/risk-factors/index.html",
+      "summary": "The CDC lists age 65 or older and diabetes among factors associated with increased risk. Risk varies with the cause of pneumonia."
+    },
+    {
+      "id": "esc-acute-pericarditis",
+      "topic": "MONDO:0005904",
+      "kind": "Clinical reference",
+      "title": "Diagnosis of acute pericarditis",
+      "publisher": "European Society of Cardiology",
+      "url": "https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-15/Diagnosis-of-acute-pericarditis/",
+      "summary": "The ESC describes chest pain that changes with breathing and posture, and ECG findings including widespread ST elevation and PR depression. These features warrant clinical evaluation alongside other causes of acute chest pain."
+    },
+    {
+      "id": "esc-2025-pericarditis-therapy",
+      "topic": "MONDO:0005904",
+      "kind": "Clinical guideline",
+      "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+      "publisher": "European Society of Cardiology",
+      "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+      "summary": "For a typical first episode of acute pericarditis, an anti-inflammatory agent such as ibuprofen treats inflammation and colchicine reduces recurrences. See the acute pericarditis therapy section and Figure 16."
+    }
+  ],
+  "examples": [
+    {
+      "topic": "HP:0000952",
+      "condition": "MONDO:0006699",
+      "name": "Bile duct stones",
+      "family": "Bile duct blockage",
+      "reference": "icmr-jaundice"
+    },
+    {
+      "topic": "HP:0000952",
+      "condition": "MONDO:0006011",
+      "name": "Viral hepatitis",
+      "family": "Liver inflammation",
+      "reference": "icmr-jaundice"
+    },
+    {
+      "topic": "HP:0000952",
+      "condition": "MONDO:0003664",
+      "name": "Hemolytic anemia",
+      "family": "Red blood cell breakdown",
+      "reference": "icmr-jaundice"
+    },
+    {
+      "topic": "HP:0000952",
+      "condition": "MONDO:0016264",
+      "name": "Autoimmune hepatitis",
+      "family": "Liver inflammation",
+      "reference": "icmr-jaundice"
+    },
+    {
+      "topic": "HP:0000952",
+      "condition": "MONDO:0005136",
+      "name": "Complicated malaria",
+      "family": "Systemic infection",
+      "reference": "icmr-jaundice"
+    }
+  ],
+  "codes": [
+    {
+      "topic": "HP:0000952",
+      "code": "R17"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "MONDO:0005249",
+      "phenotype": "HP:0012735",
+      "name": "Cough",
+      "reference": "nhs-pneumonia",
+      "position": 0
+    },
+    {
+      "topic": "MONDO:0005249",
+      "phenotype": "HP:0002094",
+      "name": "Shortness of breath",
+      "reference": "nhs-pneumonia",
+      "position": 1
+    },
+    {
+      "topic": "MONDO:0005249",
+      "phenotype": "HP:0001945",
+      "name": "Fever",
+      "reference": "nhs-pneumonia",
+      "position": 2
+    },
+    {
+      "topic": "MONDO:0005249",
+      "phenotype": "HP:0100749",
+      "name": "Chest pain",
+      "reference": "nhs-pneumonia",
+      "position": 3
+    },
+    {
+      "topic": "MONDO:0005249",
+      "phenotype": "HP:0012378",
+      "name": "Fatigue",
+      "reference": "nhs-pneumonia",
+      "position": 4
+    },
+    {
+      "topic": "MONDO:0005904",
+      "phenotype": "HP:0100749",
+      "name": "Chest pain",
+      "reference": "esc-acute-pericarditis",
+      "position": 0
+    },
+    {
+      "topic": "MONDO:0005904",
+      "phenotype": "HP:0033771",
+      "name": "Pleuritic chest pain",
+      "reference": "esc-acute-pericarditis",
+      "position": 1
+    },
+    {
+      "topic": "MONDO:0005904",
+      "phenotype": "HP:0012251",
+      "name": "ST segment elevation",
+      "reference": "esc-acute-pericarditis",
+      "position": 2
+    },
+    {
+      "topic": "MONDO:0005904",
+      "phenotype": "HP:0031594",
+      "name": "PR segment depression",
+      "reference": "esc-acute-pericarditis",
+      "position": 3
+    }
+  ],
+  "context": [
+    {
+      "topic": "MONDO:0005249",
+      "reference": "cdc-pneumonia-context",
+      "label": "Age 65 or older",
+      "minimum_age": 65,
+      "maximum_age": 125,
+      "condition": ""
+    },
+    {
+      "topic": "MONDO:0005249",
+      "reference": "cdc-pneumonia-context",
+      "label": "Age younger than 5",
+      "minimum_age": 0,
+      "maximum_age": 4,
+      "condition": ""
+    },
+    {
+      "topic": "MONDO:0005249",
+      "reference": "cdc-pneumonia-context",
+      "label": "Diabetes",
+      "minimum_age": null,
+      "maximum_age": null,
+      "condition": "MONDO:0005015"
+    }
+  ],
+  "teaching_cases": [
+    {
+      "id": "acute-pericarditis-initial-therapy",
+      "topic": "MONDO:0005904",
+      "reference": "esc-2025-pericarditis-therapy",
+      "diagnostic_reference": "esc-acute-pericarditis",
+      "title": "Acute pericarditis: initial therapy",
+      "vignette": "A young adult develops sharp chest pain after a respiratory illness. It worsens with inspiration and lying flat and improves on leaning forward. The ECG shows widespread concave ST elevation and PR depression.",
+      "question": "Which of the following is the most appropriate initial pharmacologic therapy?",
+      "choices": [
+        "Heparin plus clopidogrel",
+        "Ceftriaxone plus vancomycin",
+        "Prednisone monotherapy",
+        "Ibuprofen plus colchicine"
+      ],
+      "answer": "Ibuprofen plus colchicine",
+      "rationale": "The positional, pleuritic pain and widespread ECG changes support acute pericarditis in this vignette. For a typical first episode without contraindications, ibuprofen treats the inflammation and colchicine reduces the risk of recurrence."
+    }
+  ]
+}

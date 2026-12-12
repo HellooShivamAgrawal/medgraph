@@ -1,0 +1,777 @@
+{
+  "version": 2,
+  "count": 3462,
+  "conditions": 49,
+  "starters": 20,
+  "representedStarters": 20,
+  "questions": 203,
+  "standalone": 93,
+  "followups": 92,
+  "audit": {
+    "trainRows": 1025602,
+    "testRows": 134529,
+    "uniqueProfiles": 39864,
+    "trainingMatches": 30700,
+    "conflicting": 0,
+    "practice": 1,
+    "unsupportedStarter": 5701
+  },
+  "checkpoints": [
+    {
+      "step": 0,
+      "adaptive": {
+        "top1": 788,
+        "top5": 2984
+      },
+      "fixed": {
+        "top1": 788,
+        "top5": 2984
+      },
+      "frozen": {
+        "top1": 788,
+        "top5": 2984
+      }
+    },
+    {
+      "step": 1,
+      "adaptive": {
+        "top1": 1507,
+        "top5": 2793
+      },
+      "fixed": {
+        "top1": 989,
+        "top5": 2674
+      },
+      "frozen": {
+        "top1": 1507,
+        "top5": 2793
+      }
+    },
+    {
+      "step": 4,
+      "adaptive": {
+        "top1": 2166,
+        "top5": 2984
+      },
+      "fixed": {
+        "top1": 1610,
+        "top5": 2833
+      },
+      "frozen": {
+        "top1": 2035,
+        "top5": 2846
+      }
+    },
+    {
+      "step": 8,
+      "adaptive": {
+        "top1": 2664,
+        "top5": 3256
+      },
+      "fixed": {
+        "top1": 1989,
+        "top5": 3099
+      },
+      "frozen": {
+        "top1": 2467,
+        "top5": 3272
+      }
+    }
+  ],
+  "paired": {
+    "gained": 1966,
+    "lost": 90,
+    "adaptiveOnly": 855,
+    "fixedOnly": 180
+  },
+  "byCondition": [
+    {
+      "id": "Pneumonia",
+      "name": "Pneumonia",
+      "count": 1496,
+      "top1": 1270,
+      "top5": 1404,
+      "initial": {
+        "top1": 231,
+        "top5": 1352
+      },
+      "fixed": {
+        "top1": 1053,
+        "top5": 1393
+      },
+      "frozen": {
+        "top1": 1213,
+        "top5": 1462
+      }
+    },
+    {
+      "id": "Panic attack",
+      "name": "Panic attack",
+      "count": 652,
+      "top1": 499,
+      "top5": 625,
+      "initial": {
+        "top1": 0,
+        "top5": 652
+      },
+      "fixed": {
+        "top1": 313,
+        "top5": 583
+      },
+      "frozen": {
+        "top1": 475,
+        "top5": 620
+      }
+    },
+    {
+      "id": "Anemia",
+      "name": "Anemia",
+      "count": 373,
+      "top1": 311,
+      "top5": 373,
+      "initial": {
+        "top1": 373,
+        "top5": 373
+      },
+      "fixed": {
+        "top1": 260,
+        "top5": 316
+      },
+      "frozen": {
+        "top1": 347,
+        "top5": 348
+      }
+    },
+    {
+      "id": "Unstable angina",
+      "name": "Unstable angina",
+      "count": 300,
+      "top1": 168,
+      "top5": 283,
+      "initial": {
+        "top1": 79,
+        "top5": 213
+      },
+      "fixed": {
+        "top1": 61,
+        "top5": 270
+      },
+      "frozen": {
+        "top1": 101,
+        "top5": 276
+      }
+    },
+    {
+      "id": "Possible NSTEMI / STEMI",
+      "name": "Possible NSTEMI / STEMI",
+      "count": 165,
+      "top1": 122,
+      "top5": 165,
+      "initial": {
+        "top1": 0,
+        "top5": 113
+      },
+      "fixed": {
+        "top1": 51,
+        "top5": 111
+      },
+      "frozen": {
+        "top1": 86,
+        "top5": 146
+      }
+    },
+    {
+      "id": "HIV (initial infection)",
+      "name": "HIV (initial infection)",
+      "count": 77,
+      "top1": 57,
+      "top5": 74,
+      "initial": {
+        "top1": 39,
+        "top5": 77
+      },
+      "fixed": {
+        "top1": 64,
+        "top5": 72
+      },
+      "frozen": {
+        "top1": 61,
+        "top5": 74
+      }
+    },
+    {
+      "id": "Atrial fibrillation",
+      "name": "Atrial fibrillation",
+      "count": 44,
+      "top1": 24,
+      "top5": 38,
+      "initial": {
+        "top1": 0,
+        "top5": 27
+      },
+      "fixed": {
+        "top1": 20,
+        "top5": 44
+      },
+      "frozen": {
+        "top1": 26,
+        "top5": 36
+      }
+    },
+    {
+      "id": "Pancreatic neoplasm",
+      "name": "Pancreatic neoplasm",
+      "count": 40,
+      "top1": 34,
+      "top5": 36,
+      "initial": {
+        "top1": 0,
+        "top5": 22
+      },
+      "fixed": {
+        "top1": 30,
+        "top5": 40
+      },
+      "frozen": {
+        "top1": 9,
+        "top5": 40
+      }
+    },
+    {
+      "id": "Acute rhinosinusitis",
+      "name": "Acute rhinosinusitis",
+      "count": 38,
+      "top1": 17,
+      "top5": 25,
+      "initial": {
+        "top1": 0,
+        "top5": 7
+      },
+      "fixed": {
+        "top1": 6,
+        "top5": 30
+      },
+      "frozen": {
+        "top1": 6,
+        "top5": 32
+      }
+    },
+    {
+      "id": "Localized edema",
+      "name": "Localized edema",
+      "count": 35,
+      "top1": 35,
+      "top5": 35,
+      "initial": {
+        "top1": 35,
+        "top5": 35
+      },
+      "fixed": {
+        "top1": 35,
+        "top5": 35
+      },
+      "frozen": {
+        "top1": 35,
+        "top5": 35
+      }
+    },
+    {
+      "id": "Ebola",
+      "name": "Ebola",
+      "count": 27,
+      "top1": 12,
+      "top5": 18,
+      "initial": {
+        "top1": 0,
+        "top5": 7
+      },
+      "fixed": {
+        "top1": 15,
+        "top5": 25
+      },
+      "frozen": {
+        "top1": 6,
+        "top5": 19
+      }
+    },
+    {
+      "id": "Influenza",
+      "name": "Influenza",
+      "count": 23,
+      "top1": 16,
+      "top5": 20,
+      "initial": {
+        "top1": 0,
+        "top5": 23
+      },
+      "fixed": {
+        "top1": 2,
+        "top5": 20
+      },
+      "frozen": {
+        "top1": 13,
+        "top5": 22
+      }
+    },
+    {
+      "id": "Pulmonary neoplasm",
+      "name": "Pulmonary neoplasm",
+      "count": 21,
+      "top1": 9,
+      "top5": 13,
+      "initial": {
+        "top1": 0,
+        "top5": 6
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 17
+      },
+      "frozen": {
+        "top1": 5,
+        "top5": 17
+      }
+    },
+    {
+      "id": "URTI",
+      "name": "Upper respiratory infection",
+      "count": 21,
+      "top1": 20,
+      "top5": 21,
+      "initial": {
+        "top1": 21,
+        "top5": 21
+      },
+      "fixed": {
+        "top1": 17,
+        "top5": 21
+      },
+      "frozen": {
+        "top1": 20,
+        "top5": 21
+      }
+    },
+    {
+      "id": "GERD",
+      "name": "Acid reflux (GERD)",
+      "count": 15,
+      "top1": 4,
+      "top5": 15,
+      "initial": {
+        "top1": 0,
+        "top5": 0
+      },
+      "fixed": {
+        "top1": 15,
+        "top5": 15
+      },
+      "frozen": {
+        "top1": 15,
+        "top5": 15
+      }
+    },
+    {
+      "id": "Bronchospasm / acute asthma exacerbation",
+      "name": "Bronchospasm / acute asthma exacerbation",
+      "count": 14,
+      "top1": 11,
+      "top5": 11,
+      "initial": {
+        "top1": 3,
+        "top5": 7
+      },
+      "fixed": {
+        "top1": 11,
+        "top5": 11
+      },
+      "frozen": {
+        "top1": 10,
+        "top5": 12
+      }
+    },
+    {
+      "id": "Acute pulmonary edema",
+      "name": "Acute pulmonary edema",
+      "count": 13,
+      "top1": 7,
+      "top5": 10,
+      "initial": {
+        "top1": 0,
+        "top5": 9
+      },
+      "fixed": {
+        "top1": 6,
+        "top5": 10
+      },
+      "frozen": {
+        "top1": 8,
+        "top5": 13
+      }
+    },
+    {
+      "id": "Bronchiolitis",
+      "name": "Bronchiolitis",
+      "count": 13,
+      "top1": 4,
+      "top5": 12,
+      "initial": {
+        "top1": 0,
+        "top5": 0
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 13
+      },
+      "frozen": {
+        "top1": 0,
+        "top5": 11
+      }
+    },
+    {
+      "id": "Stable angina",
+      "name": "Stable angina",
+      "count": 12,
+      "top1": 4,
+      "top5": 9,
+      "initial": {
+        "top1": 0,
+        "top5": 7
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 7
+      },
+      "frozen": {
+        "top1": 0,
+        "top5": 3
+      }
+    },
+    {
+      "id": "Bronchitis",
+      "name": "Bronchitis",
+      "count": 11,
+      "top1": 6,
+      "top5": 8,
+      "initial": {
+        "top1": 0,
+        "top5": 4
+      },
+      "fixed": {
+        "top1": 5,
+        "top5": 6
+      },
+      "frozen": {
+        "top1": 3,
+        "top5": 7
+      }
+    },
+    {
+      "id": "PSVT",
+      "name": "Rapid heart rhythm (PSVT)",
+      "count": 9,
+      "top1": 0,
+      "top5": 7,
+      "initial": {
+        "top1": 0,
+        "top5": 5
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 7
+      },
+      "frozen": {
+        "top1": 0,
+        "top5": 7
+      }
+    },
+    {
+      "id": "Croup",
+      "name": "Croup",
+      "count": 8,
+      "top1": 0,
+      "top5": 4,
+      "initial": {
+        "top1": 0,
+        "top5": 2
+      },
+      "fixed": {
+        "top1": 4,
+        "top5": 6
+      },
+      "frozen": {
+        "top1": 0,
+        "top5": 4
+      }
+    },
+    {
+      "id": "Acute COPD exacerbation / infection",
+      "name": "Acute COPD exacerbation / infection",
+      "count": 7,
+      "top1": 0,
+      "top5": 7,
+      "initial": {
+        "top1": 0,
+        "top5": 4
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 5
+      },
+      "frozen": {
+        "top1": 1,
+        "top5": 7
+      }
+    },
+    {
+      "id": "Chronic rhinosinusitis",
+      "name": "Chronic rhinosinusitis",
+      "count": 7,
+      "top1": 6,
+      "top5": 6,
+      "initial": {
+        "top1": 1,
+        "top5": 1
+      },
+      "fixed": {
+        "top1": 1,
+        "top5": 7
+      },
+      "frozen": {
+        "top1": 1,
+        "top5": 7
+      }
+    },
+    {
+      "id": "Myasthenia gravis",
+      "name": "Myasthenia gravis",
+      "count": 7,
+      "top1": 5,
+      "top5": 5,
+      "initial": {
+        "top1": 5,
+        "top5": 5
+      },
+      "fixed": {
+        "top1": 5,
+        "top5": 5
+      },
+      "frozen": {
+        "top1": 5,
+        "top5": 7
+      }
+    },
+    {
+      "id": "Acute dystonic reactions",
+      "name": "Acute dystonic reactions",
+      "count": 6,
+      "top1": 6,
+      "top5": 6,
+      "initial": {
+        "top1": 0,
+        "top5": 0
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 6
+      },
+      "frozen": {
+        "top1": 6,
+        "top5": 6
+      }
+    },
+    {
+      "id": "Anaphylaxis",
+      "name": "Anaphylaxis",
+      "count": 6,
+      "top1": 6,
+      "top5": 6,
+      "initial": {
+        "top1": 1,
+        "top5": 6
+      },
+      "fixed": {
+        "top1": 4,
+        "top5": 6
+      },
+      "frozen": {
+        "top1": 6,
+        "top5": 6
+      }
+    },
+    {
+      "id": "Epiglottitis",
+      "name": "Epiglottitis",
+      "count": 6,
+      "top1": 4,
+      "top5": 5,
+      "initial": {
+        "top1": 0,
+        "top5": 2
+      },
+      "fixed": {
+        "top1": 5,
+        "top5": 6
+      },
+      "frozen": {
+        "top1": 3,
+        "top5": 6
+      }
+    },
+    {
+      "id": "Bronchiectasis",
+      "name": "Bronchiectasis",
+      "count": 4,
+      "top1": 3,
+      "top5": 4,
+      "initial": {
+        "top1": 0,
+        "top5": 0
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 3
+      },
+      "frozen": {
+        "top1": 3,
+        "top5": 4
+      }
+    },
+    {
+      "id": "Pulmonary embolism",
+      "name": "Pulmonary embolism",
+      "count": 4,
+      "top1": 2,
+      "top5": 3,
+      "initial": {
+        "top1": 0,
+        "top5": 4
+      },
+      "fixed": {
+        "top1": 4,
+        "top5": 4
+      },
+      "frozen": {
+        "top1": 2,
+        "top5": 3
+      }
+    },
+    {
+      "id": "Acute laryngitis",
+      "name": "Acute laryngitis",
+      "count": 2,
+      "top1": 2,
+      "top5": 2,
+      "initial": {
+        "top1": 0,
+        "top5": 0
+      },
+      "fixed": {
+        "top1": 2,
+        "top5": 2
+      },
+      "frozen": {
+        "top1": 1,
+        "top5": 2
+      }
+    },
+    {
+      "id": "Acute otitis media",
+      "name": "Acute otitis media",
+      "count": 2,
+      "top1": 0,
+      "top5": 2,
+      "initial": {
+        "top1": 0,
+        "top5": 0
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 0
+      },
+      "frozen": {
+        "top1": 0,
+        "top5": 0
+      }
+    },
+    {
+      "id": "Myocarditis",
+      "name": "Myocarditis",
+      "count": 2,
+      "top1": 0,
+      "top5": 2,
+      "initial": {
+        "top1": 0,
+        "top5": 0
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 2
+      },
+      "frozen": {
+        "top1": 0,
+        "top5": 2
+      }
+    },
+    {
+      "id": "SLE",
+      "name": "SLE",
+      "count": 1,
+      "top1": 0,
+      "top5": 1,
+      "initial": {
+        "top1": 0,
+        "top5": 0
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 1
+      },
+      "frozen": {
+        "top1": 0,
+        "top5": 1
+      }
+    },
+    {
+      "id": "Spontaneous rib fracture",
+      "name": "Spontaneous rib fracture",
+      "count": 1,
+      "top1": 0,
+      "top5": 1,
+      "initial": {
+        "top1": 0,
+        "top5": 0
+      },
+      "fixed": {
+        "top1": 0,
+        "top5": 0
+      },
+      "frozen": {
+        "top1": 0,
+        "top5": 1
+      }
+    }
+  ],
+  "fixedOrder": [
+    "E_201",
+    "E_181",
+    "E_91",
+    "E_66",
+    "E_50",
+    "E_97",
+    "E_148",
+    "E_82",
+    "E_144"
+  ],
+  "hashes": {
+    "ddxplus/train.csv": "93933e9a9a7a00d618a931deda7767485af299fe4635bf189a7c63b510e8b172",
+    "ddxplus/test.csv": "f7ac3eae934c85780fc9b109a6cac5771540619a02690bee6fc0ab402baec186"
+  },
+  "cohortSha256": "39e33a0c6fb02e980eed8f7c64a1caae368d6b7e825150c57c0618dfce3e422d",
+  "notes": [
+    "These synthetic DDXPlus TEST profiles have a supported starting symptom. No training row shares their full binary answer pattern.",
+    "Each checkpoint counts the recorded label in first place and in the first five. The starting symptom costs no follow-up.",
+    "Profile selection uses all 203 modeled binary fields. The selector can ask 92 of the 93 standalone current-symptom questions. One prompt has conflicting source translations and is excluded.",
+    "All three policies use the same follow-up selector. Fixed holds the training prior constant. Frozen chooses an order for each starting symptom. Adaptive reselects after each answer.",
+    "Missing evidence counts as No in this simulation. No uncertain replies were simulated. These scores cannot establish clinical accuracy."
+  ]
+}

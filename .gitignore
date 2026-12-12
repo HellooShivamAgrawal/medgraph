@@ -1,0 +1,73 @@
+# Downloaded sources, generated data, and local database artifacts
+/data/raw/
+/data/derived/
+*.rl
+!/starter/medgraph.rl
+*.rl-wal
+*.rl-shm
+
+# Downloaded runtimes, environments, and dependencies
+/.tools/
+/.venv/
+/venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment files and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Editors and macOS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local Netlify folder
+.netlify/
+
+# Local planning, pre-submission materials and superseded screenshots
+/AGENTS.md
+/idea.md
+/GOAL.md
+/GOALS.md
+/DEMO.md
+/docs/devpost.md
+/docs/demo/SUBMISSION.md
+/docs/demo/devpost.png
+/docs/screenshots/
+/docs/medicine-review.md
+
+# Keep the runnable demo/ source and the walkthrough linked by README.
+# These retired entry points are absent from the release.
+/demo/public/medicine.js
+/demo/public/practice.js
+
+# Research inputs excluded from the portable release
+/data/curated/packs/*.csv
+/data/curated/tool-medicines.json
+/data/curated/tool-packs.json
+/data/curated/tool-phenotypes.json
+
+# Local builds, caches, reports and temporary exports
+/.cache/
+/dist/
+/build/
+/coverage/
+/test-results/
+/playwright-report/
+*.tmp
+*.part
+*.rl.lock
+/MedGraph-*.zip
+
+# Local assistant settings and skills
+/.agents/
+/.codex/
+/skills/
+**/SKILL.md
+**/AGENTS.md

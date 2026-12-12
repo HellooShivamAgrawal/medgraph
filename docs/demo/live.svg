@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="40" viewBox="0 0 156 40">
+  <title>Launch live demo</title>
+  <rect width="156" height="40" rx="10" fill="#cef979"/>
+  <text x="13" y="25" textLength="108" lengthAdjust="spacingAndGlyphs" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="14" fill="#0a392f">Launch live demo</text>
+  <path d="M132 25l10-10m-10 0h10v10" fill="none" stroke="#0a392f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

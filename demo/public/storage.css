@@ -1,0 +1,35 @@
+.storage-view.benchmark {max-width:980px}
+.st-panel {padding:clamp(15px,3vw,30px);border:1px solid var(--line);border-radius:18px;background:#fff}
+.st-file,.st-prompt {display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
+.st-file:not(:empty) {background:var(--green);border-radius:11px;padding:18px 21px;color:white;font-size:14px}
+.st-file span {font-size:13px;color:#c7ded4}
+.st-file strong {display:block;font-size:clamp(16px,2vw,21px);overflow-wrap:anywhere}
+.st-file small {font:500 13px var(--mono);margin-inline-start:6px;white-space:nowrap}
+.st-file a {color:var(--accent);text-decoration:none;font-weight:600}
+.st-prompt {margin:22px 0 16px}
+.st-prompt>div {flex:1 1 360px}
+.st-prompt h2 {font-size:clamp(21px,2.5vw,28px);letter-spacing:-.03em}
+.st-prompt p,.st-status,.st-panel .st-note {color:var(--muted);font-size:14px;max-width:70ch}
+.st-panel .st-primary {font-size:14px;color:var(--teal);font-weight:600;border:1px solid var(--line);padding:10px 17px;border-radius:9px}
+.st-primary:hover {background:var(--wash)}
+.st-primary:disabled {opacity:.5}
+.st-records {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.st-records article {padding:15px 0 8px;border-top:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
+.st-records a {display:block;line-height:1.36;text-decoration:none;font-weight:600;margin:9px 0 4px}
+.st-records a:hover,.st-file a:hover {text-decoration:underline}
+.st-result-tag {display:inline-block;padding:3px 8px;border-radius:5px;font-size:13px;font-weight:600}
+.st-positive {color:#0c624b;background:#e5f3eb}
+.st-negative {color:#83451d;background:#f8eee2}
+.st-missing {color:#4b5c56;background:#eef1ef}
+.st-panel details {font-size:13px;line-height:1.5;color:var(--muted)}
+.st-panel summary {font-weight:570;color:var(--teal);padding:8px 0}
+.st-replay-details {border-top:1px solid var(--line);padding-top:6px;margin-top:16px}
+.st-replay-details code {display:block;overflow-wrap:anywhere;white-space:normal;margin:4px 0 10px}
+.st-replay-details .query-view {margin-bottom:12px}
+@media(max-width:740px){
+ .st-records {grid-template-columns:1fr;gap:0}
+ .st-records article {padding:11px 0 3px;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+ .st-records article>div {flex:1 1 150px}
+ .st-records details {max-width:100%}
+ .st-file:not(:empty) {padding:13px 15px;gap:4px}
+}

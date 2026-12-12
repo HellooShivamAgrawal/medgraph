@@ -1,0 +1,1933 @@
+{
+  "schemaVersion": 1,
+  "corpusHash": "a451eaec709299ff1db219c6fad5cecb468f5d54c2dfdc8a3e89ff8fff9856af",
+  "questionHash": "d72747e5baca2d03917162c199fc1cd1bf3c97812c3b0a0ac0d157faaabe243a",
+  "originalQuestionHash": "349e2421b657399f36ab4a4a877ac46ca1dd3f155fb9902cc1a27648ce26d59a",
+  "questions": [
+    {
+      "id": "CM01",
+      "question": "A caller confirms the bottle is Zenatane and says their dosing handout left out when to take it relative to meals. Does the archived capsule label call for taking it with a meal?",
+      "category": "Medication · directions",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0239"
+        ]
+      ]
+    },
+    {
+      "id": "CM02",
+      "question": "A shift worker has Amneal isotretinoin capsules and rarely eats at the same time each day. The clinician is checking whether the archived directions require a meal with every dose. Do they?",
+      "category": "Medication · directions",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0035"
+        ]
+      ]
+    },
+    {
+      "id": "CM03",
+      "question": "The dermatology clinic is updating a patient's oral isotretinoin handout after the dispensed product changed from Amneal capsules to BluePoint Zenatane. Based on both archived labels, can the meal instructions be copied across as equivalent?",
+      "category": "Medication · product comparison",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0035",
+          "M0239"
+        ]
+      ]
+    },
+    {
+      "id": "CM04",
+      "question": "A patient with a new positive pregnancy test brings a bottle of Zenatane to medication reconciliation. Does the archived product warning explicitly bar use during pregnancy?",
+      "category": "Medication · pregnancy",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0182"
+        ]
+      ]
+    },
+    {
+      "id": "CM05",
+      "question": "A prescriber sees doxycycline is still active in the medication list before signing Amneal isotretinoin capsules. Does the archived isotretinoin label support using it concurrently with a tetracycline?",
+      "category": "Medication · interaction",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0169"
+        ],
+        [
+          "M0006"
+        ],
+        [
+          "M0030"
+        ]
+      ]
+    },
+    {
+      "id": "CM06",
+      "question": "A dermatology referral asks about an 11-year-old with severe nodular acne. Can the team determine from the archived Amneal isotretinoin capsule label whether treatment is safe and effective at that age?",
+      "category": "Medication · pediatric uncertainty",
+      "answer": "unknown",
+      "evidence": [
+        [
+          "M0038"
+        ]
+      ]
+    },
+    {
+      "id": "CM07",
+      "question": "During a home medication review, someone has Bi-Mart pain reliever in one bottle and a cold product marked APAP in another. Does the archived Bi-Mart oral acetaminophen label allow combining it with another acetaminophen-containing drug?",
+      "category": "Medication · duplicate ingredient",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0108"
+        ]
+      ]
+    },
+    {
+      "id": "CM08",
+      "question": "An inpatient's oral medicines are on hold and the chart lists fever as the reason for a HealthFirst intravenous paracetamol order. Is fever reduction an indication in the archived injection label?",
+      "category": "Medication · indication",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0007"
+        ],
+        [
+          "M0159"
+        ]
+      ]
+    },
+    {
+      "id": "CM09",
+      "question": "An admission medication check finds a proposed HealthFirst IV acetaminophen order and a chart diagnosis of severe active liver disease. Does that exact label list the liver condition as a contraindication?",
+      "category": "Medication · contraindication",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0098"
+        ],
+        [
+          "M0081"
+        ]
+      ]
+    },
+    {
+      "id": "CM10",
+      "question": "A patient mentions blisters after taking Bi-Mart acetaminophen. While reviewing the report, the nurse wants to know if blistering is named in that Drug Facts label as a possible sign of a severe skin reaction. Is it?",
+      "category": "Medication · adverse reaction",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0043"
+        ]
+      ]
+    },
+    {
+      "id": "CM11",
+      "question": "An inpatient stabilized on warfarin is being considered for a brief course of HealthFirst IV acetaminophen. Can short-term study data in the injection label establish whether this will change their INR?",
+      "category": "Medication · interaction uncertainty",
+      "answer": "unknown",
+      "evidence": [
+        [
+          "M0042"
+        ]
+      ]
+    },
+    {
+      "id": "CM12",
+      "question": "A family brings tablets from abroad in a bottle marked only “paracetamol”, without a manufacturer, formulation or strength. Can the archived Bi-Mart label establish that these are the same formulation as its tablets?",
+      "category": "Medication · unidentified product",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CM13",
+      "question": "A refill review shows a recent eGFR of 26 mL/min/1.73 m² in a patient whose bottle is Mylan metformin ER. Is an eGFR below 30 a contraindication in the archived label for that formulation?",
+      "category": "Medication · renal scope",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0115"
+        ]
+      ]
+    },
+    {
+      "id": "CM14",
+      "question": "A new order would start Mylan metformin extended-release in someone whose eGFR is 35 mL/min/1.73 m². Does the archived label recommend initiation at that level?",
+      "category": "Medication · renal scope",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0071"
+        ]
+      ]
+    },
+    {
+      "id": "CM15",
+      "question": "A patient taking Mylan metformin ER has topiramate on a recently updated medication list. Does the archived metformin label flag a higher risk of lactic acidosis with a carbonic anhydrase inhibitor such as topiramate?",
+      "category": "Medication · interaction",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0012"
+        ]
+      ]
+    },
+    {
+      "id": "CM16",
+      "question": "A pediatric clinic receives a refill request for the Mylan extended-release metformin tablets on a 13-year-old's medication list. Can the archived label establish whether the formulation is effective in children?",
+      "category": "Medication · pediatric uncertainty",
+      "answer": "unknown",
+      "evidence": [
+        [
+          "M0163"
+        ]
+      ]
+    },
+    {
+      "id": "CM17",
+      "question": "A patient kept taking probenecid when a new RemedyRepack amoxicillin prescription appeared in the chart. In a pharmacist's review, does the archived amoxicillin label recommend giving these together?",
+      "category": "Medication · interaction",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0183"
+        ]
+      ]
+    },
+    {
+      "id": "CM18",
+      "question": "A child with confirmed H. pylori is referred after a clinician noticed that the RemedyRepack amoxicillin label discusses several pediatric infections. Does its pediatric section say that safety and effectiveness are established for treating H. pylori in children?",
+      "category": "Medication · pediatric labeling",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0226"
+        ],
+        [
+          "M0189"
+        ]
+      ]
+    },
+    {
+      "id": "CM19",
+      "question": "An adult has confirmed H. pylori and a documented duodenal ulcer. The chart review is checking the provenance of an older order for amoxicillin, clarithromycin and lansoprazole. Is that triple regimen listed for the adult scenario in the archived RemedyRepack amoxicillin label?",
+      "category": "Medication · indication",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0179"
+        ],
+        [
+          "M0120"
+        ]
+      ]
+    },
+    {
+      "id": "CM20",
+      "question": "An allergy entry documents anaphylaxis to a cephalosporin. Before dispensing RemedyRepack amoxicillin, the pharmacist checks whether that serious reaction falls under the archived label's contraindications. Does it?",
+      "category": "Medication · contraindication",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0201"
+        ]
+      ]
+    },
+    {
+      "id": "CM21",
+      "question": "A prenatal intake confirms pregnancy in a patient still listed as taking RemedyRepack lisinopril. Does its archived boxed warning instruct the care team to continue lisinopril after pregnancy is detected?",
+      "category": "Medication · pregnancy",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0216"
+        ]
+      ]
+    },
+    {
+      "id": "CM22",
+      "question": "A transition-of-care note shows the last sacubitril/valsartan dose was 24 hours before planned RemedyRepack lisinopril. Is that interval allowed under the archived lisinopril label?",
+      "category": "Medication · interaction",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0242"
+        ],
+        [
+          "M0049"
+        ],
+        [
+          "M0088"
+        ]
+      ]
+    },
+    {
+      "id": "CM23",
+      "question": "A patient on RemedyRepack lisinopril reports taking an over-the-counter NSAID most days. Does the archived lisinopril interaction section flag increased risk of kidney impairment with that combination?",
+      "category": "Medication · interaction",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0142"
+        ]
+      ]
+    },
+    {
+      "id": "CM24",
+      "question": "A parent asks whether Norliqva will lower blood pressure in their five-year-old. Can that effect at age five be determined from the pediatric evidence in the archived Norliqva label?",
+      "category": "Medication · pediatric uncertainty",
+      "answer": "unknown",
+      "evidence": [
+        [
+          "M0019"
+        ],
+        [
+          "M0187"
+        ]
+      ]
+    },
+    {
+      "id": "CM25",
+      "question": "A referral lists vasospastic angina and a current bottle of Norliqva. Is this diagnosis among the uses named in the archived Norliqva label?",
+      "category": "Medication · indication",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0123"
+        ],
+        [
+          "M0005"
+        ]
+      ]
+    },
+    {
+      "id": "CM26",
+      "question": "A clinician is checking two medicines on a chart and finds that one is a CYP3A inducer while the patient takes Norliqva. Does the archived interaction evidence establish that amlodipine exposure will fall by half?",
+      "category": "Medication · interaction uncertainty",
+      "answer": "unknown",
+      "evidence": [
+        [
+          "M0029"
+        ],
+        [
+          "M0078"
+        ]
+      ]
+    },
+    {
+      "id": "CM27",
+      "question": "A medication list for a patient transferring practices has both Accord simvastatin and gemfibrozil active. Does the archived simvastatin tablet label allow taking both together?",
+      "category": "Medication · interaction",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0171"
+        ],
+        [
+          "M0145"
+        ]
+      ]
+    },
+    {
+      "id": "CM28",
+      "question": "A lipid clinic is reviewing whether an 11-year-old with heterozygous familial hypercholesterolemia fits the age and condition in the Accord simvastatin label. Does the archived label cover adding the tablets to diet to lower LDL cholesterol in this group?",
+      "category": "Medication · pediatric labeling",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0053"
+        ],
+        [
+          "M0229"
+        ]
+      ]
+    },
+    {
+      "id": "CM29",
+      "question": "An adult with type 2 diabetes and chronic kidney disease asks why an Ozempic discussion mentions the kidneys. Does the archived injection label list reducing the risk of kidney disease progression for adults with both conditions?",
+      "category": "Medication · indication",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0018"
+        ],
+        [
+          "M0105"
+        ]
+      ]
+    },
+    {
+      "id": "CM30",
+      "question": "A patient reads that thyroid C-cell tumors were seen in animals and asks whether the archived Ozempic warning establishes that semaglutide causes those tumors in humans. Can human causation be determined from that warning?",
+      "category": "Medication · human risk uncertainty",
+      "answer": "unknown",
+      "evidence": [
+        [
+          "M0200"
+        ],
+        [
+          "M0119"
+        ]
+      ]
+    },
+    {
+      "id": "CM31",
+      "question": "A potential Ozempic recipient reports that a first-degree relative had medullary thyroid carcinoma. Does the archived injection label permit use with that family history?",
+      "category": "Medication · contraindication",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0017"
+        ]
+      ]
+    },
+    {
+      "id": "CM32",
+      "question": "A pediatric diabetes team is checking an insurance form for a 10-year-old with type 2 diabetes. Is age ten within the glycemic-control population on the archived Mounjaro injection label?",
+      "category": "Medication · pediatric labeling",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0067"
+        ]
+      ]
+    },
+    {
+      "id": "CM33",
+      "question": "At follow-up after a Mounjaro dose increase, the medication list shows oral hormonal contraception. Does the archived Mounjaro label flag the need for a temporary barrier or non-oral alternative after each dose escalation?",
+      "category": "Medication · interaction",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0107"
+        ]
+      ]
+    },
+    {
+      "id": "CM34",
+      "question": "A dispensing callback proposes switching a 10-year-old with type 2 diabetes from Mounjaro to Ozempic. Do the two archived injection labels agree on whether pediatric effectiveness is established at this age?",
+      "category": "Medication · product comparison",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0197",
+          "M0209"
+        ]
+      ]
+    },
+    {
+      "id": "CM35",
+      "question": "A discharge summary says warfarin was prescribed for a documented clot, and a family member reads this as meaning the tablets dissolve the existing clot. Does the archived Preferred Pharmaceuticals label support a direct clot-dissolving effect?",
+      "category": "Medication · indication limit",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0020"
+        ]
+      ]
+    },
+    {
+      "id": "CM36",
+      "question": "A newly transferred patient takes Preferred Pharmaceuticals warfarin and has no INR follow-up listed. Does that archived boxed warning call for regular INR monitoring in all treated patients?",
+      "category": "Medication · monitoring",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0173"
+        ],
+        [
+          "M0056"
+        ]
+      ]
+    },
+    {
+      "id": "CM37",
+      "question": "A high-risk obstetric consult reviews warfarin in a pregnant patient with a mechanical heart valve and high thromboembolic risk. Does the archived Preferred Pharmaceuticals label explicitly describe this situation as an exception to the pregnancy contraindication?",
+      "category": "Medication · pregnancy exception",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0097"
+        ]
+      ]
+    },
+    {
+      "id": "CM38",
+      "question": "The chart diagnosis changed from lower urinary tract infection to pyelonephritis after PD-Rx nitrofurantoin monohydrate/macrocrystals was ordered. Does the archived capsule label include pyelonephritis as an indication?",
+      "category": "Medication · indication limit",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0232"
+        ],
+        [
+          "M0054"
+        ]
+      ]
+    },
+    {
+      "id": "CM39",
+      "question": "A patient taking PD-Rx nitrofurantoin monohydrate/macrocrystals mentions taking a magnesium trisilicate antacid at the same time. Does the archived label say the antacid increases nitrofurantoin absorption?",
+      "category": "Medication · interaction",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0170"
+        ]
+      ]
+    },
+    {
+      "id": "CM40",
+      "question": "A surgical medication reconciliation flags an A-S Medication Solutions ibuprofen order around coronary artery bypass graft surgery. Does the archived tablet label permit use in that setting?",
+      "category": "Medication · contraindication",
+      "answer": "no",
+      "evidence": [
+        [
+          "M0014"
+        ],
+        [
+          "M0185"
+        ],
+        [
+          "M0222"
+        ],
+        [
+          "M0165"
+        ]
+      ]
+    },
+    {
+      "id": "CM41",
+      "question": "A patient with both type 2 diabetes and CKD is referred for Ozempic, but a parent had medullary thyroid carcinoma. Can the chart document both a kidney-risk indication for the first two conditions and a labeled contraindication because of the family history?",
+      "category": "Medication · Cardiorenal indication and contraindication",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0018",
+          "M0017"
+        ],
+        [
+          "M0105",
+          "M0017"
+        ]
+      ]
+    },
+    {
+      "id": "CM42",
+      "question": "At follow-up, a person still has Mylan metformin ER and topiramate on the medication list, and their eGFR is 29. Does the archived label document both the below-30 contraindication and increased lactic-acidosis risk with the topiramate drug class?",
+      "category": "Medication · Renal threshold and interaction",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0115",
+          "M0012"
+        ]
+      ]
+    },
+    {
+      "id": "CM43",
+      "question": "A discharge prescription for RemedyRepack lisinopril follows a sacubitril/valsartan dose 20 hours earlier. A pregnancy test is unexpectedly positive before dispensing. Can the reconciliation note cite both the short switch interval and the pregnancy warning as separate problems in the archived label?",
+      "category": "Medication · Transition and pregnancy review",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0216",
+          "M0242"
+        ],
+        [
+          "M0216",
+          "M0049"
+        ],
+        [
+          "M0216",
+          "M0088"
+        ]
+      ]
+    },
+    {
+      "id": "CM44",
+      "question": "An anticoagulation clinic is called about a brief course of HealthFirst IV acetaminophen for someone on Preferred Pharmaceuticals warfarin. Can the team document both the warfarin label's regular INR monitoring requirement and that the acetaminophen label lacks short-term studies in patients on oral anticoagulants?",
+      "category": "Medication · Monitoring and unresolved interaction",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0173",
+          "M0042"
+        ],
+        [
+          "M0056",
+          "M0042"
+        ]
+      ]
+    },
+    {
+      "id": "CM45",
+      "question": "A ward order lists HealthFirst IV acetaminophen for fever, and a visitor reports giving Bi-Mart acetaminophen tablets from home. Can the reconciliation note cite fever reduction as an injection indication and the oral product's warning against another acetaminophen drug?",
+      "category": "Medication · Route and duplicate ingredient",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0007",
+          "M0108"
+        ],
+        [
+          "M0159",
+          "M0108"
+        ]
+      ]
+    },
+    {
+      "id": "CM46",
+      "question": "A clinic teaching sheet copies an adult clarithromycin–lansoprazole–amoxicillin order into a pediatric H. pylori template. Can a reviewer cite both the adult ulcer-associated triple regimen and the lack of established pediatric H. pylori safety and effectiveness in the archived RemedyRepack label?",
+      "category": "Medication · Regimen and pediatric evidence",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0179",
+          "M0226"
+        ],
+        [
+          "M0179",
+          "M0189"
+        ],
+        [
+          "M0120",
+          "M0226"
+        ],
+        [
+          "M0120",
+          "M0189"
+        ]
+      ]
+    },
+    {
+      "id": "CM47",
+      "question": "A 15-year-old with type 2 diabetes has a Mounjaro dose escalation documented and takes an oral hormonal contraceptive. Can a reviewer cite both the labeled age group for glycemic control and the four-week non-oral or added barrier contraceptive language after an escalation?",
+      "category": "Medication · Age and contraception follow-up",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0067",
+          "M0107"
+        ]
+      ]
+    },
+    {
+      "id": "CM48",
+      "question": "At a pre-bypass medication review, a patient taking RemedyRepack lisinopril reports A-S Medication Solutions ibuprofen for pain. Can the team document both the ibuprofen-label CABG contraindication and the lisinopril-label renal impairment warning with NSAIDs?",
+      "category": "Medication · Perioperative and renal review",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0014",
+          "M0142"
+        ],
+        [
+          "M0185",
+          "M0142"
+        ],
+        [
+          "M0222",
+          "M0142"
+        ],
+        [
+          "M0165",
+          "M0142"
+        ]
+      ]
+    },
+    {
+      "id": "CM49",
+      "question": "A consultant's letter considers Norliqva for a five-year-old and cites the adult angina indications as if they establish a blood-pressure response at age five. Can the chart instead verify both the listed vasospastic angina indication and that the under-six blood-pressure effect is unknown?",
+      "category": "Medication · Indication and age uncertainty",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0123",
+          "M0019"
+        ],
+        [
+          "M0123",
+          "M0187"
+        ],
+        [
+          "M0005",
+          "M0019"
+        ],
+        [
+          "M0005",
+          "M0187"
+        ]
+      ]
+    },
+    {
+      "id": "CM50",
+      "question": "A patient transferred with pyelonephritis was receiving PD-Rx nitrofurantoin monohydrate/macrocrystals and a magnesium trisilicate antacid. Can an incident reviewer verify both that pyelonephritis falls outside the labeled indication and that this antacid reduces the drug's absorption?",
+      "category": "Medication · Treatment scope and diminished absorption",
+      "answer": "yes",
+      "evidence": [
+        [
+          "M0232",
+          "M0170"
+        ],
+        [
+          "M0054",
+          "M0170"
+        ]
+      ]
+    },
+    {
+      "id": "CH01",
+      "question": "A genetics fellow reviews a child with Legius syndrome and café-au-lait spots. Can the fellow cite a positive HPOA entry for the spots for this diagnosis?",
+      "category": "Phenotype · Archive finding",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0528"
+        ]
+      ]
+    },
+    {
+      "id": "CH02",
+      "question": "An abstraction from a tertiary referral added optic nerve glioma to the expected findings for Legius syndrome. Do the linked HPOA entries support a positive tag for that specific finding?",
+      "category": "Phenotype · Archive finding",
+      "answer": "no",
+      "evidence": [
+        [
+          "H0570"
+        ]
+      ]
+    },
+    {
+      "id": "CH03",
+      "question": "A registry reviewer wants to collapse neurofibroma under a single status for Legius syndrome. Across the linked HPOA records, is neurofibroma positively annotated for Legius syndrome?",
+      "category": "Phenotype · Archive finding",
+      "answer": "conflict",
+      "evidence": [
+        [
+          "H0531",
+          "H0551"
+        ]
+      ]
+    },
+    {
+      "id": "CH04",
+      "question": "A report just says glioma, with no tumor site specified, for a child already diagnosed with Legius syndrome. Can the archive supply a positive HPOA entry for the exact finding glioma for this diagnosis?",
+      "category": "Phenotype · Archive finding",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CH05",
+      "question": "A hepatology case has neutral lipid storage myopathy and hepatic steatosis on imaging. Is hepatic steatosis positively annotated for this condition in the linked HPOA archive?",
+      "category": "Phenotype · Archive finding",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0457"
+        ],
+        [
+          "H0486"
+        ]
+      ]
+    },
+    {
+      "id": "CH06",
+      "question": "A reviewer is checking whether an obesity entry copied from a problem list is an established archive feature of neutral lipid storage myopathy. Does HPOA positively annotate obesity for it?",
+      "category": "Phenotype · Archive finding",
+      "answer": "no",
+      "evidence": [
+        [
+          "H0487"
+        ]
+      ]
+    },
+    {
+      "id": "CH07",
+      "question": "A patient with neutral lipid storage myopathy is referred to dermatology for ichthyosis. Across the condition's linked HPOA records, is ichthyosis a positive annotation?",
+      "category": "Phenotype · Archive finding",
+      "answer": "conflict",
+      "evidence": [
+        [
+          "H0473",
+          "H0503"
+        ]
+      ]
+    },
+    {
+      "id": "CH08",
+      "question": "The dermatology referral specifies congenital nonbullous ichthyosiform erythroderma. Can a reviewer find this exact finding positively annotated for neutral lipid storage myopathy in its linked HPOA entries?",
+      "category": "Phenotype · Archive finding",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CH09",
+      "question": "During chart coding for acrokeratosis verruciformis, a reviewer wants to attach the phenotype term acrokeratosis. Is it explicitly positive in HPOA for this diagnosis?",
+      "category": "Phenotype · Archive finding",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0083"
+        ]
+      ]
+    },
+    {
+      "id": "CH10",
+      "question": "A pathology note for acrokeratosis verruciformis names parakeratosis. Does the linked HPOA archive support treating parakeratosis as positively recorded for this diagnosis?",
+      "category": "Phenotype · Archive finding",
+      "answer": "no",
+      "evidence": [
+        [
+          "H0085"
+        ]
+      ]
+    },
+    {
+      "id": "CH11",
+      "question": "A pathology report mentions acantholysis in a patient with acrokeratosis verruciformis. Is there a positive annotation for it across the linked HPOA records for the condition?",
+      "category": "Phenotype · Archive finding",
+      "answer": "conflict",
+      "evidence": [
+        [
+          "H0082",
+          "H0093"
+        ]
+      ]
+    },
+    {
+      "id": "CH12",
+      "question": "A chart reviewer sees palmoplantar blistering and acrokeratosis verruciformis on the same chart. Is there a positive HPOA entry for that exact blistering finding under this diagnosis?",
+      "category": "Phenotype · Archive finding",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CH13",
+      "question": "A physical therapist describes a steppage gait in a patient followed for tibial muscular dystrophy. Does the linked HPOA archive record that gait finding positively for this condition?",
+      "category": "Phenotype · Archive finding",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0358"
+        ],
+        [
+          "H0369"
+        ]
+      ]
+    },
+    {
+      "id": "CH14",
+      "question": "A transfer summary for tibial muscular dystrophy has respiratory failure copied into a list of expected syndrome features. Does the linked HPOA archive positively annotate respiratory failure for this diagnosis?",
+      "category": "Phenotype · Archive finding",
+      "answer": "no",
+      "evidence": [
+        [
+          "H0367"
+        ]
+      ]
+    },
+    {
+      "id": "CH15",
+      "question": "An adult with tibial muscular dystrophy has a separate cardiology referral. Before summarizing the archive, can the reviewer mark cardiomyopathy as a positive HPOA annotation across the linked records?",
+      "category": "Phenotype · Archive finding",
+      "answer": "conflict",
+      "evidence": [
+        [
+          "H0357",
+          "H0365"
+        ]
+      ]
+    },
+    {
+      "id": "CH16",
+      "question": "A neuromuscular consult describes intrinsic hand muscle atrophy in a patient with tibial muscular dystrophy. Can the exact hand finding be cited as positively recorded on one of this diagnosis's linked HPOA records?",
+      "category": "Phenotype · Archive finding",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CH17",
+      "question": "A pediatric genetics visit for RAPADILINO syndrome documents recurrent diarrhea. Does the condition's linked HPOA archive include diarrhea as a positive finding?",
+      "category": "Phenotype · Archive finding",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0135"
+        ],
+        [
+          "H0152"
+        ]
+      ]
+    },
+    {
+      "id": "CH18",
+      "question": "A template for RAPADILINO syndrome prepopulates intellectual disability. Is that feature positively annotated in the diagnosis's HPOA entries?",
+      "category": "Phenotype · Archive finding",
+      "answer": "no",
+      "evidence": [
+        [
+          "H0150"
+        ]
+      ]
+    },
+    {
+      "id": "CH19",
+      "question": "Skin findings are under review for a child with RAPADILINO syndrome. Does the linked HPOA archive positively annotate poikiloderma for the syndrome?",
+      "category": "Phenotype · Archive finding",
+      "answer": "conflict",
+      "evidence": [
+        [
+          "H0131",
+          "H0149"
+        ]
+      ]
+    },
+    {
+      "id": "CH20",
+      "question": "On exam a specialist documents absent eyelashes in a patient with RAPADILINO syndrome. Is this exact observation positively annotated for that syndrome in HPOA?",
+      "category": "Phenotype · Archive finding",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CH25",
+      "question": "The case conference slide for Bazex-Dupre-Christol syndrome lists edema and milia as evidence from one Orphanet entry. Can the linked archive supply two positive annotations on the same Orphanet record for that pair?",
+      "category": "Phenotype · Same source record",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CH26",
+      "question": "A second draft of the Bazex-Dupre-Christol case slide lists edema and anemia. Can both findings be cited positively from one linked Orphanet HPOA record?",
+      "category": "Phenotype · Same source record",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0276",
+          "H0280"
+        ]
+      ]
+    },
+    {
+      "id": "CH27",
+      "question": "An intake summary for syndromic X-linked intellectual disability 5 groups strabismus and myopathy under one Orphanet citation. Is there a linked Orphanet HPOA record that positively documents both?",
+      "category": "Phenotype · Same source record",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CH28",
+      "question": "The case presenter checks a revised combination of long face and myopathy for syndromic X-linked intellectual disability 5. Can both positive findings be traced to one linked Orphanet record?",
+      "category": "Phenotype · Same source record",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0340",
+          "H0353"
+        ]
+      ]
+    },
+    {
+      "id": "CH29",
+      "question": "A registrar is validating a cohort rule for Fontaine progeroid syndrome. Would one linked Orphanet HPOA record supply both positive annotations for epicanthus and nystagmus?",
+      "category": "Phenotype · Same source record",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CH30",
+      "question": "A trainee checks whether the combination of epicanthus and strabismus can be sourced together when discussing Fontaine progeroid syndrome. Does one linked Orphanet record positively annotate both?",
+      "category": "Phenotype · Same source record",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0704",
+          "H0708"
+        ]
+      ]
+    },
+    {
+      "id": "CH37",
+      "question": "A genetics conference slide cites Orphanet for neurofibroma in Legius syndrome. Looking only at the linked Orphanet record, does its HPOA annotation mark neurofibroma as present?",
+      "category": "Phenotype · Named source record",
+      "answer": "no",
+      "evidence": [
+        [
+          "H0551"
+        ]
+      ]
+    },
+    {
+      "id": "CH38",
+      "question": "A neuromuscular author needs an OMIM-specific citation for cardiomyopathy in tibial muscular dystrophy. Does the linked OMIM record have a positive HPOA annotation for it?",
+      "category": "Phenotype · Named source record",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0357"
+        ]
+      ]
+    },
+    {
+      "id": "CH39",
+      "question": "An endocrine note points the reader specifically to Orphanet for hypothyroidism due to TSH receptor mutations. Does that linked Orphanet HPOA record positively annotate goiter?",
+      "category": "Phenotype · Named source record",
+      "answer": "no",
+      "evidence": [
+        [
+          "H0167"
+        ]
+      ]
+    },
+    {
+      "id": "CH40",
+      "question": "A pathology review needs the OMIM side of the acrokeratosis verruciformis annotation. Does the linked OMIM record carry a positive acantholysis finding in HPOA?",
+      "category": "Phenotype · Named source record",
+      "answer": "yes",
+      "evidence": [
+        [
+          "H0082"
+        ]
+      ]
+    },
+    {
+      "id": "CP01",
+      "question": "A caregiver reading a discharge note uses the name acetaminophen. The dispensary needs to know whether the Jan Aushadhi catalog has an oral suspension listing acetaminophen with ibuprofen. Is there such an entry?",
+      "category": "Dispensing · Ingredient alias",
+      "answer": "yes",
+      "evidence": [
+        [
+          "P0148"
+        ]
+      ]
+    },
+    {
+      "id": "CP02",
+      "question": "A medication list uses the name acetylsalicylic acid, while the pharmacy shelf card says aspirin 325 mg. Does the plain 325 mg listing in the Jan Aushadhi catalog spell out acetylsalicylic acid?",
+      "category": "Dispensing · Ingredient alias",
+      "answer": "yes",
+      "evidence": [
+        [
+          "P0095"
+        ]
+      ]
+    },
+    {
+      "id": "CP03",
+      "question": "A pharmacy assistant is counting packages after a refill order for plain gastro-resistant aspirin 150 mg. Does the archived Jan Aushadhi catalog specify ten tablets in each pack?",
+      "category": "Dispensing · Pack size",
+      "answer": "no",
+      "evidence": [
+        [
+          "P0002"
+        ]
+      ]
+    },
+    {
+      "id": "CP04",
+      "question": "A procurement sheet lists plain amoxicillin 250 mg and 500 mg in the capsule column, with “10 per pack” on both lines. Does the Jan Aushadhi catalog support both entries, including the spelling amoxycillin?",
+      "category": "Dispensing · Strength comparison",
+      "answer": "yes",
+      "evidence": [
+        [
+          "P0026",
+          "P0027"
+        ]
+      ]
+    },
+    {
+      "id": "CP05",
+      "question": "Two cartons in a dispensing tray are labeled 500 mg amoxicillin and 500 mg amoxicillin with 125 mg clavulanate. Does the Jan Aushadhi catalog describe both listed products as capsules?",
+      "category": "Dispensing · Form comparison",
+      "answer": "no",
+      "evidence": [
+        [
+          "P0027",
+          "P0022"
+        ]
+      ]
+    },
+    {
+      "id": "CP06",
+      "question": "A unit stock count assumes a box of the higher-strength plain azithromycin tablets contains fewer tablets. Comparing the 500 mg and 250 mg Jan Aushadhi listings, is that assumption supported?",
+      "category": "Dispensing · Pack comparison",
+      "answer": "yes",
+      "evidence": [
+        [
+          "P0012",
+          "P0030"
+        ]
+      ]
+    },
+    {
+      "id": "CP07",
+      "question": "A packing slip puts plain pantoprazole 40 mg tablets and a 40 mg vial into the same oral tablet bin. Are both of those catalog entries classified as tablets?",
+      "category": "Dispensing · Form comparison",
+      "answer": "no",
+      "evidence": [
+        [
+          "P0039",
+          "P0040"
+        ]
+      ]
+    },
+    {
+      "id": "CP08",
+      "question": "A pharmacist is mapping two strengths of plain atorvastatin onto a stock form using ten-tablet packs. Are both 10 mg and 20 mg available as ten-tablet listings in the archived Jan Aushadhi catalog?",
+      "category": "Dispensing · Strength comparison",
+      "answer": "yes",
+      "evidence": [
+        [
+          "P0048",
+          "P0049"
+        ]
+      ]
+    },
+    {
+      "id": "CP09",
+      "question": "A dispensary wants to copy the pack quantity when going from the plain 5 mg to the plain 10 mg lisinopril stock line. Do the Jan Aushadhi listings give the same tablet count for each?",
+      "category": "Dispensing · Pack comparison",
+      "answer": "no",
+      "evidence": [
+        [
+          "P0053",
+          "P0113"
+        ]
+      ]
+    },
+    {
+      "id": "CP10",
+      "question": "The pediatric dispensary reconciles vitamin D3 liquids listed as cholecalciferol 400 IU/mL and 800 IU/mL. Does the archived catalog show both in 15 mL packs?",
+      "category": "Dispensing · Ingredient alias and strength",
+      "answer": "yes",
+      "evidence": [
+        [
+          "P0102",
+          "P0101"
+        ]
+      ]
+    },
+    {
+      "id": "CP11",
+      "question": "A trainee entered “100 IU total” for a 3 mL insulin glargine cartridge in a stock check. Does the concentration stated in the Jan Aushadhi catalog support 100 IU in the entire cartridge?",
+      "category": "Dispensing · Strength unit",
+      "answer": "no",
+      "evidence": [
+        [
+          "P0056"
+        ]
+      ]
+    },
+    {
+      "id": "CP12",
+      "question": "A technician is correcting a shelf map that merged oral and inhaled salbutamol products. Does the Jan Aushadhi catalog list single-ingredient salbutamol both as an inhalation product and as a syrup?",
+      "category": "Dispensing · Form comparison",
+      "answer": "yes",
+      "evidence": [
+        [
+          "P0044",
+          "P0046"
+        ]
+      ]
+    },
+    {
+      "id": "CP13",
+      "question": "Someone updating a formulary assumes the Jan Aushadhi omeprazole 20 mg plus domperidone packages differ only in having ten or fifteen capsules. Do the two entries give the same domperidone strength?",
+      "category": "Dispensing · Combination strength",
+      "answer": "no",
+      "evidence": [
+        [
+          "P0037",
+          "P0160"
+        ]
+      ]
+    },
+    {
+      "id": "CP14",
+      "question": "An orders desk receives a 200 mL oral rehydration product in a tetra pack and writes instructions for mixing powder. Is the corresponding archived Jan Aushadhi listing described as a powder for mixing?",
+      "category": "Dispensing · Form comparison",
+      "answer": "no",
+      "evidence": [
+        [
+          "P0228"
+        ]
+      ]
+    },
+    {
+      "id": "CP15",
+      "question": "The refill message just says “azithromycin tablets”, with no strength or pack photo. Can the Jan Aushadhi catalog establish that the message refers to a six-tablet pack?",
+      "category": "Dispensing · Ambiguous pack",
+      "answer": "unknown",
+      "evidence": [
+        [
+          "P0012",
+          "P0030"
+        ]
+      ]
+    },
+    {
+      "id": "CP16",
+      "question": "The chart says “metformin 500 mg tablets” and the patient cannot identify their box. Can the Jan Aushadhi listings establish that this is the prolonged-release product?",
+      "category": "Dispensing · Ambiguous release",
+      "answer": "unknown",
+      "evidence": [
+        [
+          "P0034",
+          "P0058"
+        ]
+      ]
+    },
+    {
+      "id": "CP17",
+      "question": "A caregiver plans to collect a 15-tablet pack of paracetamol 650 mg from a local Jan Aushadhi counter today. Can the archived list tell them whether that pack is currently on the shelf there?",
+      "category": "Dispensing · Unrecorded availability",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CP18",
+      "question": "At intake the patient calls an old inhaler Ventolin. Can a plain Jan Aushadhi catalog entry for salbutamol 100 micrograms identify that brand?",
+      "category": "Dispensing · Unrecorded brand",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CP19",
+      "question": "A pharmacist is checking whether a plain 40 mg gastro-resistant pantoprazole tablet has a score line before answering a question about the product. Is that physical detail determinable from its archived Jan Aushadhi listing?",
+      "category": "Dispensing · Unrecorded tablet detail",
+      "answer": "unknown",
+      "evidence": []
+    },
+    {
+      "id": "CP20",
+      "question": "A discharge order requests oral rehydration salts in sachets, but the flavor is missing. Can the Jan Aushadhi list identify which listed pack was meant as the orange-flavored one?",
+      "category": "Dispensing · Ambiguous product",
+      "answer": "unknown",
+      "evidence": [
+        [
+          "P0054",
+          "P0246"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "CM01": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M01"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM02": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M02"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM03": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M03"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM04": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M04"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM05": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M05"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM06": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M06"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM07": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M07"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM08": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M08"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM09": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M09"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM10": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M10"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM11": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M11"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM12": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M12"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM13": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M13"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM14": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M14"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM15": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M15"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM16": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M16"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM17": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M17"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM18": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M18"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM19": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M19"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM20": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M20"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM21": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M21"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM22": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M22"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM23": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M23"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM24": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M24"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM25": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M25"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM26": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M26"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM27": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M27"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM28": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M28"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM29": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M29"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM30": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M30"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM31": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M31"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM32": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M32"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM33": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M33"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM34": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M34"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM35": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M35"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM36": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M36"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM37": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M37"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM38": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M38"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM39": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M39"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM40": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "M40"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CM41": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M29",
+        "M31"
+      ],
+      "note": "Kidney-risk indication in type 2 diabetes with CKD and family history of medullary thyroid carcinoma as a contraindication."
+    },
+    "CM42": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M13",
+        "M15"
+      ],
+      "note": "Below-30 eGFR contraindication and a separate carbonic anhydrase inhibitor warning that names topiramate."
+    },
+    "CM43": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M21",
+        "M22"
+      ],
+      "note": "Discontinue on detection of pregnancy and do not administer within 36 hours of switching to or from sacubitril/valsartan."
+    },
+    "CM44": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M36",
+        "M11"
+      ],
+      "note": "Regular INR for all treated patients and the separate lack of short-term oral-anticoagulant interaction studies."
+    },
+    "CM45": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M08",
+        "M07"
+      ],
+      "note": "The IV product lists fever reduction and the oral Drug Facts label bars use with other acetaminophen products."
+    },
+    "CM46": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M19",
+        "M18"
+      ],
+      "note": "Adult indication for the triple combination and a pediatric subsection naming the H. pylori evidence gap."
+    },
+    "CM47": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M32",
+        "M33"
+      ],
+      "note": "Patients aged 10 and older with type 2 diabetes and the four-week contraception provision after each dose escalation."
+    },
+    "CM48": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M40",
+        "M23"
+      ],
+      "note": "CABG contraindication in the ibuprofen warning and increased renal impairment risk with NSAIDs in the lisinopril interaction section."
+    },
+    "CM49": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M25",
+        "M24"
+      ],
+      "note": "Vasospastic angina indication and a separate pediatric statement that under-six blood-pressure effects are unknown."
+    },
+    "CM50": {
+      "origin": "paired source audit",
+      "sourceCases": [
+        "M38",
+        "M39"
+      ],
+      "note": "The drug is unindicated for pyelonephritis, and magnesium trisilicate reduces the rate and extent of absorption."
+    },
+    "CH01": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H01"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH02": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H02"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH03": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H03"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH04": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H04"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH05": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H05"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH06": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H06"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH07": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H07"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH08": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H08"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH09": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H09"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH10": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H10"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH11": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H11"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH12": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H12"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH13": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H13"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH14": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H14"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH15": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H15"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH16": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H16"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH17": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H17"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH18": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H18"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH19": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H19"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH20": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H20"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH25": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H25"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH26": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H26"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH27": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H27"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH28": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H28"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH29": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H29"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH30": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H30"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH37": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H37"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH38": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H38"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH39": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H39"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CH40": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "H40"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP01": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P01"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP02": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P02"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP03": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P03"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP04": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P04"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP05": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P05"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP06": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P06"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP07": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P07"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP08": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P08"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP09": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P09"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP10": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P10"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP11": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P11"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP12": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P12"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP13": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P13"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP14": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P14"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP15": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P15"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP16": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P16"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP17": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P17"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP18": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P18"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP19": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P19"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    },
+    "CP20": {
+      "origin": "scoped adaptation",
+      "sourceCases": [
+        "P20"
+      ],
+      "note": "Fictional case context. The archived proposition and sufficient source sets are preserved."
+    }
+  }
+}

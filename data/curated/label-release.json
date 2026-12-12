@@ -1,0 +1,120 @@
+{
+  "export_date": "2026-12-11",
+  "partitions": [
+    {
+      "display_name": "/drug/label (part 1 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0001-of-0014.json.zip",
+      "size_mb": "130.06",
+      "records": 20000,
+      "sha256": "a4d6111be2662059bf52959c03940e7b3cb9baa3220ebc3a25850a678328f75b",
+      "bytes": 136374210
+    },
+    {
+      "display_name": "/drug/label (part 2 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0002-of-0014.json.zip",
+      "size_mb": "144.27",
+      "records": 20000,
+      "sha256": "d62ea25437230f9c8b39650df8cbb1eb4469a1b7bc59bf5c3622a45777be0a90",
+      "bytes": 151275304
+    },
+    {
+      "display_name": "/drug/label (part 3 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0003-of-0014.json.zip",
+      "size_mb": "135.48",
+      "records": 20000,
+      "sha256": "51ee55d8265ef31e1730d2247b720ba5b3e3dd39c8510f608188f234885900e0",
+      "bytes": 142061512
+    },
+    {
+      "display_name": "/drug/label (part 4 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0004-of-0014.json.zip",
+      "size_mb": "136.58",
+      "records": 20000,
+      "sha256": "3fbc8c646cf302268be46c75d58cbb4d07306c7e72b70f9a3fe1b9ef587b46ed",
+      "bytes": 143214777
+    },
+    {
+      "display_name": "/drug/label (part 5 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0005-of-0014.json.zip",
+      "size_mb": "125.86",
+      "records": 20000,
+      "sha256": "2b5fd4fbec1e32f3c0be34140f195afa867e6239efbfa842c0306c8b257a60b3",
+      "bytes": 131977372
+    },
+    {
+      "display_name": "/drug/label (part 6 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0006-of-0014.json.zip",
+      "size_mb": "140.04",
+      "records": 20000,
+      "sha256": "39fe644ef742f67376f7bf2beb0a96df8b8877aa0b43bddbea8ecca583e53749",
+      "bytes": 146845310
+    },
+    {
+      "display_name": "/drug/label (part 7 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0007-of-0014.json.zip",
+      "size_mb": "137.97",
+      "records": 20000,
+      "sha256": "40bdc93c70ecc353ed84dc35b19327b531877f07570127d2260eb2e12d41c9ed",
+      "bytes": 144674314
+    },
+    {
+      "display_name": "/drug/label (part 8 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0008-of-0014.json.zip",
+      "size_mb": "136.44",
+      "records": 20000,
+      "sha256": "827ddaa9d451ab5d05023065c37fedf622da1dfb2c5ecdd1cc05c1ae0435470c",
+      "bytes": 143070668
+    },
+    {
+      "display_name": "/drug/label (part 9 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0009-of-0014.json.zip",
+      "size_mb": "127.48",
+      "records": 20000,
+      "sha256": "7eafe5b9fde3d7ff12995e736153d0bbbc9b06060caaa0893b1c07667b028664",
+      "bytes": 133675333
+    },
+    {
+      "display_name": "/drug/label (part 10 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0010-of-0014.json.zip",
+      "size_mb": "134.63",
+      "records": 20000,
+      "sha256": "6a8d495d35e3548da0e1718e6285aa3210bab01693be3aa6b94891a257699368",
+      "bytes": 141168930
+    },
+    {
+      "display_name": "/drug/label (part 11 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0011-of-0014.json.zip",
+      "size_mb": "138.26",
+      "records": 20000,
+      "sha256": "b1ba0ab248502955129ed54755baa7c0c781fa1501a73bad2c3398a3c5806f01",
+      "bytes": 144976223
+    },
+    {
+      "display_name": "/drug/label (part 12 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0012-of-0014.json.zip",
+      "size_mb": "135.71",
+      "records": 20000,
+      "sha256": "58e1de59f423a96b7edfe1b25f4bf79638c15a9fba7d598fe8de9a3cf8050eac",
+      "bytes": 142299661
+    },
+    {
+      "display_name": "/drug/label (part 13 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0013-of-0014.json.zip",
+      "size_mb": "126.39",
+      "records": 20000,
+      "sha256": "58e1febc9c5f5f9586831af339933f6e1e20e698ff0e5abadfaca23ba470269c",
+      "bytes": 132527748
+    },
+    {
+      "display_name": "/drug/label (part 14 of 14)",
+      "file": "https://download.open.fda.gov/drug/label/drug-label-0014-of-0014.json.zip",
+      "size_mb": "44.20",
+      "records": 5657,
+      "sha256": "ae08a70140f3852a209b944a5cd4c054e6aec076390eb60f210cc3e42f472045",
+      "bytes": 46351676
+    }
+  ],
+  "total_records": 265657,
+  "index_sha256": "5ecdcc6c5a570fef33de3ac8dcae89b8b8670ae96f29c0ae4d414ee0601defa7",
+  "sections_sha256": "60a041f16a9e2dcf8f3f9637f7be78ff0c31b44a8b9bee7a64579e65be3872ac"
+}

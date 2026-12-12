@@ -1,0 +1,2191 @@
+{
+  "source": "Wikidata",
+  "attribution": "Wikidata contributors",
+  "license": "CC0-1.0",
+  "terms_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+  "source_url": "https://www.wikidata.org/wiki/Special:EntityData/{item}.json?revision={revision}",
+  "selection": "Both endpoints of name matches reaching different retained Wikidata items",
+  "properties": {
+    "P3345": "RxNorm CUI",
+    "P715": "DrugBank ID",
+    "P652": "UNII"
+  },
+  "wdqs_sha256": "9f5c6ec252d5e753450e690cc209c8e9dae1c5427a680b438d07e18b1b6c1c53",
+  "items": {
+    "Q101423457": {
+      "label": "1-[(E)-[5-(4-nitrophenyl)furan-2-yl]methylideneamino]imidazolidine-2,4-dione",
+      "revision": 2425181031,
+      "modified": "2025-11-03T21:11:22Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425181031",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q101423457$35E7E7C2-F7AE-4DF6-972F-13123C7A0FE1",
+          "value": "DB01219",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q101423457$54B1C259-7BC6-4393-B794-183492BF038E",
+          "value": "F64QU97QCR",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q1038115": {
+      "label": "homatropine",
+      "revision": 2448462357,
+      "modified": "2025-12-29T06:01:42Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2448462357",
+      "P3345": [
+        {
+          "id": "Q1038115$2ECE5B57-D5D2-4912-81DD-5E448D6E1C1B",
+          "value": "27084",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 0
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q1038115$F27E1AEF-87F1-4942-8CC0-2F70B1380964",
+          "value": "8QS6WCL55Z",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 0
+        }
+      ]
+    },
+    "Q105136630": {
+      "label": "velban",
+      "revision": 2510498001,
+      "modified": "2026-06-25T20:17:46Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2510498001",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q105136630$208E6840-1625-40BC-9593-521EA2A2BB5B",
+          "value": "DB00570",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q105136630$D8A75867-A1BF-4C2B-9792-9482B6458CB4",
+          "value": "5V9KLZ54CY",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q106029850": {
+      "label": "(E)-methazolamide",
+      "revision": 2426187147,
+      "modified": "2025-11-05T20:29:00Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2426187147",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q106029850$F58DDC4F-A9C0-4583-AEE2-E3875E186992",
+          "value": "DB00703",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q106029850$75F3B102-2CB8-4F4B-B687-FE8DF05CCD6E",
+          "value": "W733B0S9SD",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q106039245": {
+      "label": "(1R,3r,5S)-8-methyl-8-azabicyclo[3.2.1]octan-3-yl 2-hydroxy-2-phenylacetate",
+      "revision": 2425192117,
+      "modified": "2025-11-03T21:42:45Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425192117",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q106039245$B23A6047-30C2-4365-8B8E-064FB771C735",
+          "value": "DB11181",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q106039245$321A7527-2788-43B1-AFE8-F18CC8469DA2",
+          "value": "8QS6WCL55Z",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q111242331": {
+      "label": "fidaxomicin",
+      "revision": 2510484876,
+      "modified": "2026-06-25T19:48:19Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2510484876",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q111242331$EE4AA4CD-7E81-473B-88B7-A1E670F2ACBF",
+          "value": "DB08874",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q111242331$2EF8858F-79A6-479D-A1D2-D07AF8835619",
+          "value": "Z5N076G8YQ",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q1149099": {
+      "label": "methazolamide",
+      "revision": 2581125480,
+      "modified": "2026-12-11T18:48:39Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2581125480",
+      "P3345": [
+        {
+          "id": "Q1149099$9912DF75-738E-4938-A1D5-661D2C2D3F41",
+          "value": "6826",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": []
+    },
+    "Q126673070": {
+      "label": "Ferumoxides",
+      "revision": 2425172377,
+      "modified": "2025-11-03T20:46:21Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425172377",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q126673070$8D6EC802-0F4A-4E39-807A-FE54F65F62D7",
+          "value": "DB06215",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q126673070$BF53F628-9C95-4141-B0CD-8ABFEB07AEEC",
+          "value": "XM0M87F357",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        },
+        {
+          "id": "Q126673070$EA95295A-5DC5-4B0E-A33C-0824ABF42B3E",
+          "value": "CLH5FT6412",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        },
+        {
+          "id": "Q126673070$FD6CBB21-70F9-44BA-B86B-731E1B9384ED",
+          "value": "G6N3J05W84",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q139307": {
+      "label": "calcifediol",
+      "revision": 2547872230,
+      "modified": "2026-09-20T05:04:07Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2547872230",
+      "P3345": [
+        {
+          "id": "Q139307$66E2F4E8-77DA-436B-82B1-E2A2D0E0638D",
+          "value": "1855064",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q139307$DD0F0454-0D2A-4A41-908D-2279839B076A",
+          "value": "DB00146",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q139307$AEBE8B02-D106-401C-B860-D3D93A879237",
+          "value": "T0WXW8F54E",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q139540184": {
+      "label": "(E)-furazolidone",
+      "revision": 2487862536,
+      "modified": "2026-05-05T19:18:49Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2487862536",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q139540184$7BF6EEE8-68A3-4718-B1B6-718A9E9AFA7A",
+          "value": "DB00614",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q139540184$121648FD-5B3A-4AF7-A28A-BC262E1092F8",
+          "value": "5J9CPU3RE0",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q163901": {
+      "label": "cefixime",
+      "revision": 2538506616,
+      "modified": "2026-08-31T05:46:00Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2538506616",
+      "P3345": [
+        {
+          "id": "Q163901$5233FF0D-91C1-404A-A126-9F2544C9FF3E",
+          "value": "1546021",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q163901$AFF57980-5C8E-44BA-A7A5-7F8B34E074B6",
+          "value": "DB00671",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q163901$720E6157-1990-4DAF-BD08-1856F96C3A5F",
+          "value": "XZ7BG04GJX",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q18225": {
+      "label": "vitamin A",
+      "revision": 2575766086,
+      "modified": "2026-11-28T12:13:18Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2575766086",
+      "P3345": [
+        {
+          "id": "Q18225$d99db4b4-4998-b1c0-e5ad-6020a4f539f6",
+          "value": "11246",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 0
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q18225$67FC564D-1130-49A2-B10F-4CA8F0CE0C97",
+          "value": "81G40H8B0T",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 0
+        }
+      ]
+    },
+    "Q204639": {
+      "label": "zinc acetate",
+      "revision": 2564702526,
+      "modified": "2026-11-04T13:17:49Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2564702526",
+      "P3345": [
+        {
+          "id": "Q204639$9A767088-7CEE-432F-8336-3919CFD86D22",
+          "value": "1299637",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q204639$0778D4F0-979D-4038-B1D1-8E88D683F306",
+          "value": "DB14487",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q204639$1AAD4C67-6D8B-4091-BEE6-18E5B62B532B",
+          "value": "H2ZEY72PME",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q211737": {
+      "label": "sodium sulfate",
+      "revision": 2564703318,
+      "modified": "2026-11-04T13:20:50Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2564703318",
+      "P3345": [
+        {
+          "id": "Q211737$74BFDE81-9CE5-4119-ACED-122C7EFADFFD",
+          "value": "1299926",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q211737$10E770AB-F1B4-4CA0-B745-D306F10FA959",
+          "value": "DB09472",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q211737$CDAB09DE-37DA-4695-819D-ADB58F318F26",
+          "value": "36KCS0R750",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q218507": {
+      "label": "zoledronic acid",
+      "revision": 2550173711,
+      "modified": "2026-09-27T21:23:50Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2550173711",
+      "P3345": [
+        {
+          "id": "Q218507$9C69870E-819D-4977-AF09-FB8294816C38",
+          "value": "1546014",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q218507$5494C4B8-29BF-48B5-BBD8-C4D1AFA3AAB4",
+          "value": "DB00399",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q218507$3370AFAA-59C0-4C2C-8873-731B0E22EC52",
+          "value": "70HZ18PH24",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q2351742": {
+      "label": "lithium citrate",
+      "revision": 2507917114,
+      "modified": "2026-06-19T13:51:33Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2507917114",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q2351742$05E99385-BC51-4455-BEB7-F797E99EAC5B",
+          "value": "DB14507",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q2351742$17F47177-D1E7-4381-BFAC-602CC7A20CC6",
+          "value": "3655633623",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q2370426": {
+      "label": "dinitrogen",
+      "revision": 2549576533,
+      "modified": "2026-09-26T08:13:05Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2549576533",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q2370426$7440D272-43A5-403F-B282-D21779F8E756",
+          "value": "DB09152",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q2370426$A2B4EAAB-F435-4747-A1CF-94E4D4384250",
+          "value": "N762921K75",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q2467555": {
+      "label": "furazolidone",
+      "revision": 2564642120,
+      "modified": "2026-11-04T09:54:03Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2564642120",
+      "P3345": [
+        {
+          "id": "Q2467555$C6185420-17AB-43A3-B2F0-3530B69E4825",
+          "value": "4601",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": []
+    },
+    "Q251698": {
+      "label": "amifostine",
+      "revision": 2575768732,
+      "modified": "2026-11-28T12:25:31Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2575768732",
+      "P3345": [
+        {
+          "id": "Q251698$734126F4-AB44-4E06-BE15-8FFD7BFC5EF2",
+          "value": "1545987",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q251698$AAEDEBF1-F3B5-4669-8707-B03492C7D167",
+          "value": "DB01143",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q251698$66A77D5E-277A-4BDC-B290-193F68EC7F4A",
+          "value": "ILA426L95O",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27074501": {
+      "label": "argatroban",
+      "revision": 2507992481,
+      "modified": "2026-06-19T17:08:03Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2507992481",
+      "P3345": [
+        {
+          "id": "Q27074501$1325E41E-AB4A-4C52-B7A7-6ED5AB6332D9",
+          "value": "1546207",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q27074501$0CC2FD90-2104-4346-BBFB-8F39A0267BEC",
+          "value": "DB00278",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q27074501$A8FE9FB5-7FC3-43B1-AB48-72BE2D5570D2",
+          "value": "OCY3U280Y3",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27114267": {
+      "label": "bosentan hydrate",
+      "revision": 2508054579,
+      "modified": "2026-06-19T19:43:46Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2508054579",
+      "P3345": [
+        {
+          "id": "Q27114267$0D4289C6-6E9B-46E7-9BD2-3D633FA85162",
+          "value": "75207",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27114267$6CA02FA8-72A2-4BB2-B1DC-4BC6584E4B09",
+          "value": "Q326023R30",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27114691": {
+      "label": "mercaptopurine hydrate",
+      "revision": 2508055015,
+      "modified": "2026-06-19T19:44:49Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2508055015",
+      "P3345": [
+        {
+          "id": "Q27114691$AF2DA5B0-FA50-415F-9995-D68ADABEC63A",
+          "value": "103",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27114691$5AD244C4-A28A-452E-BE50-9D2637537208",
+          "value": "E7WED276I5",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27126748": {
+      "label": "cidofovir dihydrate",
+      "revision": 2508082720,
+      "modified": "2026-06-19T20:56:09Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2508082720",
+      "P3345": [
+        {
+          "id": "Q27126748$F465032D-3296-4FB1-A256-69AA2BF781A5",
+          "value": "83171",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27126748$1893D959-C4EC-4AE7-8E76-497D065F636C",
+          "value": "JIL713Q00N",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27126905": {
+      "label": "docetaxel trihydrate",
+      "revision": 2508083349,
+      "modified": "2026-06-19T20:57:33Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2508083349",
+      "P3345": [
+        {
+          "id": "Q27126905$0FA536AD-2BB3-4849-B6A0-94C05639672B",
+          "value": "72962",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27126905$BD869433-22A8-44DF-B1DC-81B4564502FA",
+          "value": "15H5577CQD",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27126932": {
+      "label": "enalaprilat dihydrate",
+      "revision": 2508083488,
+      "modified": "2026-06-19T20:58:02Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2508083488",
+      "P3345": [
+        {
+          "id": "Q27126932$F0664C56-E39A-4F32-970A-56D86FAC9C95",
+          "value": "3829",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27126932$5383B956-FD9A-4B76-A24C-3CFB99423270",
+          "value": "GV0O7ES0R3",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27126952": {
+      "label": "entecavir hydrate",
+      "revision": 2508083569,
+      "modified": "2026-06-19T20:58:14Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2508083569",
+      "P3345": [
+        {
+          "id": "Q27126952$836D7E41-F698-4391-B438-B99FC15020AD",
+          "value": "306266",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q27126952$A21250DB-4A90-4C20-8967-B54FC0BB96C5",
+          "value": "DBSALT001748",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 0
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q27126952$46006B75-C691-42FE-843D-BE70E7251134",
+          "value": "5968Y6H45M",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27133402": {
+      "label": "lithium citrate hydrate",
+      "revision": 2508095577,
+      "modified": "2026-06-19T21:27:06Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2508095577",
+      "P3345": [
+        {
+          "id": "Q27133402$F858DF38-1600-43D6-AD4C-F2C0962F2FA5",
+          "value": "52105",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27133402$4A4B0AFC-E970-461C-9A5C-616D39102216",
+          "value": "5Z6E9K79YV",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27139135": {
+      "label": "dasatinib monohydrate",
+      "revision": 2508118534,
+      "modified": "2026-06-19T22:29:57Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2508118534",
+      "P3345": [
+        {
+          "id": "Q27139135$7742BB92-C340-44EF-BADD-0141A7013D15",
+          "value": "475342",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27139135$673AFDA8-9A23-4968-8DDF-1CE58AC38101",
+          "value": "RBZ1571X5H",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27159078": {
+      "label": "copper(II) chloride dihydrate",
+      "revision": 2543938948,
+      "modified": "2026-09-11T11:39:44Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2543938948",
+      "P3345": [
+        {
+          "id": "Q27159078$7A5165D3-A1F8-45FC-B04B-1972BB7163B5",
+          "value": "21833",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27159078$FC913202-30C1-4ED0-A56D-06928014629D",
+          "value": "S2QG84156O",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27255739": {
+      "label": "sodium myristyl sulfate",
+      "revision": 2425272577,
+      "modified": "2025-11-04T01:45:09Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425272577",
+      "P3345": [
+        {
+          "id": "Q27255739$29c6518a-4b0e-b4f4-833c-5366c5cee16f",
+          "value": "9913",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 0
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27255739$AA58544C-3424-45A7-8DF4-B794BEBEA842",
+          "value": "2X50FW96YS",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27286305": {
+      "label": "calcifediol monohydrate",
+      "revision": 2425775226,
+      "modified": "2025-11-04T23:18:22Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425775226",
+      "P3345": [
+        {
+          "id": "Q27286305$2FC2E0D0-1F98-4630-B687-E8B9DAB25346",
+          "value": "1889",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27286305$295E4BC8-25C7-42C1-A63E-E9CBAA142AD5",
+          "value": "P6YZ13C99Q",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27290556": {
+      "label": "ferrous gluconate dihydrate",
+      "revision": 2424798826,
+      "modified": "2025-11-03T01:18:48Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2424798826",
+      "P3345": [
+        {
+          "id": "Q27290556$6F27F496-1BFF-44FF-97F9-DF8A14A81F06",
+          "value": "24942",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27290556$8D0CC5B4-6DC1-4DD5-9BDA-FD7DD2DE7DCE",
+          "value": "U1B11I423Z",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q27888097": {
+      "label": "magnesium carbonate hydrate",
+      "revision": 2424918676,
+      "modified": "2025-11-03T08:26:49Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2424918676",
+      "P3345": [
+        {
+          "id": "Q27888097$EDB9250C-7023-48E1-8848-AA2604C26807",
+          "value": "29155",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q27888097$ECB03714-E137-4601-8A79-9BDCB175730C",
+          "value": "0E53J927NA",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q282629": {
+      "label": "vinblastine",
+      "revision": 2548793416,
+      "modified": "2026-09-23T11:52:29Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2548793416",
+      "P3345": [
+        {
+          "id": "Q282629$934E493F-2EC8-4724-86F0-DA1B891F8DB9",
+          "value": "11198",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q282629$8E4C9DCE-77B0-4572-8361-4CFC139C8981",
+          "value": "5V9KLZ54CY",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q28852343": {
+      "label": "zoledronic acid monohydrate",
+      "revision": 2425714932,
+      "modified": "2025-11-04T20:51:03Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425714932",
+      "P3345": [
+        {
+          "id": "Q28852343$0F82262C-7A8C-44A6-8F66-3F39B22A69CE",
+          "value": "77655",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q28852343$526C2F0F-D419-48D4-9691-55F4FE82CDAE",
+          "value": "6XC1PAD3KF",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q29476365": {
+      "label": "zinc acetate dihydrate",
+      "revision": 2426526006,
+      "modified": "2025-11-06T13:05:03Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2426526006",
+      "P3345": [
+        {
+          "id": "Q29476365$30871D7B-9FEC-4F36-BE89-90ECB582C474",
+          "value": "58295",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q29476365$2C13A671-2339-4284-ADBA-83C0E2808CC5",
+          "value": "FM5526K07A",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q3231623": {
+      "label": "(E)-cefprozil",
+      "revision": 2507922541,
+      "modified": "2026-06-19T14:05:30Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2507922541",
+      "P3345": [
+        {
+          "id": "Q3231623$5E65E7C5-3617-4772-BF66-7D36181F924E",
+          "value": "19552",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q3231623$C9FC4C31-D6CA-4AB4-B872-50A646354CD6",
+          "value": "DB01150",
+          "snaktype": "value",
+          "rank": "deprecated",
+          "qualifiers": 1,
+          "references": 0
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q3231623$483B4F33-3C41-421D-826D-F3AE9158B62D",
+          "value": "S1SDI2FJIY",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q3964293": {
+      "label": "sodium sulfate decahydrate",
+      "revision": 2507926352,
+      "modified": "2026-06-19T14:15:24Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2507926352",
+      "P3345": [
+        {
+          "id": "Q3964293$EE23CFBC-CD86-496D-8977-B71EC7D16924",
+          "value": "36721",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q3964293$6B15DD9C-D170-4E6C-A77E-1A2218B0C858",
+          "value": "0YPR65R21J",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q407308": {
+      "label": "theophylline",
+      "revision": 2574216115,
+      "modified": "2026-11-24T00:13:54Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2574216115",
+      "P3345": [
+        {
+          "id": "Q407308$8D737045-D929-4EDD-B6AD-0BE21AEF3F7B",
+          "value": "91178",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q407308$D43B6390-B0AF-4472-A0CC-7465A7A6AAFE",
+          "value": "DB00277",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q407308$B40BAB35-0549-4AAC-9CC7-B4DEDBDADFB3",
+          "value": "0I55128JYK",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q407931": {
+      "label": "magnesium carbonate",
+      "revision": 2564718005,
+      "modified": "2026-11-04T14:18:55Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2564718005",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q407931$1AEABE34-4B72-4C27-A4AE-4A157A721233",
+          "value": "DB09481",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q407931$9F3C9DDA-3D38-4390-8CA7-2D04BAABF544",
+          "value": "0IHC698356",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q412208": {
+      "label": "lisinopril",
+      "revision": 2561425399,
+      "modified": "2026-10-27T12:55:00Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2561425399",
+      "P3345": [
+        {
+          "id": "Q412208$5AA1605B-04A9-4672-8527-1D27B436AF61",
+          "value": "1546022",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q412208$8BD476E4-8974-4C61-AC92-A2D30884D08D",
+          "value": "DB00722",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q412208$BA7E5FF0-3A81-47B7-81A3-C9528531A2C6",
+          "value": "7Q3P4BS2FD",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q412734": {
+      "label": "peramivir",
+      "revision": 2564719966,
+      "modified": "2026-11-04T14:27:24Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2564719966",
+      "P3345": [
+        {
+          "id": "Q412734$4F4A630D-2DD9-46B1-B9A6-D47F308900A2",
+          "value": "1598096",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q412734$D251EBE5-1EAC-460D-905A-FB5C143A0B6B",
+          "value": "DB06614",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q412734$BFAD4D80-6932-48B3-B451-C259EF888915",
+          "value": "IDL9Q29886",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        },
+        {
+          "id": "Q412734$C76B73E1-1636-43F8-BFB6-04499E01F9AA",
+          "value": "9ZS94HQO3B",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 3
+        }
+      ]
+    },
+    "Q418529": {
+      "label": "mercaptopurine",
+      "revision": 2553486657,
+      "modified": "2026-10-05T14:49:02Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2553486657",
+      "P3345": [
+        {
+          "id": "Q418529$224B29DE-7F5C-4CE1-B0EA-38F0ACC498FF",
+          "value": "1546028",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q418529$7BDBC6AE-F56C-4558-95B1-1738B971DB17",
+          "value": "DB01033",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q418529$DA9820D5-52C0-475D-B57C-8F2810BCF882",
+          "value": "PKK6MUZ20G",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q418586": {
+      "label": "entecavir",
+      "revision": 2563721085,
+      "modified": "2026-11-02T04:18:47Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2563721085",
+      "P3345": [
+        {
+          "id": "Q418586$6E2B3285-DDD0-46C0-AC9F-29EAC3E4D922",
+          "value": "1546027",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q418586$32A90413-E869-4BD8-A673-EF381368E73E",
+          "value": "DB00442",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q418586$B67BC8D1-8D04-407E-B963-B8B3EB90F9D2",
+          "value": "NNU2O4609D",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q419769": {
+      "label": "bosentan",
+      "revision": 2564649373,
+      "modified": "2026-11-04T10:19:50Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2564649373",
+      "P3345": [
+        {
+          "id": "Q419769$7D692B56-7711-47E0-9875-4404E1E3D73A",
+          "value": "1468845",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q419769$C941897E-17F0-4D1D-962B-A45AFF518C8C",
+          "value": "DB00559",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q419769$8EC5FF9A-3B9E-4856-A631-F586E72F172C",
+          "value": "XUL93R30K2",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q419940": {
+      "label": "dasatinib",
+      "revision": 2494468393,
+      "modified": "2026-05-19T20:29:42Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2494468393",
+      "P3345": [
+        {
+          "id": "Q419940$ED570AA7-720D-4D51-AABF-28548EA83596",
+          "value": "1546019",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q419940$E817877C-0AFD-497F-BF0D-2F16034370F2",
+          "value": "DB01254",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q419940$3FC9D2B6-4D3E-4DEC-8295-2A68F5586BC1",
+          "value": "X78UG0A0RN",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q420436": {
+      "label": "docetaxel",
+      "revision": 2425333845,
+      "modified": "2025-11-04T05:17:17Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425333845",
+      "P3345": [
+        {
+          "id": "Q420436$F5E6F98F-7FE2-4C26-9B13-2D19910DACE3",
+          "value": "1299922",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q420436$121204C8-2055-4E1F-9B81-5DF1D4AADBAE",
+          "value": "DB01248",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q420436$F58C7D19-B067-48D2-B937-8B94B6A58B73",
+          "value": "699121PHCA",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q421274": {
+      "label": "dantrolene",
+      "revision": 2507905348,
+      "modified": "2026-06-19T13:22:16Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2507905348",
+      "P3345": [
+        {
+          "id": "Q421274$6E96453F-CA3C-42C8-A722-14E4A50289DD",
+          "value": "3105",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q421274$9180FB7A-7332-4B5D-8615-5EA7FF9B0CC0",
+          "value": "F64QU97QCR",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q421670": {
+      "label": "meropenem",
+      "revision": 2578321287,
+      "modified": "2026-12-05T20:25:04Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2578321287",
+      "P3345": [
+        {
+          "id": "Q421670$0666E5F7-7E87-4039-B410-EAEFCCD44AD9",
+          "value": "1546029",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q421670$49398F80-A475-4B80-8E29-A27630B45709",
+          "value": "DB00760",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q421670$6284BBB1-A9EB-441D-8F2B-595412CFCB6E",
+          "value": "YOP6PX0BAO",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q421781": {
+      "label": "cupric chloride",
+      "revision": 2549546407,
+      "modified": "2026-09-26T06:39:32Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2549546407",
+      "P3345": [
+        {
+          "id": "Q421781$A3DF8C2C-4B55-42C3-9B74-915206F8C3EA",
+          "value": "150596",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q421781$BA409805-E8C2-45CC-8043-295EB93C454E",
+          "value": "DB09131",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q421781$E2E0456A-3B48-4BF4-9799-8BF1384FC2A6",
+          "value": "P484053J2Y",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q423445": {
+      "label": "cidofovir",
+      "revision": 2507906096,
+      "modified": "2026-06-19T13:24:00Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2507906096",
+      "P3345": [
+        {
+          "id": "Q423445$6865F05C-8CC4-4672-992B-DF0D358D27EC",
+          "value": "1546007",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q423445$8B547162-51B4-40B9-B78D-AB41A0B39D5B",
+          "value": "DB00369",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q423445$D094FED9-7858-4AF9-AAD7-0263D99AFF69",
+          "value": "768M1V522C",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q424193": {
+      "label": "levofloxacin",
+      "revision": 2572435838,
+      "modified": "2026-11-20T04:41:30Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2572435838",
+      "P3345": [
+        {
+          "id": "Q424193$B3F6D35D-12BB-4F9E-9BEF-82E60CFC0264",
+          "value": "1546009",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q424193$3070ABCC-495E-48A8-9A9F-B979554026DC",
+          "value": "DB01137",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q424193$08955294-F5C3-4FFB-B0EE-D1AFE29D4722",
+          "value": "RIX4E89Y14",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q424976": {
+      "label": "retinol",
+      "revision": 2580886050,
+      "modified": "2026-12-11T06:19:12Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2580886050",
+      "P3345": [
+        {
+          "id": "Q424976$35CC9F00-3F5A-4F44-BE5C-8BCD3C52014C",
+          "value": "1367187",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q424976$F137ECD8-2EC3-4483-87AA-78DE90A82D85",
+          "value": "DB00162",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q424976$A6524607-5C1C-4E49-9BC5-65DA24075569",
+          "value": "G2SH0XKK91",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q426132": {
+      "label": "tolvaptan",
+      "revision": 2556622687,
+      "modified": "2026-10-13T16:15:37Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2556622687",
+      "P3345": [
+        {
+          "id": "Q426132$8E30AEED-EC6B-4534-8D84-EC41072B538B",
+          "value": "358257",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q426132$E657EDC7-0FB7-4033-B207-6F0AC271A702",
+          "value": "21G72T1950",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q474880": {
+      "label": "(21R)-argatroban",
+      "revision": 2517932219,
+      "modified": "2026-07-15T22:30:31Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2517932219",
+      "P3345": [
+        {
+          "id": "Q474880$27531727-6999-494F-9D2C-095824002659",
+          "value": "15202",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q474880$C09F2731-93AC-45D6-B2DC-69580E94B900",
+          "value": "0DW7MIH1VX",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q47495698": {
+      "label": "lisinopril dihydrate",
+      "revision": 2425339937,
+      "modified": "2025-11-04T05:38:43Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425339937",
+      "P3345": [
+        {
+          "id": "Q47495698$29959EDD-4616-4A43-9AD3-C355FFE50B0B",
+          "value": "29046",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q47495698$665638BE-7016-41F9-9F2A-EFE06D0536D7",
+          "value": "E7199S1YWR",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q47495771": {
+      "label": "amifostine trihydrate",
+      "revision": 2426380166,
+      "modified": "2025-11-06T04:47:46Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2426380166",
+      "P3345": [
+        {
+          "id": "Q47495771$DB8DA4A5-43FE-4694-A4DB-13EC3002D2D0",
+          "value": "4126",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q47495771$057F5E6A-017F-46E0-AC17-327B55FF645E",
+          "value": "M487QF2F4V",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q47495774": {
+      "label": "meropenem trihydrate",
+      "revision": 2525628175,
+      "modified": "2026-08-01T11:15:10Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2525628175",
+      "P3345": [
+        {
+          "id": "Q47495774$2C7E84D2-83F2-483A-9E5C-598CBEF65BBB",
+          "value": "29561",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q47495774$EB042432-ABFA-43DE-B8CE-035C9848967C",
+          "value": "DBSALT002823",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 0
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q47495774$599A81BD-1BE3-4BCA-BF2D-9C515980CCAE",
+          "value": "FV9J3JU8B1",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q47495780": {
+      "label": "canagliflozin hemihydrate",
+      "revision": 2425768362,
+      "modified": "2025-11-04T22:56:45Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425768362",
+      "P3345": [
+        {
+          "id": "Q47495780$F3A1BE24-0BFC-4993-9037-D0620B281911",
+          "value": "1373458",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q47495780$3CE0401E-54D6-4110-AE21-B9F6AE4E3542",
+          "value": "0SAC974Z85",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q47495785": {
+      "label": "theophylline monohydrate",
+      "revision": 2425339955,
+      "modified": "2025-11-04T05:38:48Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425339955",
+      "P3345": [
+        {
+          "id": "Q47495785$3C77C79D-B158-4BB4-8F44-4F0FC0F6D274",
+          "value": "10438",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q47495785$E900ADAC-DB37-48DB-8073-E9A75CBE4E16",
+          "value": "C137DTR5RG",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q47495791": {
+      "label": "levofloxacin hemihydrate",
+      "revision": 2525627566,
+      "modified": "2026-08-01T11:13:00Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2525627566",
+      "P3345": [
+        {
+          "id": "Q47495791$BE9D6188-9F49-48AE-88DB-89F6B93404EE",
+          "value": "82122",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q47495791$2FA383E8-8574-4F89-B263-DC6457413869",
+          "value": "6GNT3Y5LMF",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q47495792": {
+      "label": "Ferumoxides",
+      "revision": 1952116009,
+      "modified": "2023-08-12T00:48:35Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/1952116009",
+      "P3345": [
+        {
+          "id": "Q47495792$F5324A69-39D8-4443-81F2-C7C5D39F71C0",
+          "value": "473387",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q47495792$d27ec263-4c57-48c5-ad20-f377a665d6db",
+          "value": "CLH5FT6412",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q47495829": {
+      "label": "peramivir trihydrate",
+      "revision": 2425578825,
+      "modified": "2025-11-04T16:25:51Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425578825",
+      "P3345": [
+        {
+          "id": "Q47495829$390761B4-E655-4DFE-8737-E70D8D8FBB7A",
+          "value": "619693",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q47495829$67DCA8D7-684C-4E7F-93E0-6213292B44B0",
+          "value": "QW7Y7ZR15U",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q5030940": {
+      "label": "canagliflozin",
+      "revision": 2568194825,
+      "modified": "2026-11-12T07:14:08Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2568194825",
+      "P3345": [
+        {
+          "id": "Q5030940$82C89A9A-AEBA-4D31-9593-AFE678DA454A",
+          "value": "1546031",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q5030940$09019AD6-AC68-43CC-9141-61C854FB7280",
+          "value": "DB08907",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q5030940$23A90573-1377-421C-9EE4-FCEF5A87B62C",
+          "value": "6S49DGR869",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q5375179": {
+      "label": "enalaprilat",
+      "revision": 2507941183,
+      "modified": "2026-06-19T14:57:11Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2507941183",
+      "P3345": [
+        {
+          "id": "Q5375179$0E1DE7EC-3A5F-44EB-AAF8-7A31FE38C655",
+          "value": "1545989",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q5375179$8818B67A-5B9F-4E6B-BEB7-57D6A90EB719",
+          "value": "DB09477",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q5375179$FFB14C5B-933B-4D46-B9C6-B2BFB4B0BF23",
+          "value": "Q508Q118JM",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q5446672": {
+      "label": "fidaxomicin",
+      "revision": 2507942119,
+      "modified": "2026-06-19T14:59:28Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2507942119",
+      "P3345": [
+        {
+          "id": "Q5446672$DBC9AB37-3D34-48E1-942E-F4578DF92D73",
+          "value": "1111103",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [],
+      "P652": [
+        {
+          "id": "Q5446672$3F58FF11-CAEA-417D-8517-56E0AAB06D5B",
+          "value": "Z5N076G8YQ",
+          "snaktype": "value",
+          "rank": "deprecated",
+          "qualifiers": 1,
+          "references": 1
+        }
+      ]
+    },
+    "Q60025382": {
+      "label": "cefixime trihydrate",
+      "revision": 2425678303,
+      "modified": "2025-11-04T19:51:37Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425678303",
+      "P3345": [
+        {
+          "id": "Q60025382$20F4AD9C-50E0-4CFA-8AD6-58EDE5A04F9A",
+          "value": "25033",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P715": [
+        {
+          "id": "Q60025382$0B50172D-D87E-4F1A-8101-BF6E457AF28A",
+          "value": "DBSALT001818",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 0
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q60025382$CBF0A16F-AF9B-423D-B668-A77F31A4FC2E",
+          "value": "97I1C92E55",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 2
+        }
+      ]
+    },
+    "Q627": {
+      "label": "nitrogen",
+      "revision": 2572954364,
+      "modified": "2026-11-21T01:49:44Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2572954364",
+      "P3345": [
+        {
+          "id": "Q627$d7b48c55-4024-9f2b-952b-e6462759de5c",
+          "value": "7456",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 0
+        }
+      ],
+      "P715": [],
+      "P652": []
+    },
+    "Q72478236": {
+      "label": "iron(II) 2,3,4,5,6-pentahydroxyhexanoate",
+      "revision": 2424881643,
+      "modified": "2025-11-03T06:29:47Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2424881643",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q72478236$BA14403B-3E53-4B39-BED5-99DC32607D36",
+          "value": "DB14488",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q72478236$3E973957-3FE6-4EA9-BBFA-0424FCCA0E37",
+          "value": "781E2AXH0K",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q72516593": {
+      "label": "(EZ)-cefprozil",
+      "revision": 2425074890,
+      "modified": "2025-11-03T15:44:00Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425074890",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q72516593$257701EC-9659-4150-9093-35923F48B399",
+          "value": "DB01150",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q72516593$F1BAA94B-5C1F-458A-8688-D227F9AC2806",
+          "value": "4W0459ZA4V",
+          "snaktype": "value",
+          "rank": "deprecated",
+          "qualifiers": 1,
+          "references": 0
+        }
+      ]
+    },
+    "Q7553377": {
+      "label": "sodium tetradecyl sulfate",
+      "revision": 2507952534,
+      "modified": "2026-06-19T15:26:05Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2507952534",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q7553377$3443997D-34A5-46E9-B82F-C92AFB1045A4",
+          "value": "DB00464",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q7553377$D58B6E1F-F2F1-49A4-B9D5-54AE2CE23E28",
+          "value": "Q1SUG5KBD6",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    },
+    "Q82096700": {
+      "label": "N-[4-[[(5R)-7-chloro-2,3,4,5-tetrahydro-5-hydroxy-1H-1-benzazepin-1-yl]carbonyl]-3-methylphenyl]-2-methylbenzamide",
+      "revision": 2425956128,
+      "modified": "2025-11-05T13:40:51Z",
+      "url": "https://www.wikidata.org/wiki/Special:PermanentLink/2425956128",
+      "P3345": [],
+      "P715": [
+        {
+          "id": "Q82096700$5D37A14D-8420-4678-AA54-120AF8EDEB93",
+          "value": "DB06212",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ],
+      "P652": [
+        {
+          "id": "Q82096700$F14F2129-3045-4930-8F9A-19B1F6B44710",
+          "value": "1E2497LPNY",
+          "snaktype": "value",
+          "rank": "normal",
+          "qualifiers": 0,
+          "references": 1
+        }
+      ]
+    }
+  }
+}

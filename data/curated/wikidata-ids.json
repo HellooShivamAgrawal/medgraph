@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "P3345": {
+      "file": "P3345.json",
+      "query": "SELECT ?item ?id WHERE { ?item wdt:P3345 ?id . }",
+      "rows": 9292,
+      "sha256": "a211e8ffa73490173c8125c0006d0440d562bee783c18bcb57423c2913f3f14b"
+    },
+    "P3841": {
+      "file": "P3841.json",
+      "query": "SELECT ?item ?id WHERE { ?item wdt:P3841 ?id . }",
+      "rows": 4940,
+      "sha256": "8e5626a19a81b9650470120d990dd68d93233a963f856b09bbf663d572dea1ea"
+    },
+    "P5270": {
+      "file": "P5270.json",
+      "query": "SELECT ?item ?id WHERE { ?item wdt:P5270 ?id . }",
+      "rows": 19521,
+      "sha256": "3c7d943f2376b30b372a494b80935bd78871090add81b0336c9db7b127be95bb"
+    },
+    "P715": {
+      "file": "P715.json",
+      "query": "SELECT ?item ?id WHERE { ?item wdt:P715 ?id . }",
+      "rows": 15347,
+      "sha256": "8f3d1beca0c6880bb3738c66daa9b2b9e65f0778c5319de6ab915cd1fbf355b5"
+    }
+  },
+  "retrieval_timezone": "Asia/Kolkata",
+  "source": {
+    "attribution": "Wikidata contributors",
+    "bytes": 307262,
+    "file": "wikidata-ids.tsv.gz",
+    "id": "wikidata-2026-12-12",
+    "license": "CC0-1.0",
+    "release": "2026-12-12",
+    "sha256": "9f5c6ec252d5e753450e690cc209c8e9dae1c5427a680b438d07e18b1b6c1c53",
+    "terms_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "url": "https://query.wikidata.org/sparql"
+  }
+}

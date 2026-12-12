@@ -1,0 +1,35 @@
+{
+  "version": "medicine-v1",
+  "sources": [
+    {"id":"sun-india-products","publisher":"Sun Pharma","title":"India Product List","jurisdiction":"India","release":"Undated manufacturer catalog","url":"https://sunpharma.com/wp-content/uploads/2021/04/INDIA-BUSINESS-product-List.pdf#page=40"},
+    {"id":"pmbi-rc199","publisher":"PMBI","title":"Procurement tender RC-199/2022, Annexure XIII","jurisdiction":"India","release":"2022 tender","url":"https://www.pmbi.co.in/tender/Proc%20eTender-199_17062022.pdf#page=61"},
+    {"id":"dailymed-amoxicillin","publisher":"DailyMed","title":"Amoxicillin prescribing information","jurisdiction":"United States","release":"Revised April 2024","url":"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63b395ca-f0ea-4429-b8aa-18f495596e4d"},
+    {"id":"dailymed-combination","publisher":"DailyMed","title":"Amoxicillin and clavulanate potassium prescribing information","jurisdiction":"United States","release":"Revised May 2024","url":"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b8a6312-ae47-45fb-ba5e-eedbc176afa0"}
+  ],
+  "ingredients": [
+    {"id":"amoxicillin","name":"Amoxicillin"},
+    {"id":"clavulanic-acid","name":"Clavulanic acid"}
+  ],
+  "formulations": [
+    {"id":"amoxicillin-oral","name":"Amoxicillin, oral"},
+    {"id":"amoxicillin-clavulanate-oral","name":"Amoxicillin with clavulanate, oral"}
+  ],
+  "products": [
+    {"id":"sun-mox-500-capsule-15","name":"Mox","detail":"500 mg capsule · 15 pack","formulation":"amoxicillin-oral","source":"sun-india-products","locator":"Page 40 · MOX 500 MG CAPSULE 15","ingredients":[{"id":"amoxicillin","strength":"500 mg"}]},
+    {"id":"sun-mox-cv-500-125-tablet-10","name":"Mox CV","detail":"500/125 mg tablet · 10 pack","formulation":"amoxicillin-clavulanate-oral","source":"sun-india-products","locator":"Page 40 · MOX CV 500/125 MG TABLET 10","ingredients":[{"id":"amoxicillin","strength":"500 mg"},{"id":"clavulanic-acid","strength":"125 mg"}]},
+    {"id":"pmbi-45-rc199","name":"Amoxycillin (PMBI)","detail":"500 mg capsule · 10 pack","formulation":"amoxicillin-oral","source":"pmbi-rc199","locator":"Page 61 · drug code 45 · historical tender","ingredients":[{"id":"amoxicillin","strength":"500 mg"}]}
+  ],
+  "histories": [
+    {"id":"serious-beta-lactam-hypersensitivity","name":"Serious penicillin allergy","detail":"A documented past severe allergic reaction to a penicillin antibiotic.","condition":""},
+    {"id":"infectious-mononucleosis","name":"Current mononucleosis","detail":"A documented current diagnosis of infectious mononucleosis.","condition":"MONDO:0005810"},
+    {"id":"prior-combination-jaundice","name":"Prior liver reaction","detail":"The fictional patient previously developed cholestatic jaundice linked to amoxicillin with clavulanate.","condition":""},
+    {"id":"history-unknown","name":"History unavailable","detail":"This fictional record has no available allergy or condition history.","condition":""}
+  ],
+  "assertions": [
+    {"id":"amox-allergy","formulation":"amoxicillin-oral","history":"serious-beta-lactam-hypersensitivity","kind":"Contraindication in U.S. label","section":"§4 · Contraindications","source":"dailymed-amoxicillin","summary":"The label lists a history of serious hypersensitivity to amoxicillin or other beta-lactams, including penicillins, as a contraindication.","reaction":""},
+    {"id":"combo-allergy","formulation":"amoxicillin-clavulanate-oral","history":"serious-beta-lactam-hypersensitivity","kind":"Contraindication in U.S. label","section":"§4.1 · Serious hypersensitivity reactions","source":"dailymed-combination","summary":"The combination label lists serious past hypersensitivity to amoxicillin, clavulanate or other beta-lactam antibacterials, including penicillins, as a contraindication.","reaction":""},
+    {"id":"amox-mono","formulation":"amoxicillin-oral","history":"infectious-mononucleosis","kind":"Condition warning in U.S. label","section":"§5.4 · Use in patients with mononucleosis","source":"dailymed-amoxicillin","summary":"The label describes a risk of skin rash when amoxicillin is used in people with mononucleosis.","reaction":"HP:0000988"},
+    {"id":"combo-prior-jaundice","formulation":"amoxicillin-clavulanate-oral","history":"prior-combination-jaundice","kind":"Contraindication in U.S. label","section":"§4.2 · Cholestatic jaundice / hepatic dysfunction","source":"dailymed-combination","summary":"The combination label lists prior cholestatic jaundice or liver dysfunction associated with this combination as a contraindication.","reaction":"HP:0000952"},
+    {"id":"combo-mono","formulation":"amoxicillin-clavulanate-oral","history":"infectious-mononucleosis","kind":"Condition warning in U.S. label","section":"§5.6 · Skin rash in patients with mononucleosis","source":"dailymed-combination","summary":"The combination label describes the risk of skin rash in patients with mononucleosis who receive amoxicillin.","reaction":"HP:0000988"}
+  ]
+}

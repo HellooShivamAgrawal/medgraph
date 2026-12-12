@@ -1,0 +1,215 @@
+{
+  "manifest_version": 1,
+  "edition": "starter",
+  "relate": "1.6.0",
+  "artifact": {
+    "file": "medgraph.rl",
+    "sha256": "142ed15d6bc00873402b902e0d2d1d500763fa388e0565d30523754db08251b8",
+    "layout": "bundle",
+    "superblock_version": 1,
+    "codec": "parquet",
+    "format_version": 9,
+    "checkpoint_lsn": 0,
+    "commit_ts": 1,
+    "total_bytes": 10207232,
+    "wal_segments": 1,
+    "node_count": 83966,
+    "rel_count": 315636,
+    "indexes": [
+      {
+        "name": "import_Disease_id",
+        "label": "Disease",
+        "property": "id"
+      },
+      {
+        "name": "import_Evidence_id",
+        "label": "Evidence",
+        "property": "id"
+      },
+      {
+        "name": "import_Phenotype_id",
+        "label": "Phenotype",
+        "property": "id"
+      },
+      {
+        "name": "import_PopulationEstimate_id",
+        "label": "PopulationEstimate",
+        "property": "id"
+      },
+      {
+        "name": "import_SourceDisease_id",
+        "label": "SourceDisease",
+        "property": "id"
+      },
+      {
+        "name": "import_SourceRelease_id",
+        "label": "SourceRelease",
+        "property": "id"
+      },
+      {
+        "name": "import_SyntheticCondition_id",
+        "label": "SyntheticCondition",
+        "property": "id"
+      },
+      {
+        "name": "import_WikidataItem_id",
+        "label": "WikidataItem",
+        "property": "id"
+      }
+    ],
+    "constraints": []
+  },
+  "counts": {
+    "nodes": {
+      "SourceRelease": 8,
+      "Disease": 31828,
+      "Phenotype": 19894,
+      "SourceDisease": 4355,
+      "PopulationEstimate": 6933,
+      "SyntheticCondition": 49,
+      "Evidence": 223,
+      "WikidataItem": 20676
+    },
+    "relationships": {
+      "IS_A": 24436,
+      "DISEASE_IS_A": 46458,
+      "ANNOTATED_WITH": 116630,
+      "EXACT_MATCH": 4319,
+      "HAS_ESTIMATE": 6933,
+      "DDX_MATCH": 9,
+      "ASKS_ABOUT": 7,
+      "DDX_HAS_EVIDENCE": 888,
+      "FOLLOW_UP_TO": 14,
+      "DDX_TRAIN_RATE": 9947,
+      "WIKIDATA_ID": 22037,
+      "DEFINED_IN": 83958
+    }
+  },
+  "sources": [
+    {
+      "id": "mondo.obo",
+      "url": "https://github.com/monarch-initiative/mondo/releases/download/v2026-12-01/mondo.obo",
+      "bytes": 53435198,
+      "sha256": "925a531c463303ea2c00e00ba9c9b36a9651ffcea288134f0bc5c40ee50d65b9",
+      "release": "2026-12-01",
+      "attribution": "Monarch Initiative and Mondo contributors",
+      "license": "CC BY 4.0",
+      "terms_url": "https://mondo.monarchinitiative.org/pages/download/"
+    },
+    {
+      "id": "hp.obo",
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/hp.obo",
+      "bytes": 10863613,
+      "sha256": "93dace952fcb3ec4728818857f6ba76bc2d5312f4d83266519b8694b8e798f22",
+      "release": "2026-09-01",
+      "attribution": "Human Phenotype Ontology Consortium, Peter Robinson, Sebastian Köhler and the Monarch Initiative",
+      "license": "HPO terms",
+      "terms_url": "https://human-phenotype-ontology.github.io/license.html"
+    },
+    {
+      "id": "phenotype.hpoa",
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/phenotype.hpoa",
+      "bytes": 35816037,
+      "sha256": "e89aa39c8f97bf5a52c5d160f9250a603681d630ade8ec2679d84ac5aece1f72",
+      "release": "2026-09-01",
+      "attribution": "Human Phenotype Ontology Consortium, Peter Robinson, Sebastian Köhler and the Monarch Initiative and Orphanet",
+      "license": "HPO terms and Orphadata CC BY 4.0",
+      "terms_url": "https://sciences.orphadata.com/phenotypes/"
+    },
+    {
+      "id": "ddxplus/release_conditions.json",
+      "url": "https://huggingface.co/datasets/aai530-group6/ddxplus/resolve/2ad986acc1ec62fb4a94171acc43f4fdd5bfde53/release_conditions.json",
+      "bytes": 21029,
+      "sha256": "61e16706a2ab78efb997bab8a865c83b46151b10b0377b63530745f1e18e71a8",
+      "release": "English, mirror 2ad986a",
+      "attribution": "Arsene Fansi Tchango, Rishab Goel, Zhi Wen, Julien Martel and Joumana Ghosn",
+      "license": "CC BY 4.0",
+      "terms_url": "https://doi.org/10.6084/m9.figshare.22687585"
+    },
+    {
+      "id": "ddxplus/release_evidences.json",
+      "url": "https://huggingface.co/datasets/aai530-group6/ddxplus/resolve/2ad986acc1ec62fb4a94171acc43f4fdd5bfde53/release_evidences.json",
+      "bytes": 120263,
+      "sha256": "281c78b044ae60514e28ecc9052d08a8225dd3e2db3f00f8788b99c47b05e0c0",
+      "release": "English, mirror 2ad986a",
+      "attribution": "Arsene Fansi Tchango, Rishab Goel, Zhi Wen, Julien Martel and Joumana Ghosn",
+      "license": "CC BY 4.0",
+      "terms_url": "https://doi.org/10.6084/m9.figshare.22687585"
+    },
+    {
+      "id": "ddxplus/train.csv",
+      "url": "https://huggingface.co/datasets/aai530-group6/ddxplus/resolve/2ad986acc1ec62fb4a94171acc43f4fdd5bfde53/train.csv",
+      "bytes": 670584506,
+      "sha256": "93933e9a9a7a00d618a931deda7767485af299fe4635bf189a7c63b510e8b172",
+      "release": "English, mirror 2ad986a",
+      "attribution": "Arsene Fansi Tchango, Rishab Goel, Zhi Wen, Julien Martel and Joumana Ghosn",
+      "license": "CC BY 4.0",
+      "terms_url": "https://doi.org/10.6084/m9.figshare.22687585"
+    },
+    {
+      "id": "en_product9_prev.xml",
+      "url": "https://www.orphadata.com/data/xml/en_product9_prev.xml",
+      "sha256": "6b492b3cc61e5a0327de12f59386a07a071760a938d0bbd8f525bc4a5f71b7f0",
+      "bytes": 16178169,
+      "release": "2026-06-23",
+      "attribution": "Orphanet © 2026, INSERM",
+      "license": "CC BY 4.0",
+      "terms_url": "https://sciences.orphadata.com/epidemiology/"
+    },
+    {
+      "attribution": "Wikidata contributors",
+      "bytes": 307262,
+      "file": "wikidata-ids.tsv.gz",
+      "id": "wikidata-2026-12-12",
+      "license": "CC0-1.0",
+      "release": "2026-12-12",
+      "sha256": "9f5c6ec252d5e753450e690cc209c8e9dae1c5427a680b438d07e18b1b6c1c53",
+      "terms_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+      "url": "https://query.wikidata.org/sparql"
+    }
+  ],
+  "wikidata": {
+    "P5270": {
+      "label": "Disease",
+      "rows": 19521,
+      "distinct_values": 19489,
+      "local_ids": 31828,
+      "nonlocal_values": 2121,
+      "absent": 14460,
+      "multiple_items": 32,
+      "multiple_values": 3,
+      "linked": 17333,
+      "ambiguous_local_ids": 35
+    },
+    "P3841": {
+      "label": "Phenotype",
+      "rows": 4940,
+      "distinct_values": 4918,
+      "local_ids": 19894,
+      "nonlocal_values": 46,
+      "absent": 15022,
+      "multiple_items": 21,
+      "multiple_values": 147,
+      "linked": 4704,
+      "ambiguous_local_ids": 168
+    }
+  },
+  "verification": {
+    "diplopia": {
+      "ddx_condition": "Myasthenia gravis",
+      "mondo_id": "MONDO:0009688",
+      "question_id": "E_52",
+      "hpo_id": "HP:0000651",
+      "phenotype": "Diplopia",
+      "source_id": "ORPHA:589",
+      "reference": "ORPHA:589",
+      "hpoa_line": 261501,
+      "synthetic_yes": 13882,
+      "synthetic_total": 18566
+    },
+    "orphanet": {
+      "n": 116630,
+      "records": 4355
+    }
+  }
+}

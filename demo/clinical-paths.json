@@ -1,0 +1,1685 @@
+{
+  "caseTotals": {
+    "acetaminophenWarningContext": 2,
+    "cases": 10,
+    "linkedDifferentFromLiteral": 1,
+    "linkedMatchesFlatWithAliases": 10
+  },
+  "cases": [
+    {
+      "aliasAwareFlatOverlap": [
+        "RXNORM:161"
+      ],
+      "focus": [
+        "RXNORM:161",
+        "RXNORM:5640"
+      ],
+      "id": "acetaminophen-overlap",
+      "linkedIngredientOverlap": [
+        "RXNORM:161"
+      ],
+      "literalNameOverlap": [
+        "RXNORM:161"
+      ],
+      "packs": [
+        {
+          "csvLine": 2,
+          "directNameEdges": [],
+          "id": "PMBI:1",
+          "locator": "Drug code 1",
+          "mentions": {
+            "RXNORM:161": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Paracetamol"
+              ]
+            }
+          },
+          "name": "Aceclofenac 100mg and Paracetamol 325mg Tablets",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 23,
+          "directNameEdges": [],
+          "id": "PMBI:23",
+          "locator": "Drug code 23",
+          "mentions": {
+            "RXNORM:161": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Paracetamol"
+              ]
+            }
+          },
+          "name": "Paracetamol Tablets IP 500 mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": true,
+            "canonicalName": "acetaminophen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:161",
+            "locator": "Drug code 1",
+            "name": "Aceclofenac 100mg and Paracetamol 325mg Tablets",
+            "pack": "PMBI:1",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:1664"
+          },
+          {
+            "aliasWritten": false,
+            "canonicalName": "ibuprofen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:5640",
+            "locator": "Drug code 1",
+            "name": "Aceclofenac 100mg and Paracetamol 325mg Tablets",
+            "pack": "PMBI:1",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": null
+          },
+          {
+            "aliasWritten": true,
+            "canonicalName": "acetaminophen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:161",
+            "locator": "Drug code 23",
+            "name": "Paracetamol Tablets IP 500 mg",
+            "pack": "PMBI:23",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:1664"
+          },
+          {
+            "aliasWritten": false,
+            "canonicalName": "ibuprofen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:5640",
+            "locator": "Drug code 23",
+            "name": "Paracetamol Tablets IP 500 mg",
+            "pack": "PMBI:23",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": null
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:1",
+            "PMBI:23"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Paracetamol(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])acetaminophen(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:161",
+              "packWitness": "PMBI:1664",
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Paracetamol/Acetaminophen(?:$|[^\\p{L}\\p{N}_-]).*"
+            },
+            {
+              "aliasPattern": null,
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])ibuprofen(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:5640",
+              "packWitness": null,
+              "witnessPattern": null
+            }
+          ]
+        }
+      },
+      "question": "My PMBI strip says aceclofenac and paracetamol. I also have plain paracetamol tablets. Do they list a shared ingredient, and what does the archived Bi-Mart acetaminophen label say about duplicate use?",
+      "sourcePaths": [
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:161",
+          "kind": "reviewed-alias",
+          "names": [
+            "Paracetamol"
+          ],
+          "pack": "PMBI:1",
+          "witness": "PMBI:1664"
+        },
+        {
+          "explanation": "Neither reviewed ingredient name occurs in this pack description.",
+          "ingredient": "RXNORM:5640",
+          "kind": "unlisted",
+          "names": [],
+          "pack": "PMBI:1"
+        },
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:161",
+          "kind": "reviewed-alias",
+          "names": [
+            "Paracetamol"
+          ],
+          "pack": "PMBI:23",
+          "witness": "PMBI:1664"
+        },
+        {
+          "explanation": "Neither reviewed ingredient name occurs in this pack description.",
+          "ingredient": "RXNORM:5640",
+          "kind": "unlisted",
+          "names": [],
+          "pack": "PMBI:23"
+        }
+      ],
+      "warning": "7f267421-bd57-49c3-b015-55e1c24e40bc"
+    },
+    {
+      "aliasAwareFlatOverlap": [
+        "RXNORM:5640"
+      ],
+      "focus": [
+        "RXNORM:161",
+        "RXNORM:5640"
+      ],
+      "id": "ibuprofen-overlap-only",
+      "linkedIngredientOverlap": [
+        "RXNORM:5640"
+      ],
+      "literalNameOverlap": [
+        "RXNORM:5640"
+      ],
+      "packs": [
+        {
+          "csvLine": 988,
+          "directNameEdges": [
+            "RXNORM:5640",
+            "RXNORM:161"
+          ],
+          "id": "PMBI:1664",
+          "locator": "Drug code 1664",
+          "mentions": {
+            "RXNORM:161": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "acetaminophen",
+                "Paracetamol"
+              ]
+            },
+            "RXNORM:5640": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "ibuprofen"
+              ]
+            }
+          },
+          "name": "Ibuprofen 100mg and Paracetamol/Acetaminophen 162.5mg Oral Suspension",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "100 ml",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 15,
+          "directNameEdges": [
+            "RXNORM:5640"
+          ],
+          "id": "PMBI:15",
+          "locator": "Drug code 15",
+          "mentions": {
+            "RXNORM:5640": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "ibuprofen"
+              ]
+            }
+          },
+          "name": "Ibuprofen Tablets IP 200 mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": false,
+            "canonicalName": "acetaminophen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:161",
+            "locator": "Drug code 15",
+            "name": "Ibuprofen Tablets IP 200 mg",
+            "pack": "PMBI:15",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:1664"
+          },
+          {
+            "aliasWritten": false,
+            "canonicalName": "ibuprofen",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:5640",
+            "locator": "Drug code 15",
+            "name": "Ibuprofen Tablets IP 200 mg",
+            "pack": "PMBI:15",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": null
+          },
+          {
+            "aliasWritten": true,
+            "canonicalName": "acetaminophen",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:161",
+            "locator": "Drug code 1664",
+            "name": "Ibuprofen 100mg and Paracetamol/Acetaminophen 162.5mg Oral Suspension",
+            "pack": "PMBI:1664",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:1664"
+          },
+          {
+            "aliasWritten": false,
+            "canonicalName": "ibuprofen",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:5640",
+            "locator": "Drug code 1664",
+            "name": "Ibuprofen 100mg and Paracetamol/Acetaminophen 162.5mg Oral Suspension",
+            "pack": "PMBI:1664",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": null
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:1664",
+            "PMBI:15"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Paracetamol(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])acetaminophen(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:161",
+              "packWitness": "PMBI:1664",
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Paracetamol/Acetaminophen(?:$|[^\\p{L}\\p{N}_-]).*"
+            },
+            {
+              "aliasPattern": null,
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])ibuprofen(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:5640",
+              "packWitness": null,
+              "witnessPattern": null
+            }
+          ]
+        }
+      },
+      "question": "My PMBI oral suspension lists ibuprofen and paracetamol, and my other pack is plain ibuprofen. Of those two ingredients, which is named on both packs?",
+      "sourcePaths": [
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:161",
+          "kind": "direct",
+          "names": [
+            "acetaminophen",
+            "Paracetamol"
+          ],
+          "pack": "PMBI:1664"
+        },
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:5640",
+          "kind": "direct",
+          "names": [
+            "ibuprofen"
+          ],
+          "pack": "PMBI:1664"
+        },
+        {
+          "explanation": "Neither reviewed ingredient name occurs in this pack description.",
+          "ingredient": "RXNORM:161",
+          "kind": "unlisted",
+          "names": [],
+          "pack": "PMBI:15"
+        },
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:5640",
+          "kind": "direct",
+          "names": [
+            "ibuprofen"
+          ],
+          "pack": "PMBI:15"
+        }
+      ],
+      "warning": null
+    },
+    {
+      "aliasAwareFlatOverlap": [
+        "RXNORM:2418"
+      ],
+      "focus": [
+        "RXNORM:2418"
+      ],
+      "id": "different-written-names",
+      "linkedIngredientOverlap": [
+        "RXNORM:2418"
+      ],
+      "literalNameOverlap": [],
+      "packs": [
+        {
+          "csvLine": 908,
+          "directNameEdges": [
+            "RXNORM:2418"
+          ],
+          "id": "PMBI:1564",
+          "locator": "Drug code 1564",
+          "mentions": {
+            "RXNORM:2418": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "cholecalciferol"
+              ]
+            }
+          },
+          "name": "Cholecalciferol Chewable Tablets 60000 IU",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "4'S",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 1119,
+          "directNameEdges": [],
+          "id": "PMBI:1841",
+          "locator": "Drug code 1841",
+          "mentions": {
+            "RXNORM:2418": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Vitamin D3"
+              ]
+            }
+          },
+          "name": "Vitamin D3 Oral Solution 60000 IU",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "5 ml",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": false,
+            "canonicalName": "cholecalciferol",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:2418",
+            "locator": "Drug code 1564",
+            "name": "Cholecalciferol Chewable Tablets 60000 IU",
+            "pack": "PMBI:1564",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:833"
+          },
+          {
+            "aliasWritten": true,
+            "canonicalName": "cholecalciferol",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:2418",
+            "locator": "Drug code 1841",
+            "name": "Vitamin D3 Oral Solution 60000 IU",
+            "pack": "PMBI:1841",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:833"
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:1564",
+            "PMBI:1841"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Vitamin\\s+D3(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])cholecalciferol(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:2418",
+              "packWitness": "PMBI:833",
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Cholecalciferol\\s+\\(Vitamin\\s+D3\\)(?:$|[^\\p{L}\\p{N}_-]).*"
+            }
+          ]
+        }
+      },
+      "question": "One PMBI pack says cholecalciferol chewable tablets and the other says vitamin D3 oral solution. Do the two pack descriptions name the same vitamin?",
+      "sourcePaths": [
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:2418",
+          "kind": "direct",
+          "names": [
+            "cholecalciferol"
+          ],
+          "pack": "PMBI:1564"
+        },
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:2418",
+          "kind": "reviewed-alias",
+          "names": [
+            "Vitamin D3"
+          ],
+          "pack": "PMBI:1841",
+          "witness": "PMBI:833"
+        }
+      ],
+      "warning": null
+    },
+    {
+      "aliasAwareFlatOverlap": [
+        "RXNORM:2418"
+      ],
+      "focus": [
+        "RXNORM:2418"
+      ],
+      "id": "different-strengths",
+      "linkedIngredientOverlap": [
+        "RXNORM:2418"
+      ],
+      "literalNameOverlap": [
+        "RXNORM:2418"
+      ],
+      "packs": [
+        {
+          "csvLine": 581,
+          "directNameEdges": [
+            "RXNORM:2418"
+          ],
+          "id": "PMBI:834",
+          "locator": "Drug code 834",
+          "mentions": {
+            "RXNORM:2418": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "cholecalciferol",
+                "Vitamin D3"
+              ]
+            }
+          },
+          "name": "Cholecalciferol (Vitamin D3) Drops 400 IU per ml",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "15 ml",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 580,
+          "directNameEdges": [
+            "RXNORM:2418"
+          ],
+          "id": "PMBI:833",
+          "locator": "Drug code 833",
+          "mentions": {
+            "RXNORM:2418": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "cholecalciferol",
+                "Vitamin D3"
+              ]
+            }
+          },
+          "name": "Cholecalciferol (Vitamin D3) Drops 800 IU per ml",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "15 ml",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": true,
+            "canonicalName": "cholecalciferol",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:2418",
+            "locator": "Drug code 833",
+            "name": "Cholecalciferol (Vitamin D3) Drops 800 IU per ml",
+            "pack": "PMBI:833",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:833"
+          },
+          {
+            "aliasWritten": true,
+            "canonicalName": "cholecalciferol",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:2418",
+            "locator": "Drug code 834",
+            "name": "Cholecalciferol (Vitamin D3) Drops 400 IU per ml",
+            "pack": "PMBI:834",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:833"
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:834",
+            "PMBI:833"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Vitamin\\s+D3(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])cholecalciferol(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:2418",
+              "packWitness": "PMBI:833",
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Cholecalciferol\\s+\\(Vitamin\\s+D3\\)(?:$|[^\\p{L}\\p{N}_-]).*"
+            }
+          ]
+        }
+      },
+      "question": "The two PMBI vitamin D3 drop packs show 400 and 800 IU per mL. Do they list the same named ingredient?",
+      "sourcePaths": [
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:2418",
+          "kind": "direct",
+          "names": [
+            "cholecalciferol",
+            "Vitamin D3"
+          ],
+          "pack": "PMBI:834"
+        },
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:2418",
+          "kind": "direct",
+          "names": [
+            "cholecalciferol",
+            "Vitamin D3"
+          ],
+          "pack": "PMBI:833"
+        }
+      ],
+      "warning": null
+    },
+    {
+      "aliasAwareFlatOverlap": [],
+      "focus": [
+        "RXNORM:161"
+      ],
+      "id": "no-shared-target",
+      "linkedIngredientOverlap": [],
+      "literalNameOverlap": [],
+      "packs": [
+        {
+          "csvLine": 23,
+          "directNameEdges": [],
+          "id": "PMBI:23",
+          "locator": "Drug code 23",
+          "mentions": {
+            "RXNORM:161": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Paracetamol"
+              ]
+            }
+          },
+          "name": "Paracetamol Tablets IP 500 mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 3,
+          "directNameEdges": [],
+          "id": "PMBI:2",
+          "locator": "Drug code 2",
+          "mentions": {},
+          "name": "Aceclofenac Tablets IP 100 mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": false,
+            "canonicalName": "acetaminophen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:161",
+            "locator": "Drug code 2",
+            "name": "Aceclofenac Tablets IP 100 mg",
+            "pack": "PMBI:2",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:1664"
+          },
+          {
+            "aliasWritten": true,
+            "canonicalName": "acetaminophen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:161",
+            "locator": "Drug code 23",
+            "name": "Paracetamol Tablets IP 500 mg",
+            "pack": "PMBI:23",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:1664"
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:23",
+            "PMBI:2"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Paracetamol(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])acetaminophen(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:161",
+              "packWitness": "PMBI:1664",
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Paracetamol/Acetaminophen(?:$|[^\\p{L}\\p{N}_-]).*"
+            }
+          ]
+        }
+      },
+      "question": "Do these plain PMBI paracetamol tablets and plain aceclofenac tablets both name acetaminophen?",
+      "sourcePaths": [
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:161",
+          "kind": "reviewed-alias",
+          "names": [
+            "Paracetamol"
+          ],
+          "pack": "PMBI:23",
+          "witness": "PMBI:1664"
+        },
+        {
+          "explanation": "Neither reviewed ingredient name occurs in this pack description.",
+          "ingredient": "RXNORM:161",
+          "kind": "unlisted",
+          "names": [],
+          "pack": "PMBI:2"
+        }
+      ],
+      "warning": null
+    },
+    {
+      "aliasAwareFlatOverlap": [
+        "RXNORM:723"
+      ],
+      "focus": [
+        "RXNORM:723"
+      ],
+      "id": "combination-antibiotic",
+      "linkedIngredientOverlap": [
+        "RXNORM:723"
+      ],
+      "literalNameOverlap": [
+        "RXNORM:723"
+      ],
+      "packs": [
+        {
+          "csvLine": 43,
+          "directNameEdges": [],
+          "id": "PMBI:45",
+          "locator": "Drug code 45",
+          "mentions": {
+            "RXNORM:723": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Amoxycillin"
+              ]
+            }
+          },
+          "name": "Amoxycillin Capsules IP 500mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 38,
+          "directNameEdges": [
+            "RXNORM:8588",
+            "RXNORM:48203"
+          ],
+          "id": "PMBI:39",
+          "locator": "Drug code 39",
+          "mentions": {
+            "RXNORM:723": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Amoxycillin"
+              ]
+            }
+          },
+          "name": "Amoxycillin 500mg and Potassium Clavulanate 125mg Tablets IP",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "6's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": true,
+            "canonicalName": "amoxicillin",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:723",
+            "locator": "Drug code 39",
+            "name": "Amoxycillin 500mg and Potassium Clavulanate 125mg Tablets IP",
+            "pack": "PMBI:39",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "pmbi-45-rc199"
+          },
+          {
+            "aliasWritten": true,
+            "canonicalName": "amoxicillin",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:723",
+            "locator": "Drug code 45",
+            "name": "Amoxycillin Capsules IP 500mg",
+            "pack": "PMBI:45",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "pmbi-45-rc199"
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:45",
+            "PMBI:39"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Amoxycillin(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])amoxicillin(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": "pmbi-45-rc199",
+              "id": "RXNORM:723",
+              "packWitness": null,
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Amoxycillin\\s+\\(PMBI\\)(?:$|[^\\p{L}\\p{N}_-]).*"
+            }
+          ]
+        }
+      },
+      "question": "One packet says amoxycillin capsules and another says amoxycillin with potassium clavulanate. Would I list amoxicillin under both in a medication history?",
+      "sourcePaths": [
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:723",
+          "kind": "reviewed-alias",
+          "names": [
+            "Amoxycillin"
+          ],
+          "pack": "PMBI:45",
+          "witness": "pmbi-45-rc199"
+        },
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:723",
+          "kind": "reviewed-alias",
+          "names": [
+            "Amoxycillin"
+          ],
+          "pack": "PMBI:39",
+          "witness": "pmbi-45-rc199"
+        }
+      ],
+      "warning": null
+    },
+    {
+      "aliasAwareFlatOverlap": [],
+      "focus": [
+        "RXNORM:723"
+      ],
+      "id": "antibiotic-negative-control",
+      "linkedIngredientOverlap": [],
+      "literalNameOverlap": [],
+      "packs": [
+        {
+          "csvLine": 43,
+          "directNameEdges": [],
+          "id": "PMBI:45",
+          "locator": "Drug code 45",
+          "mentions": {
+            "RXNORM:723": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Amoxycillin"
+              ]
+            }
+          },
+          "name": "Amoxycillin Capsules IP 500mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 68,
+          "directNameEdges": [
+            "RXNORM:18631"
+          ],
+          "id": "PMBI:72",
+          "locator": "Drug code 72",
+          "mentions": {},
+          "name": "Azithromycin Tablets IP 500 mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "3's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": true,
+            "canonicalName": "amoxicillin",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:723",
+            "locator": "Drug code 45",
+            "name": "Amoxycillin Capsules IP 500mg",
+            "pack": "PMBI:45",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "pmbi-45-rc199"
+          },
+          {
+            "aliasWritten": false,
+            "canonicalName": "amoxicillin",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:723",
+            "locator": "Drug code 72",
+            "name": "Azithromycin Tablets IP 500 mg",
+            "pack": "PMBI:72",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "pmbi-45-rc199"
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:45",
+            "PMBI:72"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Amoxycillin(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])amoxicillin(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": "pmbi-45-rc199",
+              "id": "RXNORM:723",
+              "packWitness": null,
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Amoxycillin\\s+\\(PMBI\\)(?:$|[^\\p{L}\\p{N}_-]).*"
+            }
+          ]
+        }
+      },
+      "question": "One PMBI pack says amoxycillin and another says azithromycin. Is amoxicillin a named ingredient on both packs?",
+      "sourcePaths": [
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:723",
+          "kind": "reviewed-alias",
+          "names": [
+            "Amoxycillin"
+          ],
+          "pack": "PMBI:45",
+          "witness": "pmbi-45-rc199"
+        },
+        {
+          "explanation": "Neither reviewed ingredient name occurs in this pack description.",
+          "ingredient": "RXNORM:723",
+          "kind": "unlisted",
+          "names": [],
+          "pack": "PMBI:72"
+        }
+      ],
+      "warning": null
+    },
+    {
+      "aliasAwareFlatOverlap": [
+        "RXNORM:1191"
+      ],
+      "focus": [
+        "RXNORM:1191"
+      ],
+      "id": "different-aspirin-strengths",
+      "linkedIngredientOverlap": [
+        "RXNORM:1191"
+      ],
+      "literalNameOverlap": [
+        "RXNORM:1191"
+      ],
+      "packs": [
+        {
+          "csvLine": 551,
+          "directNameEdges": [
+            "RXNORM:1191"
+          ],
+          "id": "PMBI:769",
+          "locator": "Drug code 769",
+          "mentions": {
+            "RXNORM:1191": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "aspirin",
+                "Acetylsalicylic acid"
+              ]
+            }
+          },
+          "name": "Acetylsalicylic Acid (Aspirin) Gastro-resistant Tablets IP 325mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "14's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 5,
+          "directNameEdges": [
+            "RXNORM:1191"
+          ],
+          "id": "PMBI:5",
+          "locator": "Drug code 5",
+          "mentions": {
+            "RXNORM:1191": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "aspirin"
+              ]
+            }
+          },
+          "name": "Aspirin Gastro-resistant Tablets IP 150 mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "14's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": false,
+            "canonicalName": "aspirin",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:1191",
+            "locator": "Drug code 5",
+            "name": "Aspirin Gastro-resistant Tablets IP 150 mg",
+            "pack": "PMBI:5",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:769"
+          },
+          {
+            "aliasWritten": true,
+            "canonicalName": "aspirin",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:1191",
+            "locator": "Drug code 769",
+            "name": "Acetylsalicylic Acid (Aspirin) Gastro-resistant Tablets IP 325mg",
+            "pack": "PMBI:769",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:769"
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:769",
+            "PMBI:5"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Acetylsalicylic\\s+acid(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])aspirin(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:1191",
+              "packWitness": "PMBI:769",
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Acetylsalicylic\\s+Acid\\s+\\(Aspirin\\)(?:$|[^\\p{L}\\p{N}_-]).*"
+            }
+          ]
+        }
+      },
+      "question": "One pack says acetylsalicylic acid (aspirin) 325 mg and the other says aspirin 150 mg. Do the two PMBI packs name the same ingredient?",
+      "sourcePaths": [
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:1191",
+          "kind": "direct",
+          "names": [
+            "aspirin",
+            "Acetylsalicylic acid"
+          ],
+          "pack": "PMBI:769"
+        },
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:1191",
+          "kind": "direct",
+          "names": [
+            "aspirin"
+          ],
+          "pack": "PMBI:5"
+        }
+      ],
+      "warning": null
+    },
+    {
+      "aliasAwareFlatOverlap": [
+        "RXNORM:161"
+      ],
+      "focus": [
+        "RXNORM:161",
+        "RXNORM:5640"
+      ],
+      "id": "three-pack-reconciliation",
+      "linkedIngredientOverlap": [
+        "RXNORM:161"
+      ],
+      "literalNameOverlap": [
+        "RXNORM:161"
+      ],
+      "packs": [
+        {
+          "csvLine": 2,
+          "directNameEdges": [],
+          "id": "PMBI:1",
+          "locator": "Drug code 1",
+          "mentions": {
+            "RXNORM:161": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Paracetamol"
+              ]
+            }
+          },
+          "name": "Aceclofenac 100mg and Paracetamol 325mg Tablets",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 14,
+          "directNameEdges": [
+            "RXNORM:5640"
+          ],
+          "id": "PMBI:14",
+          "locator": "Drug code 14",
+          "mentions": {
+            "RXNORM:161": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Paracetamol"
+              ]
+            },
+            "RXNORM:5640": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "ibuprofen"
+              ]
+            }
+          },
+          "name": "Ibuprofen 400mg and Paracetamol 325mg Tablets IP",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 23,
+          "directNameEdges": [],
+          "id": "PMBI:23",
+          "locator": "Drug code 23",
+          "mentions": {
+            "RXNORM:161": {
+              "method": "Reviewed alias in catalog wording",
+              "names": [
+                "Paracetamol"
+              ]
+            }
+          },
+          "name": "Paracetamol Tablets IP 500 mg",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10's",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": true,
+            "canonicalName": "acetaminophen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:161",
+            "locator": "Drug code 1",
+            "name": "Aceclofenac 100mg and Paracetamol 325mg Tablets",
+            "pack": "PMBI:1",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:1664"
+          },
+          {
+            "aliasWritten": false,
+            "canonicalName": "ibuprofen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:5640",
+            "locator": "Drug code 1",
+            "name": "Aceclofenac 100mg and Paracetamol 325mg Tablets",
+            "pack": "PMBI:1",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": null
+          },
+          {
+            "aliasWritten": true,
+            "canonicalName": "acetaminophen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:161",
+            "locator": "Drug code 14",
+            "name": "Ibuprofen 400mg and Paracetamol 325mg Tablets IP",
+            "pack": "PMBI:14",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:1664"
+          },
+          {
+            "aliasWritten": false,
+            "canonicalName": "ibuprofen",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:5640",
+            "locator": "Drug code 14",
+            "name": "Ibuprofen 400mg and Paracetamol 325mg Tablets IP",
+            "pack": "PMBI:14",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": null
+          },
+          {
+            "aliasWritten": true,
+            "canonicalName": "acetaminophen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:161",
+            "locator": "Drug code 23",
+            "name": "Paracetamol Tablets IP 500 mg",
+            "pack": "PMBI:23",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:1664"
+          },
+          {
+            "aliasWritten": false,
+            "canonicalName": "ibuprofen",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:5640",
+            "locator": "Drug code 23",
+            "name": "Paracetamol Tablets IP 500 mg",
+            "pack": "PMBI:23",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": null
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:1",
+            "PMBI:14",
+            "PMBI:23"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Paracetamol(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])acetaminophen(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:161",
+              "packWitness": "PMBI:1664",
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Paracetamol/Acetaminophen(?:$|[^\\p{L}\\p{N}_-]).*"
+            },
+            {
+              "aliasPattern": null,
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])ibuprofen(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:5640",
+              "packWitness": null,
+              "witnessPattern": null
+            }
+          ]
+        }
+      },
+      "question": "My list has plain paracetamol and two combination packs, one with aceclofenac and one with ibuprofen. Which named ingredient appears in all three PMBI entries?",
+      "sourcePaths": [
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:161",
+          "kind": "reviewed-alias",
+          "names": [
+            "Paracetamol"
+          ],
+          "pack": "PMBI:1",
+          "witness": "PMBI:1664"
+        },
+        {
+          "explanation": "Neither reviewed ingredient name occurs in this pack description.",
+          "ingredient": "RXNORM:5640",
+          "kind": "unlisted",
+          "names": [],
+          "pack": "PMBI:1"
+        },
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:161",
+          "kind": "reviewed-alias",
+          "names": [
+            "Paracetamol"
+          ],
+          "pack": "PMBI:14",
+          "witness": "PMBI:1664"
+        },
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:5640",
+          "kind": "direct",
+          "names": [
+            "ibuprofen"
+          ],
+          "pack": "PMBI:14"
+        },
+        {
+          "explanation": "The pack uses a spelling that the cited catalog record connects to the RxNorm name.",
+          "ingredient": "RXNORM:161",
+          "kind": "reviewed-alias",
+          "names": [
+            "Paracetamol"
+          ],
+          "pack": "PMBI:23",
+          "witness": "PMBI:1664"
+        },
+        {
+          "explanation": "Neither reviewed ingredient name occurs in this pack description.",
+          "ingredient": "RXNORM:5640",
+          "kind": "unlisted",
+          "names": [],
+          "pack": "PMBI:23"
+        }
+      ],
+      "warning": "7f267421-bd57-49c3-b015-55e1c24e40bc"
+    },
+    {
+      "aliasAwareFlatOverlap": [],
+      "focus": [
+        "RXNORM:2418"
+      ],
+      "id": "vitamin-negative-control",
+      "linkedIngredientOverlap": [],
+      "literalNameOverlap": [],
+      "packs": [
+        {
+          "csvLine": 908,
+          "directNameEdges": [
+            "RXNORM:2418"
+          ],
+          "id": "PMBI:1564",
+          "locator": "Drug code 1564",
+          "mentions": {
+            "RXNORM:2418": {
+              "method": "Recorded ingredient-name edge",
+              "names": [
+                "cholecalciferol"
+              ]
+            }
+          },
+          "name": "Cholecalciferol Chewable Tablets 60000 IU",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "4'S",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        },
+        {
+          "csvLine": 575,
+          "directNameEdges": [
+            "RXNORM:1908"
+          ],
+          "id": "PMBI:818",
+          "locator": "Drug code 818",
+          "mentions": {},
+          "name": "Calcium Gluconate Injection IP 10 % w/v",
+          "release": "Official product and MRP list · downloaded 10 Dec 2026",
+          "size": "10 ml",
+          "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+        }
+      ],
+      "query": {
+        "cypher": "UNWIND $targets AS key\nMATCH (i:RxNormIngredient {id:key.id})-[:DEFINED_IN]->(:SourceRelease {id:'rxnorm.cpc'})\nOPTIONAL MATCH (w:PackListing {id:key.packWitness})-[:LISTED_BY]->(:SourceRelease {id:'PMBI-catalog'}),\n               (w)-[:MENTIONS_INGREDIENT_NAME]->(i)\nOPTIONAL MATCH (h:DrugProduct {id:key.historicalWitness})-[:LISTED_IN]->(:MedicineSource),\n               (h)-[:CONTAINS_INGREDIENT]->(component:DrugIngredient)\nWHERE toLower(component.name) = toLower(i.name)\nWITH key, i, w, h\nWHERE key.aliasPattern IS NULL\n   OR (w.id IS NOT NULL AND w.name =~ key.witnessPattern)\n   OR (h.id IS NOT NULL AND h.name =~ key.witnessPattern)\nMATCH (p:PackListing)-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'})\nWHERE p.id IN $ids\nOPTIONAL MATCH (p)-[edge:MENTIONS_INGREDIENT_NAME]->(i)\nRETURN p.id AS pack, p.name AS name, p.locator AS locator, s.url AS url,\n       i.id AS ingredient, i.name AS canonicalName,\n       p.name =~ key.canonicalPattern AS canonicalWritten,\n       CASE WHEN key.aliasPattern IS NULL THEN false ELSE p.name =~ key.aliasPattern END AS aliasWritten,\n       edge IS NOT NULL AS directNameEdge, coalesce(w.id, h.id) AS witness\nORDER BY pack, ingredient",
+        "expectedRows": [
+          {
+            "aliasWritten": false,
+            "canonicalName": "cholecalciferol",
+            "canonicalWritten": true,
+            "directNameEdge": true,
+            "ingredient": "RXNORM:2418",
+            "locator": "Drug code 1564",
+            "name": "Cholecalciferol Chewable Tablets 60000 IU",
+            "pack": "PMBI:1564",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:833"
+          },
+          {
+            "aliasWritten": false,
+            "canonicalName": "cholecalciferol",
+            "canonicalWritten": false,
+            "directNameEdge": false,
+            "ingredient": "RXNORM:2418",
+            "locator": "Drug code 818",
+            "name": "Calcium Gluconate Injection IP 10 % w/v",
+            "pack": "PMBI:818",
+            "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+            "witness": "PMBI:833"
+          }
+        ],
+        "params": {
+          "ids": [
+            "PMBI:1564",
+            "PMBI:818"
+          ],
+          "targets": [
+            {
+              "aliasPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Vitamin\\s+D3(?:$|[^\\p{L}\\p{N}_-]).*",
+              "canonicalPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])cholecalciferol(?:$|[^\\p{L}\\p{N}_-]).*",
+              "historicalWitness": null,
+              "id": "RXNORM:2418",
+              "packWitness": "PMBI:833",
+              "witnessPattern": "(?is).*(?:^|[^\\p{L}\\p{N}_-])Cholecalciferol\\s+\\(Vitamin\\s+D3\\)(?:$|[^\\p{L}\\p{N}_-]).*"
+            }
+          ]
+        }
+      },
+      "question": "I see cholecalciferol chewable tablets and calcium gluconate injection on the PMBI list. Does each description name vitamin D3?",
+      "sourcePaths": [
+        {
+          "explanation": "The graph links this pack’s named ingredient to the RxNorm record.",
+          "ingredient": "RXNORM:2418",
+          "kind": "direct",
+          "names": [
+            "cholecalciferol"
+          ],
+          "pack": "PMBI:1564"
+        },
+        {
+          "explanation": "Neither reviewed ingredient name occurs in this pack description.",
+          "ingredient": "RXNORM:2418",
+          "kind": "unlisted",
+          "names": [],
+          "pack": "PMBI:818"
+        }
+      ],
+      "warning": null
+    }
+  ],
+  "cohort": {
+    "allPMBIListings": 2453,
+    "families": [
+      {
+        "ingredient": "RXNORM:1191",
+        "name": "aspirin",
+        "namedPacks": 16,
+        "pairsWithCommonWrittenName": 120,
+        "pairsWithDifferentWrittenNames": 0,
+        "recordedNameEdges": 16,
+        "reviewedPackNames": [
+          "aspirin",
+          "Acetylsalicylic acid"
+        ],
+        "sharedIngredientPairs": 120
+      },
+      {
+        "ingredient": "RXNORM:161",
+        "name": "acetaminophen",
+        "namedPacks": 43,
+        "pairsWithCommonWrittenName": 903,
+        "pairsWithDifferentWrittenNames": 0,
+        "recordedNameEdges": 1,
+        "reviewedPackNames": [
+          "acetaminophen",
+          "Paracetamol"
+        ],
+        "sharedIngredientPairs": 903
+      },
+      {
+        "ingredient": "RXNORM:2418",
+        "name": "cholecalciferol",
+        "namedPacks": 23,
+        "pairsWithCommonWrittenName": 173,
+        "pairsWithDifferentWrittenNames": 80,
+        "recordedNameEdges": 7,
+        "reviewedPackNames": [
+          "cholecalciferol",
+          "Vitamin D3"
+        ],
+        "sharedIngredientPairs": 253
+      },
+      {
+        "ingredient": "RXNORM:5640",
+        "name": "ibuprofen",
+        "namedPacks": 5,
+        "pairsWithCommonWrittenName": 10,
+        "pairsWithDifferentWrittenNames": 0,
+        "recordedNameEdges": 5,
+        "reviewedPackNames": [
+          "ibuprofen"
+        ],
+        "sharedIngredientPairs": 10
+      },
+      {
+        "ingredient": "RXNORM:723",
+        "name": "amoxicillin",
+        "namedPacks": 22,
+        "pairsWithCommonWrittenName": 231,
+        "pairsWithDifferentWrittenNames": 0,
+        "recordedNameEdges": 0,
+        "reviewedPackNames": [
+          "amoxicillin",
+          "Amoxycillin"
+        ],
+        "sharedIngredientPairs": 231
+      }
+    ],
+    "uniqueOverlappingPackPairs": 1516,
+    "uniquePairsRecognizedByLiteralOverlap": 1436,
+    "uniquePairsRecoveredByAliasJoin": 80
+  },
+  "graph": {
+    "file": "medicine-demo.rl",
+    "sha256": "c20fa11552a289f4c4162fbd8d4eb7862cc2c827f9b65744abd05bdd7ec45b66"
+  },
+  "ingredients": {
+    "RXNORM:1191": {
+      "id": "RXNORM:1191",
+      "line": 227,
+      "name": "aspirin",
+      "names": [
+        "aspirin",
+        "Acetylsalicylic acid"
+      ],
+      "release": "2026-12-07",
+      "url": "https://rxnav.nlm.nih.gov/REST/rxcui/1191/properties.json",
+      "witness": {
+        "id": "PMBI:769",
+        "ingredient": "RXNORM:1191",
+        "locator": "Drug code 769",
+        "query": {
+          "cypher": "MATCH (p:PackListing {id:$pack})-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'}),\n      (p)-[:MENTIONS_INGREDIENT_NAME]->(i:RxNormIngredient {id:$ingredient})\nRETURN p.id AS id, p.name AS text, p.locator AS locator, s.url AS url, s.release AS release, i.id AS ingredient",
+          "params": {
+            "ingredient": "RXNORM:1191",
+            "pack": "PMBI:769"
+          }
+        },
+        "relationshipPath": "PackListing → MENTIONS_INGREDIENT_NAME → RxNormIngredient",
+        "release": "Official product and MRP list · downloaded 10 Dec 2026",
+        "text": "Acetylsalicylic Acid (Aspirin) Gastro-resistant Tablets IP 325mg",
+        "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+      }
+    },
+    "RXNORM:161": {
+      "id": "RXNORM:161",
+      "line": 31,
+      "name": "acetaminophen",
+      "names": [
+        "acetaminophen",
+        "Paracetamol"
+      ],
+      "release": "2026-12-07",
+      "url": "https://rxnav.nlm.nih.gov/REST/rxcui/161/properties.json",
+      "witness": {
+        "id": "PMBI:1664",
+        "ingredient": "RXNORM:161",
+        "locator": "Drug code 1664",
+        "query": {
+          "cypher": "MATCH (p:PackListing {id:$pack})-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'}),\n      (p)-[:MENTIONS_INGREDIENT_NAME]->(i:RxNormIngredient {id:$ingredient})\nRETURN p.id AS id, p.name AS text, p.locator AS locator, s.url AS url, s.release AS release, i.id AS ingredient",
+          "params": {
+            "ingredient": "RXNORM:161",
+            "pack": "PMBI:1664"
+          }
+        },
+        "relationshipPath": "PackListing → MENTIONS_INGREDIENT_NAME → RxNormIngredient",
+        "release": "Official product and MRP list · downloaded 10 Dec 2026",
+        "text": "Ibuprofen 100mg and Paracetamol/Acetaminophen 162.5mg Oral Suspension",
+        "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+      }
+    },
+    "RXNORM:2418": {
+      "id": "RXNORM:2418",
+      "line": 633,
+      "name": "cholecalciferol",
+      "names": [
+        "cholecalciferol",
+        "Vitamin D3"
+      ],
+      "release": "2026-12-07",
+      "url": "https://rxnav.nlm.nih.gov/REST/rxcui/2418/properties.json",
+      "witness": {
+        "id": "PMBI:833",
+        "ingredient": "RXNORM:2418",
+        "locator": "Drug code 833",
+        "query": {
+          "cypher": "MATCH (p:PackListing {id:$pack})-[:LISTED_BY]->(s:SourceRelease {id:'PMBI-catalog'}),\n      (p)-[:MENTIONS_INGREDIENT_NAME]->(i:RxNormIngredient {id:$ingredient})\nRETURN p.id AS id, p.name AS text, p.locator AS locator, s.url AS url, s.release AS release, i.id AS ingredient",
+          "params": {
+            "ingredient": "RXNORM:2418",
+            "pack": "PMBI:833"
+          }
+        },
+        "relationshipPath": "PackListing → MENTIONS_INGREDIENT_NAME → RxNormIngredient",
+        "release": "Official product and MRP list · downloaded 10 Dec 2026",
+        "text": "Cholecalciferol (Vitamin D3) Drops 800 IU per ml",
+        "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+      }
+    },
+    "RXNORM:5640": {
+      "id": "RXNORM:5640",
+      "line": 1370,
+      "name": "ibuprofen",
+      "names": [
+        "ibuprofen"
+      ],
+      "release": "2026-12-07",
+      "url": "https://rxnav.nlm.nih.gov/REST/rxcui/5640/properties.json",
+      "witness": null
+    },
+    "RXNORM:723": {
+      "id": "RXNORM:723",
+      "line": 175,
+      "name": "amoxicillin",
+      "names": [
+        "amoxicillin",
+        "Amoxycillin"
+      ],
+      "release": "2026-12-07",
+      "url": "https://rxnav.nlm.nih.gov/REST/rxcui/723/properties.json",
+      "witness": {
+        "id": "pmbi-45-rc199",
+        "ingredient": "RXNORM:723",
+        "locator": "Page 61 · drug code 45 · historical tender",
+        "query": {
+          "cypher": "MATCH (p:DrugProduct {id:$product})-[b:LISTED_IN]->(s:MedicineSource),\n      (p)-[:CONTAINS_INGREDIENT]->(h:DrugIngredient), (i:RxNormIngredient {id:$ingredient})\nWHERE toLower(h.name) = toLower(i.name)\nRETURN p.id AS id, p.name AS text, b.locator AS locator,\n       s.url AS url, s.release AS release, i.id AS ingredient",
+          "params": {
+            "ingredient": "RXNORM:723",
+            "product": "pmbi-45-rc199"
+          }
+        },
+        "relationshipPath": "Historical DrugProduct → CONTAINS_INGREDIENT → DrugIngredient → exact name → RxNormIngredient",
+        "release": "2022 tender",
+        "text": "Amoxycillin (PMBI)",
+        "url": "https://www.pmbi.co.in/tender/Proc%20eTender-199_17062022.pdf#page=61"
+      }
+    }
+  },
+  "method": {
+    "flatAliasAware": "Apply the same reviewed names directly to the independently read PMBI CSV as a parity control.",
+    "flatLiteral": "Compare common bounded ingredient spellings across the selected PMBI descriptions.",
+    "linked": "Follow recorded RxNorm name edges and reviewed alias witnesses, then compare resolved ingredient IDs.",
+    "warning": "Follow the exact linked US OTC label for the named Bi-Mart product to its archived Do not use section."
+  },
+  "question": "Which of these named ingredients is documented in all the selected PMBI pack descriptions?",
+  "scope": [
+    "Overlap refers to names documented in the pinned catalog descriptions for the selected ingredients.",
+    "Strength, formulation and availability each require their own evidence.",
+    "All cohort counts are possible pairs of distinct listings in this catalog.",
+    "The quoted warning belongs to the named Bi-Mart oral OTC product."
+  ],
+  "source": {
+    "attribution": "Pharmaceuticals & Medical Devices Bureau of India",
+    "release": "Official product and MRP list · downloaded 10 Dec 2026",
+    "table_sha256": "b9e786229ce89b3df22f9cffdeb159166d86e29c650e7c2aef3d80cf37b9fad3",
+    "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list"
+  },
+  "warnings": {
+    "7f267421-bd57-49c3-b015-55e1c24e40bc": {
+      "archive": "drug-label-0007-of-0014.json.zip",
+      "brand": "Acetaminophen",
+      "date": "20261202",
+      "field": "do_not_use",
+      "ingredient": "RXNORM:161",
+      "manufacturer": "Bi-Mart",
+      "method": "Exact generic and active substance for reviewed oral product",
+      "product": "7f267421-bd57-49c3-b015-55e1c24e40bc",
+      "productType": "HUMAN OTC DRUG",
+      "query": {
+        "cypher": "MATCH (i:RxNormIngredient {id:$ingredient})-[b:LABEL_VARIANT_MATCH]->(l:USLabelVariant {id:$product}),\n      (l)-[:DEFINED_IN]->(s:SourceRelease {id:'openfda-labels'}),\n      (l)-[:HAS_VARIANT_SECTION]->(p:USLabelVariantSection {field:'do_not_use'})\nWHERE l.route = 'ORAL' AND l.product_type = 'HUMAN OTC DRUG'\nRETURN i.id AS ingredient, l.id AS product, l.brand_name AS brand, l.manufacturer_name AS manufacturer,\n       l.route AS route, l.product_type AS productType, l.version AS version, l.date AS date,\n       l.part AS archive, l.record AS record, s.release AS release, b.method AS method, p.field AS field,\n       p.values AS contents",
+        "expectedRows": [
+          {
+            "archive": "drug-label-0007-of-0014.json.zip",
+            "brand": "Acetaminophen",
+            "contents": [
+              "Do not use with any other drug containing acetaminophen (prescription or nonprescription). If you are not sure whether a drug contains acetaminophen, ask a doctor or pharmacist. if you are allergic to acetaminophen or any of the inactive ingredients in this product."
+            ],
+            "date": "20261202",
+            "field": "do_not_use",
+            "ingredient": "RXNORM:161",
+            "manufacturer": "Bi-Mart",
+            "method": "Exact generic and active substance for reviewed oral product",
+            "product": "7f267421-bd57-49c3-b015-55e1c24e40bc",
+            "productType": "HUMAN OTC DRUG",
+            "record": 12759,
+            "release": "2026-12-11",
+            "route": "ORAL",
+            "version": "1"
+          }
+        ],
+        "params": {
+          "ingredient": "RXNORM:161",
+          "product": "7f267421-bd57-49c3-b015-55e1c24e40bc"
+        }
+      },
+      "quote": "Do not use with any other drug containing acetaminophen (prescription or nonprescription).",
+      "record": 12759,
+      "release": "2026-12-11",
+      "route": "ORAL",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f267421-bd57-49c3-b015-55e1c24e40bc",
+      "version": "1"
+    }
+  }
+}

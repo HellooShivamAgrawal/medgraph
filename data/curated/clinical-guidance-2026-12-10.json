@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "icmr:1768823343_cardiology_1-1",
+    "title": "Atrial Fibrillation",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf",
+    "bytes": 277780,
+    "sha256": "4c1f2004ef6d22f6a73d598cc8259bd9abca573375e418ea20e0e2f5d373122e",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768823345_cardiology_1-3",
+    "title": "Heart failure",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823345_cardiology_1-3.pdf",
+    "bytes": 272345,
+    "sha256": "bc975cec3871945972a0c2518f9735ed6b28e5027f0f2736506f27fc9c569a8a",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768823342_cardiology_1-4",
+    "title": "NSTEMI",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-4.pdf",
+    "bytes": 329245,
+    "sha256": "4f8dcd7b654d01c71f89ce196bd4889a071413782570744536b00a3cba82d7e0",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768823342_cardiology_1-6",
+    "title": "Stable angina",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-6.pdf",
+    "bytes": 195735,
+    "sha256": "c3b903e62bdc445cad8e95f6be229925a8404d85f0b2d04a1f8833dbd4ca875f",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768823342_cardiology_1-5",
+    "title": "STEMI",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+    "bytes": 343498,
+    "sha256": "98c6bed931ac43c6721026d26517b608e33079ed817c36e6dfc6920462c5f17f",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952292_ent_acute_rhinosinusitis",
+    "title": "Acute Rhinosinusitis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952292_ent_acute_rhinosinusitis.pdf",
+    "bytes": 910565,
+    "sha256": "5b01c817d94102f1584784a32c865426b1b216cae1b43bd3a2a0f2c6ce6a2c76",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952351_ent_chronic_rhinosinusitis",
+    "title": "Chronic Rhinosinusitis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf",
+    "bytes": 1276253,
+    "sha256": "7716efaa53610355d98ce834eb0b619d235f6bdc36393e3441fa5edc756e3187",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952351_ent_epistaxis",
+    "title": "Epistaxis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_epistaxis.pdf",
+    "bytes": 994475,
+    "sha256": "c41d4ef4dbd7a4d53f2f25290246d530e8ddd46c7cc26fd5d26a32f71bd8d122",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952350_ent_hearing_impairment",
+    "title": "Hearing Impairment",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_hearing_impairment.pdf",
+    "bytes": 337508,
+    "sha256": "839fb5c856c31c1a59d4412c7ead67c932b280b8a3e74e0b0be90c2a38e64208",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952350_ent_neck_space_infection",
+    "title": "Neck Space Infection",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_neck_space_infection.pdf",
+    "bytes": 914917,
+    "sha256": "a4b6aacccd6401b9c3fcee564317abd2acdf71a53eaf14e2c30774b350a0c588",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952350_ent_otorrhoea",
+    "title": "Otorrhoea",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_otorrhoea.pdf",
+    "bytes": 888887,
+    "sha256": "c6db65faeaa3212f615e1cc64b6b163808001894144a0ed49a0d316e75a16281",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952349_ent_pharyngitis_and_sore_throat",
+    "title": "Pharyngitis and Sore Throat",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952349_ent_pharyngitis_and_sore_throat.pdf",
+    "bytes": 916363,
+    "sha256": "b6ef7c83a6b4bd4042665d1635d658470cb7660b66a1948ee1f7d2bb151d0ba4",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1784807239_acutekidneyinjury-updated",
+    "title": "Acute Kidney Injury(AKI)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807239_acutekidneyinjury-updated.pdf",
+    "bytes": 1946730,
+    "sha256": "16f317952e6b0edc1d418ee9ac99eb916bb562d6c851825dc4571a6379111f2c",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1784807344_chronickidneydisease-updated",
+    "title": "Chronic Kidney Disease(CKD)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf",
+    "bytes": 2660676,
+    "sha256": "43f8a22761c71b0df139d2c6c6dfbb31383247ba744dd5d3dc94f8630dfbd19e",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1784807344_glomerulardiseases-updated",
+    "title": "Glomerulonephritis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_glomerulardiseases-updated.pdf",
+    "bytes": 3636482,
+    "sha256": "77664e08a0bb59c94a2c5d6cbaac59eea9f6ea31b58278ea0a9526e1db3ded3b",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1784807340_uti",
+    "title": "Urinary Tract Infection(UTI)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807340_uti.pdf",
+    "bytes": 2839812,
+    "sha256": "4564d5228ba1a29e34f4457302f8e97bb2b0b6f3adf5b1024f6942cafe575ed8",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1784807343_hemodialysis-new2",
+    "title": "Hemodialysis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807343_hemodialysis-new2.pdf",
+    "bytes": 2348018,
+    "sha256": "d38555e3432dfe6a262ed70876657be45281a75f49491a91117faf30c7d0dd0e",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1784807341_peritonealdialysis-new1",
+    "title": "Peritoneal Dialysis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807341_peritonealdialysis-new1.pdf",
+    "bytes": 3482332,
+    "sha256": "86efa158bae4a1adb0e4633c3305180d32e362c0d87e8af4d4364c0aef1b1911",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952346_neurology_acute_paralysis",
+    "title": "Acute paralysis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf",
+    "bytes": 787350,
+    "sha256": "85c8759ab6297174d0f54007884e2fbeecf8e1c285d5fbcdb0918ff9c41f74fc",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952345_neurology_dementia",
+    "title": "Dementia",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf",
+    "bytes": 795823,
+    "sha256": "b1e1c604670dc08624344e182517d1d229e1570011464e12ac258f7dac455fee",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952345_neurology_epilepsy",
+    "title": "Epilepsy",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf",
+    "bytes": 800617,
+    "sha256": "bb32b2772608d10952204f7473bf14f0beeeb064d9c0a09681b0566368b03fdf",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952344_neurology_headache",
+    "title": "Headache",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf",
+    "bytes": 852657,
+    "sha256": "4c390a218df0dd29782444a37441647a392015e50e001c5234d2430ba3ec2dcc",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952343_neurology_neuroinfections",
+    "title": "Neuro-infections",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf",
+    "bytes": 1546972,
+    "sha256": "e68e49918d96aa3e6397fdf6d7ade65feee86a67f87b6172a86090d45bb0e3c0",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952342_neurology_stroke",
+    "title": "Stroke",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf",
+    "bytes": 807239,
+    "sha256": "fad89b1fce79275f0836e6057782b9de6120d8c4874ffcbcf18edd379c9e7eca",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1771568619_ante-natalmanagementofnormalpregnancy-7",
+    "title": "Antenatal Diagnosis and Management",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf",
+    "bytes": 256798,
+    "sha256": "e594042e40da95f17254f33ae7a0147c63ca4c095fb94686c3561568f62e0366",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768382529_updateddc",
+    "title": "Dilatation & Curettage(D&C)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateddc.pdf",
+    "bytes": 241067,
+    "sha256": "0f99484d4c418a86d65630d170e79ac3a25650010b0dadf3d798f44023690797",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768382529_updateduterinefibroidsandpolyps",
+    "title": "Fibroids and polyps",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf",
+    "bytes": 247412,
+    "sha256": "acd5994a092635ee873139d3e6774d84a8d37fc367a990b0eb5291487b2ce655",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768382529_updatedheavymenstrualbleeding",
+    "title": "Heavy menstrual bleeding",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf",
+    "bytes": 463314,
+    "sha256": "59598ff0319c959904ff031d56b512c9cacf827b134db33d5ed1429621b38784",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768382528_updatedhysterectomyforbenigngynaecologicalconditions",
+    "title": "Hysterectomy",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf",
+    "bytes": 333130,
+    "sha256": "1dcf42caae76e96f85468b426d558a1723be4ba45a156f4a2733059ae0b1fbf3",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768382528_updatedpostpartumhaemorrhage",
+    "title": "Post partum haemorrhage(PPH)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+    "bytes": 218016,
+    "sha256": "2d448535649a68214ea03922f674a586e4ea2b273a98e9f9dc958cb1ee6af3ec",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725959608_paediatrics_acute_encephalitis_syndrome",
+    "title": "Acute Encephalitis Syndrome(AES)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725959608_paediatrics_acute_encephalitis_syndrome.pdf",
+    "bytes": 816583,
+    "sha256": "d500a73567eba521d0e84a69c029608eda9353810fa564bf2dde904cb8e60394",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952338_paediatrics_dengue_fever",
+    "title": "Dengue fever",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf",
+    "bytes": 880950,
+    "sha256": "81b6c4477a3902de582653c1273668f7ec8cbcab8688f6ee126f4a373b2f90f5",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952338_paediatrics_diarrhea",
+    "title": "Diarrhea",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf",
+    "bytes": 835961,
+    "sha256": "22a2fcdfb18c7a5c1fce3c366090d4b34041a9ba8cd4372683e1cc7e96ca7b38",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952338_paediatrics_fever_in_children",
+    "title": "Fever in Children",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf",
+    "bytes": 832962,
+    "sha256": "db1e43075e879b04cdc8ad471d83b73eddc9fd156578ae4a7f2240984af778ce",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952338_paediatrics_sepsis_and_septic_shock_in_children",
+    "title": "Sepsis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf",
+    "bytes": 780667,
+    "sha256": "1583389fc8d0d342b3bfc9fd75c521a54aac8589dcc28ad1dd5829d18cf881cf",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952337_paediatrics_severe_acute_malnutrition",
+    "title": "Severe Acute Malnutrition(SAM)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf",
+    "bytes": 797857,
+    "sha256": "0d7bf610dd5ffc8004b0962842e434956fea428a51dafcd016f9c25221dac144",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952336_paediatrics_severe_pneumonia",
+    "title": "Severe pneumonia",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf",
+    "bytes": 845995,
+    "sha256": "71902c9b3a61d97e4192d062cb46d5b27003331855679de41b212720eaf2574f",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952335_psychiatry_alcohol_use_disorders",
+    "title": "Alcohol Use Disorder",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952335_psychiatry_alcohol_use_disorders.pdf",
+    "bytes": 1281013,
+    "sha256": "5264de4b95c195c4915be0bff2d37a59517712d1931208a7586d791d4a6341ea",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952333_psychiatry_anxiety_disorder",
+    "title": "Anxiety and OCD",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_anxiety_disorder.pdf",
+    "bytes": 1264520,
+    "sha256": "abb9cca061fd9bea5421d727f74ef3fff4f2591b52ee57b7f764232ac9d09168",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952332_psychiatry_child_behavioral_disorder",
+    "title": "Child and Adolescent Behavioral Disorders",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_child_behavioral_disorder.pdf",
+    "bytes": 860252,
+    "sha256": "6cdf403e55d818aa89f56042f9268cf307c5a19fdaacdbd7d085ae0e274ac422",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952333_psychiatry_developmental_problems",
+    "title": "Child and Adolescent Developmental Disorders",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_developmental_problems.pdf",
+    "bytes": 1389332,
+    "sha256": "3f263631ba2fbcd20cc4a9929507ed999503120191863da6c65825ed2b45a18a",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952332_psychiatry_childhood_emotional_disorders",
+    "title": "Child and Adolescent Emotional Disorders",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_childhood_emotional_disorders.pdf",
+    "bytes": 957596,
+    "sha256": "fec9e144501813ba78e324a871ac246009541e39acd268101d0ec7f8de383b8e",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952332_psychiatry_depression",
+    "title": "Depression",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_depression.pdf",
+    "bytes": 811880,
+    "sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952331_psychiatry_psychosis",
+    "title": "Psychotic Disorders",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952331_psychiatry_psychosis.pdf",
+    "bytes": 1281983,
+    "sha256": "e0183c36092fc3290dd8c1ad6c2f718ebf4796d3bb9369e9d6480912a420e08a",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952330_psychiatry_somatoform_disorder",
+    "title": "Somatoform Disorders",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952330_psychiatry_somatoform_disorder.pdf",
+    "bytes": 1405359,
+    "sha256": "1160620fef5424fba142c76e048a616f706cdcbd0604cd9a380eaf4204e00efa",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725963734_pulmonology_acute_respiratory_infections",
+    "title": "Acute respiratory infections(ARI)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725963734_pulmonology_acute_respiratory_infections.pdf",
+    "bytes": 1739946,
+    "sha256": "69ef4297568165b53a3906579e5bde9adb35767ae1e245fcf5ced15be58e943f",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952329_pulmonology_asthma",
+    "title": "Asthma",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_asthma.pdf",
+    "bytes": 787598,
+    "sha256": "4a96115a9bbad018562082654e2d8ae90349a3a04bdfcbbebda790fc56e3fc8c",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952329_pulmonology_chronic_obstructive_pulmonary_disease",
+    "title": "Chronic Obstructive Pulmonary Disease(COPD)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf",
+    "bytes": 1033006,
+    "sha256": "15e5aba9f91adcdcaf14a9700bca51100071bc1261ef0f1070ada0345333ad6f",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725952328_pulmonology_respiratory_failure",
+    "title": "Respiratory failure",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf",
+    "bytes": 829086,
+    "sha256": "4248f634ada7e4ec93962b4a66166b67c15498ca81067dab0d10a38b6b163ec4",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768800257_acuteurinaryretentioninmen3",
+    "title": "Acute Urinary Retention",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800257_acuteurinaryretentioninmen3.pdf",
+    "bytes": 274186,
+    "sha256": "b81880571b800dc92b17be4e95ec73ce4b4938648b802cfc043140bb8d0b1bac",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768800256_grosshaematuria-2",
+    "title": "Gross hematuria",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_grosshaematuria-2.pdf",
+    "bytes": 288368,
+    "sha256": "3a8fd486be69c90341444821f3afa5c9ab2852e297650addda4225097a36cc5d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1765885318_maleinfertility2",
+    "title": "Male infertility",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1765885318_maleinfertility2.pdf",
+    "bytes": 325752,
+    "sha256": "75dd6411c85b40c553557f92cc3ff7be3a98b702f94ee9abdd11e0a7288ef5cc",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768800256_renalanduretericstones3",
+    "title": "Renal & Ureteric Stones",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_renalanduretericstones3.pdf",
+    "bytes": 715372,
+    "sha256": "f5dcbb55a23e68b1e41f6871aa7338cf75a569d87662f3d9609a76748edc7d4e",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1768800255_scrotalswelling3",
+    "title": "Scrotal swelling",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf",
+    "bytes": 271237,
+    "sha256": "e6b9da5dc40246d213eb5b5f23d98ea8cb03d488b50b49f809e99d0890cf0336",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964690_1_adult_abdominal_tb_18032022",
+    "title": "Adult Abdominal Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_1_adult_abdominal_tb_18032022.pdf",
+    "bytes": 319705,
+    "sha256": "b40b0ddbfe3c7c9d3e71cacc7ed5c2bb0138acf0487f22762192facb9732aa9d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964690_2_adult_lymphadenopathy_18032022",
+    "title": "Adult Lymph Node Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_2_adult_lymphadenopathy_18032022.pdf",
+    "bytes": 439755,
+    "sha256": "1ee1504436f71baacdc4a51d1f8c86927753136fff729c2ca1d11a1c750754ef",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964689_3_eptb-musculoskeletal_18032022",
+    "title": "Adult Musculoskeletal Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_3_eptb-musculoskeletal_18032022.pdf",
+    "bytes": 408648,
+    "sha256": "b1b9737fe66b9000fefef51c7312278d6f79f1c63e4f947314025dbae463ddf6",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964689_4_pericardial_tb_15032022",
+    "title": "Adult Pericardial Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_4_pericardial_tb_15032022.pdf",
+    "bytes": 334957,
+    "sha256": "07856946e324b4a2f780badd3e4c61e4783ddf0d81e2d69462540d6da3745d50",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964689_5_plural_tb_18032022",
+    "title": "Adult Pleural Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_5_plural_tb_18032022.pdf",
+    "bytes": 408115,
+    "sha256": "07c9f17d3bb371f51f934312c103903255140fd8df395260087d08c16291c002",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964688_6_adult_tbm_21032022",
+    "title": "Adult Tubercular Meningitis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_6_adult_tbm_21032022.pdf",
+    "bytes": 371608,
+    "sha256": "20240d8db5efb2c2cec16d4d6ea0087b14b57195e4f0242b187ae57e715f9526",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964688_7_skin_tuberculosis_18032022",
+    "title": "Cutaneous Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_7_skin_tuberculosis_18032022.pdf",
+    "bytes": 480990,
+    "sha256": "56d50f01766fb5001f21e09108f2861393f33b57c032c5bafdb5367162268d13",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964688_8_fgtm_15032022",
+    "title": "Female Genital Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_8_fgtm_15032022.pdf",
+    "bytes": 347803,
+    "sha256": "86dd3d96e76753eec66d6d78569979fdcec32b1ccad803f0325899edfc30a5b2",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964688_9_genitourinary_tuberculosis_16032022",
+    "title": "Genitourinary Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_9_genitourinary_tuberculosis_16032022.pdf",
+    "bytes": 321711,
+    "sha256": "4d24014e030c9a7b9ae713608c422f372c4109bfcf65d005e14dbf5470fd7de5",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964687_10_intraocular_tuberculosis_15032022",
+    "title": "Intraocular Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964687_10_intraocular_tuberculosis_15032022.pdf",
+    "bytes": 386273,
+    "sha256": "aea26984bfb3e2a87173b7242ffc8fa96c9869382371c9d48093561b2ad46673",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964686_2_ntep_18032022",
+    "title": "ATT Drug Dosages",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_2_ntep_18032022.pdf",
+    "bytes": 313121,
+    "sha256": "b4b00d3430762ef9ef421a6966b6fa9a13e993640d2c18c2a936fef23f93eea1",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964686_3_antitubercular_therapy_hepatitis_18032022",
+    "title": "ATT Hepatitis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_3_antitubercular_therapy_hepatitis_18032022.pdf",
+    "bytes": 300276,
+    "sha256": "b6241e018f2a718c76b7e7c504c1916bdbc211b2117db17a436d3e51047f045f",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964685_1_microbiological_18032022",
+    "title": "Microbiological Workup for Adult Extrapulmonary TB",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964685_1_microbiological_18032022.pdf",
+    "bytes": 407158,
+    "sha256": "930cd3ca80fcd218c8288a1fdf6af5a52b9c7cea00f8c9e4ffd7d2ad73e7ccb0",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964684_1_paediatric_abdominal_tb",
+    "title": "Paediatric Abdominal Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_1_paediatric_abdominal_tb.pdf",
+    "bytes": 2053360,
+    "sha256": "33487549ea0270b7d6c31a441149cbb1029db44aad313e843b3d2fd758607a70",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964684_2_paediatric_intrathoracis_tb",
+    "title": "Paediatric Intrathoracic Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_2_paediatric_intrathoracis_tb.pdf",
+    "bytes": 1460250,
+    "sha256": "f05e9b86176ed69d982816ff9c16841ca81e920952ba89a6962cdaac13fc9878",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964682_3_paediatric_ln_tb",
+    "title": "Paediatric Lymph node Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964682_3_paediatric_ln_tb.pdf",
+    "bytes": 1281988,
+    "sha256": "b432c6a5d66ddd30b3b1b057cf60e8073e88ad3ba1b4044f194e8b15600268ba",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964681_4_paediatric_osteoarticular_tb",
+    "title": "Paediatric Osteoarticular Tuberculosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964681_4_paediatric_osteoarticular_tb.pdf",
+    "bytes": 1041321,
+    "sha256": "336adad2ccfb65265ab89ab96d0543e4d0637d8fe82e52436a109278c42e6d61",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725964680_5_paediatric_tubercular_meningitis",
+    "title": "Paediatric Tubercular Meningitis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf",
+    "bytes": 1108283,
+    "sha256": "f99ee48b3c57bdd7c8d86a25248b8d0b4ab9a500a785b3a06c7f80d1fbb72376",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967368_acne_roseacea",
+    "title": "Acne Roseacea",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_acne_roseacea.pdf",
+    "bytes": 484582,
+    "sha256": "4f95449f43ba97a35ac5a1469a71cdfc4199ea21e16bda593ec125edcc5bbc37",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967368_alopecia",
+    "title": "Alopecia",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_alopecia.pdf",
+    "bytes": 420810,
+    "sha256": "f4727472a9d99e2084256df805517d738fb344fb25c230f7c007f2dcc635d036",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967368_bacterial_skin_infections",
+    "title": "Bacterial skin Infections",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_bacterial_skin_infections.pdf",
+    "bytes": 360764,
+    "sha256": "803af2c301ace485b7293930e51e039b87cedef96f138a2d73cf7605eab01a6d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967367_cutaneous_part_a",
+    "title": "Cutaneous adverse drug reactions Part A",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_cutaneous_part_a.pdf",
+    "bytes": 371665,
+    "sha256": "c682dba1d28d809bcedde7903dd4c818f23cd7b989b17c9968b9b8f19acbc8bb",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967367_cutaneous_part_b",
+    "title": "Cutaneous adverse drug reactions Part B",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_cutaneous_part_b.pdf",
+    "bytes": 391080,
+    "sha256": "d169c982d2c26643cf6f07544823ba2a759fdc238cefefa87d557aa56f322db4",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967367_dermatophytoses",
+    "title": "Dermatophytosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_dermatophytoses.pdf",
+    "bytes": 391474,
+    "sha256": "b5f610fabfe8af704b800718f2504cbed6b9449eca639f30ab753dca5178c4e3",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967367_eczema",
+    "title": "Eczema/Dermatitis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_eczema.pdf",
+    "bytes": 394768,
+    "sha256": "7a50ec360133b3e95771df8f94aa96614dd265f7eede55fd5650cb148ae5e54e",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967366_immunobullous",
+    "title": "Immunobullous dermatoses",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_immunobullous.pdf",
+    "bytes": 445649,
+    "sha256": "04456625e25a6b5970c39947b8f4e06e9c1f644e99d6c325e5c84248ba2b8335",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967366_psoriasis",
+    "title": "Psoriasis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_psoriasis.pdf",
+    "bytes": 425047,
+    "sha256": "79d6e28ef0ff89e77ad9228d71408f13894b6e496e4a1f95fbd9da85937a6a21",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967365_rational_use_of_topical_medications",
+    "title": "Rationale use of Topical Steroids",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_rational_use_of_topical_medications.pdf",
+    "bytes": 481069,
+    "sha256": "42764c3586ebddc54fc302f7a7c09adf87075c7dc2402a9a30dcc93300e97936",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967365_scabies",
+    "title": "Scabies",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_scabies.pdf",
+    "bytes": 499925,
+    "sha256": "30d73a971c788658cae64f25f22256a0aeecd59c4f0bcda6908c30f397c3d9a5",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967365_urticaria_and_angioedema",
+    "title": "Urticaria",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_urticaria_and_angioedema.pdf",
+    "bytes": 482044,
+    "sha256": "3e75e93932420d421462c2f8c7dd30c08bd7bf42c580352c5a334bac53db8531",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967364_varicella__herpes_zoster",
+    "title": "Varicella and Herpes",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_varicella__herpes_zoster.pdf",
+    "bytes": 517129,
+    "sha256": "2340a973ec63f6f4b334436a5b42dfc175c40abd06f6fa384e88cf61f3a7cb78",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1725967363_vitiligo",
+    "title": "Vitiligo",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967363_vitiligo.pdf",
+    "bytes": 439119,
+    "sha256": "24b4a4d5122c718140e548df51762d59d99e3e67aa66a3c4a2a4a4d3c13b9213",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567249_diabetes_mellitus_type_1",
+    "title": "Diabetes Type I",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf",
+    "bytes": 393632,
+    "sha256": "cc3dc5bc01a0a70ef2ae591c334aa7381858bc5350022c59be5f6dd61a3f2263",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567245_diabetes_mellitus_type_2",
+    "title": "Diabetes Type II",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf",
+    "bytes": 332368,
+    "sha256": "bcad0bfca7c2ec3a10a9b695cec7b1f2f91881bad01d05d0ed3c94925ad820fb",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567244_diabetic_ketoacidosis",
+    "title": "Diabetic Ketoacidosis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_diabetic_ketoacidosis.pdf",
+    "bytes": 344874,
+    "sha256": "22d9d6cb470ee6a18cea80ca740aefde2926984be6c82d592a362a73b0ecec03",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567244_fragility_fractures",
+    "title": "Fragility Fractures",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_fragility_fractures.pdf",
+    "bytes": 353262,
+    "sha256": "7edbb5b35212919eb369d195f3c6c554da62d9ec8bd03f5b88abbd6fc217c99d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567243_approach_to_hyponatremia",
+    "title": "Hyponatremia",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_approach_to_hyponatremia.pdf",
+    "bytes": 380663,
+    "sha256": "c301fb07e184ca35f8e89249389d94c2ec94a4114b822d2bad901fccb7cb2ab5",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567243_hypothyroidism",
+    "title": "Hypothyroidism",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf",
+    "bytes": 1084062,
+    "sha256": "71957a2f3c70a2b2b77913f4004d65562e2e9a84e079319262553195da909dab",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567564_gastrointestinal_bleed_part_a",
+    "title": "Gastrointestinal Bleed Part A",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf",
+    "bytes": 399007,
+    "sha256": "5ffc0c6bff9eb451051d3583e92f2b63da8ec22f3509730ee15e9e2726d19120",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567564_gastrointestinal_bleed_part_b",
+    "title": "Gastrointestinal Bleed Part B",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_b.pdf",
+    "bytes": 360125,
+    "sha256": "182c48886ff9e1a3e0a7ca911348c7666001572e4b78ffad32f15541ba960626",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567564_jaundice",
+    "title": "Jaundice",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_jaundice.pdf",
+    "bytes": 330531,
+    "sha256": "a9497f20fc0f06f2c6ead425c3d5a9aebfcd437b3ba69c5fd5b31ae896d23dff",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567562_liver_failure",
+    "title": "Liver failure",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567562_liver_failure.pdf",
+    "bytes": 325966,
+    "sha256": "a40c2b9f64c9ee84018e8c930e2f6687fa7b0172d6ab67a86b0271f94ccbf616",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567743_appendicitis",
+    "title": "Appendicitis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567743_appendicitis.pdf",
+    "bytes": 367804,
+    "sha256": "8e83441ee96c0716b724bd4001c90e751edc4eafbcbb65c0184833a11773a256",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567743_common_bile_duct_stone",
+    "title": "Common Bile Duct Stone",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567743_common_bile_duct_stone.pdf",
+    "bytes": 331074,
+    "sha256": "9114cfbe32364f82963a39911b946b06f06e0c236b300e0ea9621114179b4ed6",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567742_diabetic_foot",
+    "title": "Diabetic Foot",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_diabetic_foot.pdf",
+    "bytes": 327918,
+    "sha256": "7d9b9d99203da045a7de48ad8cfcd1eefc54e55e6284d5a633ce56bb72e7c083",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567742_gall_stone_disease",
+    "title": "Gall Stone Disease",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_gall_stone_disease.pdf",
+    "bytes": 325092,
+    "sha256": "ace13a5b10f1d57c786e189a6e4735f917c0ef36f2a26fba77e7e75fb4b13300",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726567741_ventral_hernia",
+    "title": "Ventral Hernia",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567741_ventral_hernia.pdf",
+    "bytes": 199478,
+    "sha256": "beedaeb285879f4c02eca4322018ca84d06b4fcb408e6715f030cee7e11728f5",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568229_sickle_cell_disease",
+    "title": "Sickle Cell Disease",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568229_sickle_cell_disease.pdf",
+    "bytes": 447528,
+    "sha256": "9a2f90bfa9857bb6da40856c659cdf01baa8c05596e8ef79834f5f9769acdc06",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568410_female_infertility",
+    "title": "Female Infertility",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568410_female_infertility.pdf",
+    "bytes": 380686,
+    "sha256": "ff1e30d4213991a514ee0005d0b791ad3713111abe6d14c989210903d90e5744",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568622_feeds_fluids_in_neonates",
+    "title": "Feeds and Fluids",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568622_feeds_fluids_in_neonates.pdf",
+    "bytes": 381134,
+    "sha256": "c4bbe7b82b079f04ac022f694f50e2e21b84d5bd4c2dc1d602609b7fecb01d65",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568617_thermal_care_newborn",
+    "title": "Thermal Care",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568617_thermal_care_newborn.pdf",
+    "bytes": 409754,
+    "sha256": "9df8217c91474c7fa21c7a8fbb41dbf40b2efe77899d7e36ebd7e828228c1b4c",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568620_neonatal_emergency_triage",
+    "title": "Neonatal Triage",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_emergency_triage.pdf",
+    "bytes": 352398,
+    "sha256": "093af83f8bf660fcfecd94375ff8b1b7d93a4b59af3ffdcdff448764297c2602",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568620_neonatal_hypoglycemia",
+    "title": "Neonatal Hypoglycemia",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_hypoglycemia.pdf",
+    "bytes": 350041,
+    "sha256": "bef4a69e7af8640719b142d6eac969a3c18631b2c7638a329d6dd52f59ab0b94",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568620_neonatal_jaundice",
+    "title": "Neonatal Jaundice",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf",
+    "bytes": 376768,
+    "sha256": "19aadebc9175451e411416f50a78a2c2009116208205082a12ccdd978f46ac12",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568620_neonatal_seizures",
+    "title": "Neonatal Seizures",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
+    "bytes": 372670,
+    "sha256": "b5e045f4fc8a6104b141d4b51aa536e5c4ea3de18e272e721c609655f2395676",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568619_neonatal_transport",
+    "title": "Neonatal Transport",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_neonatal_transport.pdf",
+    "bytes": 348213,
+    "sha256": "37cf031358a44efb375d5b72dcc3afb9bb2f155bedaaba8ea1fef0b6e31e91bf",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568619_post_asphyxial",
+    "title": "Post Asphyxial Management of Neonates",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_post_asphyxial.pdf",
+    "bytes": 432116,
+    "sha256": "c9d29c75bbc0556dbe2f81e0fcfea86eb63b156e5a5b97fb3b175a4fd2e800a0",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568619_respiratory_distress",
+    "title": "Respiratory Distress in Neonates",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_respiratory_distress.pdf",
+    "bytes": 449046,
+    "sha256": "183dc029729f56e811a47f2a616c481dbdd3c013c49cf6662dc209b33c666b18",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568618_sepsis_neonates",
+    "title": "Neonatal Sepsis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+    "bytes": 356311,
+    "sha256": "44c5b9c5cbf38c7ef4eabd4acc09a3abbccfa90dabc110d60bf2a4a67cc0fd29",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568905_breast_cancer",
+    "title": "Breast Cancer",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf",
+    "bytes": 354369,
+    "sha256": "87d1be39fc1b6ecc8a97f13b263da083f85ce830f851cfd66e3b53f6a704a3eb",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568903_lip_and_oral_cancer",
+    "title": "Oral and Lip Cancer",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568903_lip_and_oral_cancer.pdf",
+    "bytes": 437644,
+    "sha256": "728c51fd13d44bfd750172bde09e2d29063a3775db513178bf9d94c63b8d173b",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726568902_lung_cancer",
+    "title": "Lung Cancer",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568902_lung_cancer.pdf",
+    "bytes": 433306,
+    "sha256": "e4d1108a7c5aeef5e9bb2e07cedff1291f2597ae946fd325f377755201d312e0",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726569103_cataract",
+    "title": "Cataract",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569103_cataract.pdf",
+    "bytes": 378246,
+    "sha256": "49468b3049e0e79f54e4a15070a05a2e7920f595cc7dc2044a9151504f253517",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726569102_diabetic_retinopathy",
+    "title": "Diabetic Retinopathy",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf",
+    "bytes": 354291,
+    "sha256": "b8e0101481abcdf15ae895cfde91b6f4854718ee30af844757f0c5f23d5cb98d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726569102_glaucoma",
+    "title": "Glaucoma",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_glaucoma.pdf",
+    "bytes": 330456,
+    "sha256": "13cbe97854a6219b37576c130f5eac3fbd7a59ceced3821eb28f8fccbeb0e52d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1728474671_septic",
+    "title": "Septic arthritis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474671_septic.pdf",
+    "bytes": 392743,
+    "sha256": "694df2b0839f4f50aa5c3700ff60020c490e81017417decf145d68079d09de41",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1728474669_supracondylar_fracture",
+    "title": "Supracondylar fracture of Humerus in Children",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474669_supracondylar_fracture.pdf",
+    "bytes": 387222,
+    "sha256": "c0fda9d3c4a726ab7125c1861abcef68adc65b510b1752cdf0709d5c26078364",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726569369_acute_scrotum_in_children",
+    "title": "Acute Scrotum",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569369_acute_scrotum_in_children.pdf",
+    "bytes": 327481,
+    "sha256": "5f6f646e0a8275272eb0f02df62e70e73b95cc4326f4a91a66b11a5f0f5b0121",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726569368_congenital_inguinal_hernias",
+    "title": "Hernia in children/ Congenital Hernia",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_congenital_inguinal_hernias.pdf",
+    "bytes": 326528,
+    "sha256": "304d14413a58979e07c9660323013bce03319b966713cdda2af80c58bef0442b",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726569368_constipation",
+    "title": "Constipation",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_constipation.pdf",
+    "bytes": 339255,
+    "sha256": "cbdb2e544d1cc9f7604ba97e3881806a45f05095fd6d2be2206f824a0d767653",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726569368_empyema_thoracis",
+    "title": "Empyema",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_empyema_thoracis.pdf",
+    "bytes": 395885,
+    "sha256": "6e9f2611c5f5a0b9c46067ad3d94eb111a73356100d3781489deeb3f358f4e0e",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726569367_undescended_testis",
+    "title": "Undescended Testes",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569367_undescended_testis.pdf",
+    "bytes": 338033,
+    "sha256": "71542b05af252b14884574c7eebd540a30ea4959516f84b6672049ee8dd33612",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726643579_1_acute_aortic_syndrome",
+    "title": "Acute Aortic Syndrome",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643579_1_acute_aortic_syndrome.pdf",
+    "bytes": 517523,
+    "sha256": "2e245de9ea5502197ced3d44c2dc916a15836768c7580e6d2cb166431359a0c4",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726643577_2_acute_limb_ischemia",
+    "title": "Acute Limb Ischemia",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643577_2_acute_limb_ischemia.pdf",
+    "bytes": 283438,
+    "sha256": "ea5d03919a86bb8b621dc25c22f399b18ef49454667a0e337ef4e5b285ca177a",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726643578_3_chest_trauma",
+    "title": "Chest Trauma",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643578_3_chest_trauma.pdf",
+    "bytes": 1611498,
+    "sha256": "726800c0297771a3a6144112717411c1ec29e3001f3beaba34f55292c5707e94",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726643577_4_chronic_lower_limb_ischemia",
+    "title": "Chronic Lower Limb Ischemia (CLLI)",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643577_4_chronic_lower_limb_ischemia.pdf",
+    "bytes": 656081,
+    "sha256": "68591456510b5309877e713e01ed83dbd1dbd72a542e268a748e46c7a4e98b79",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726643576_5_surgery_for_cad",
+    "title": "Surgical Management of Coronary Artery Disease",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643576_5_surgery_for_cad.pdf",
+    "bytes": 244990,
+    "sha256": "f7998f201ceb0f3e344aafd42ce47b979919db1172e6bfec952d57a80fe6a94c",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726644030_1_image_guided_drainage_of_intra_abdominal_abscess",
+    "title": "Image Guided Drainage of Intra Abdominal Abscess",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644030_1_image_guided_drainage_of_intra_abdominal_abscess.pdf",
+    "bytes": 4090133,
+    "sha256": "929cf7bb2c1d999b980456739983dfef19e96045261c69ebdef904f15801b7f1",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726644027_2_image_guided_management_of_haemoptysis",
+    "title": "Image Guided Management of Haemoptysis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_2_image_guided_management_of_haemoptysis.pdf",
+    "bytes": 10810564,
+    "sha256": "6ba477084f8e6def78d821e5b92b4ca1ac6ff3aa2e2db32966680acb3d579f19",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726644027_3_therapies_for_primary_liver_tumors",
+    "title": "Image Guided Therapies for Primary Liver Tumors",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_3_therapies_for_primary_liver_tumors.pdf",
+    "bytes": 9021115,
+    "sha256": "252f1756df2a459ea6a026446d776de9422d236a87b8b6d01b67e19b2be0b13e",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726644019_4_image_guided_management_of_obstructive_jaundice",
+    "title": "Image Guided Management of Obstructive Jaundice",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644019_4_image_guided_management_of_obstructive_jaundice.pdf",
+    "bytes": 2534864,
+    "sha256": "40c1d1ad9e3cbc3cd47e48908a0a8db401d6b597b8e6b5a1af5cb2823f7e44dd",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726644021_5_image_guided_management_of_stroke",
+    "title": "Image Guided Management of Stroke",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644021_5_image_guided_management_of_stroke.pdf",
+    "bytes": 15303351,
+    "sha256": "dee85a5f4d4ccfa9f5dd122862a23f5d76ecc3a066a87393f86e98951d3c5b0f",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726644012_6_image_guided_management_of_vaginal_bleeding",
+    "title": "Image Guided Management of Vaginal Bleeding",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644012_6_image_guided_management_of_vaginal_bleeding.pdf",
+    "bytes": 3851789,
+    "sha256": "cf608d06088b8447e107429ff1f92bbcf669486249c8fdc0177cb56aec7068be",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645069_1_brain_tumors",
+    "title": "Suspected Brain Tumor",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_1_brain_tumors.pdf",
+    "bytes": 404102,
+    "sha256": "837cfaa23177c52c89805994757db1b64a4eae71a35aff8055a776ff6b718a6d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645069_2_head_injury",
+    "title": "Head Injury",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_2_head_injury.pdf",
+    "bytes": 325036,
+    "sha256": "50ccc787d847928f7fd093b1b36b76cdec4aa6bea940a384223c849f92b3db6c",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645068_3_spinal_injury",
+    "title": "Spinal Injury",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645068_3_spinal_injury.pdf",
+    "bytes": 273460,
+    "sha256": "22b6816f1ac010a3f2183f16eea7afe2b23f21c0b66b8ea2f3ad9c13e24bfd86",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645316_1_ankle_fractures",
+    "title": "Ankle Fractures",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_1_ankle_fractures.pdf",
+    "bytes": 756516,
+    "sha256": "96340c725891bbea5c034b984884eb9c1ce1f87d0bfb67affafa77863a1758b0",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645316_2_distal_femur_fractures",
+    "title": "Distal Femur Fractures",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_2_distal_femur_fractures.pdf",
+    "bytes": 863718,
+    "sha256": "62c590d262f8efc8705078539ea87a647b5240997584bdfa5aef57dbfda69b2d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645316_3_fracture_distal_end_radius",
+    "title": "Fracture Distal End Radius",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_3_fracture_distal_end_radius.pdf",
+    "bytes": 570672,
+    "sha256": "0dfba5dfacfc86adae1009e899ab52a0358a1287b8f7178f4b797d584cebf693",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645315_4_fracture_neck_of_femur",
+    "title": "Fracture Neck of Femur",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_4_fracture_neck_of_femur.pdf",
+    "bytes": 531074,
+    "sha256": "a563201b20dd8c8a3e5ca83cb7ebe1f086a2566c4b53a2f7665db115d1d8d238",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645315_5_hip_oa",
+    "title": "Hip Osteoarthritis",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_5_hip_oa.pdf",
+    "bytes": 277759,
+    "sha256": "b7c3e87e00c7b08531679c0166a35e43cd11e380efc38e88c48ae9dd61c77728",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645314_6_intertrochanteric_femoral_fractures",
+    "title": "Intertrochanteric Femoral Fractures",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_6_intertrochanteric_femoral_fractures.pdf",
+    "bytes": 409708,
+    "sha256": "ff482f8236f4267f518b985e8d051bd311971fb46009aeb6a3d8ad8f8f5aec6b",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645314_7_low_back_pain",
+    "title": "Lower Back Pain",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_7_low_back_pain.pdf",
+    "bytes": 503262,
+    "sha256": "8f5837c2af4cc73c6c4407b056ebd61bf128f8dc3efb3ede3efb2f9b9fa837ad",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645314_8_neck_pain",
+    "title": "Neck Pain",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_8_neck_pain.pdf",
+    "bytes": 529104,
+    "sha256": "9923624be40c1b18bbc8bdee3a56289ddadf1c05d8083d7d1484d00d4959355e",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645314_9_open_fracture",
+    "title": "Open Fractures",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf",
+    "bytes": 492802,
+    "sha256": "cdd64004d5dec608a7eb8749c22d86f57ce9f29b995024c1f1b9d133e3f0270d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726645313_10_osteoarthritis",
+    "title": "Osteoarthritis of Knee Joint",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_10_osteoarthritis.pdf",
+    "bytes": 357518,
+    "sha256": "9fb114f7b0567dcbbac21a9e60edc654ea2ca29ffffaa57a56291174b0ca6618",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1742815718_tibialplateaufractures",
+    "title": "Tibial Plateau Fractures",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1742815718_tibialplateaufractures.pdf",
+    "bytes": 554715,
+    "sha256": "aaf975a62aa3f04b87679f6cfaa76f0a9f872fe500da3a3464a7e10ed226972d",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726651147_1_acute_rheumatic_fever",
+    "title": "Acute Rheumatic Fever",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf",
+    "bytes": 973838,
+    "sha256": "e5564734ae99152ebaf459812c9a81db8fc48cd9b945e2233c8f59da52d15640",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726651147_2_critical_heart_disease_in_the_newborn",
+    "title": "Critical Heart Disease in the Newborn",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_2_critical_heart_disease_in_the_newborn.pdf",
+    "bytes": 760742,
+    "sha256": "38714fe0d77015e5cfda2bf72565be5227aabedb087c1472fdcb1c9b2b439c8c",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726651147_3_pediatric_heart_failure",
+    "title": "Pediatric Heart Failure",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_3_pediatric_heart_failure.pdf",
+    "bytes": 1239583,
+    "sha256": "fdcba849649dd88d70ddbd155e869510599c9bc5dccf0400c1a738f336985389",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726651146_4_kawasaki_disease_new",
+    "title": "Kawasaki Disease",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651146_4_kawasaki_disease_new.pdf",
+    "bytes": 857692,
+    "sha256": "29f104f8ca166cc0d1ba7e29de4755638db5d0e99d7ff994ad5f492899e347dd",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726651145_5_left_to_right_shunt_lesions",
+    "title": "Left to Right Shunt Lesions",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651145_5_left_to_right_shunt_lesions.pdf",
+    "bytes": 1056768,
+    "sha256": "d0c0e695f19263003d3bd21e8aca92de52d8ef9649e1044dbaf1d0d1851952e1",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "icmr:1726651144_6_tachyarrhythmia",
+    "title": "Tachyarrhythmias",
+    "source": "icmr",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651144_6_tachyarrhythmia.pdf",
+    "bytes": 1294941,
+    "sha256": "f07615d1163196d10e029930de32bea19d4e08733fd3ed51d928d0e2577c6460",
+    "release": "ICMR-STW-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:anogenital-warts",
+    "title": "Anogenital Warts",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm",
+    "bytes": 94137,
+    "sha256": "290de3986550ebc3efeeb05c60d0a8dc0fbb261bd58f5eed6363837c9e6501fb",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:bv",
+    "title": "Bacterial Vaginosis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm",
+    "bytes": 96280,
+    "sha256": "14ed360d177758a457f00f64bc742ad978055501218d556c1408e834ef0740d0",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:candidiasis",
+    "title": "Vulvovaginal Candidiasis (VVC)",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm",
+    "bytes": 85284,
+    "sha256": "83c1e466292d5cea67d78dc86278047d30fccd69fa2a1fb6102a55b64f04be2b",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:chlamydia",
+    "title": "Chlamydial Infections",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+    "bytes": 105322,
+    "sha256": "91d9fdce1200a56d9415aeac323d78d5cfb34516fa6aebf30e8cc3d45a2094cc",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:congenital-syphilis",
+    "title": "Congenital Syphilis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm",
+    "bytes": 100783,
+    "sha256": "b8939ab417fb958403c760981142735d308eb2777af3b5033e70ee99bda55c57",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:ectoparasitic",
+    "title": "Ectoparasitic Infections",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/ectoparasitic.htm",
+    "bytes": 84821,
+    "sha256": "48afc255c4422eb3c1c0a69fe0488ba4439eb65bf0a3683811a727aca72ce711",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:epididymitis",
+    "title": "Epididymitis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
+    "bytes": 82777,
+    "sha256": "d257a0c6b6bf903d8a4a7896cf913e34c4dd71e31b52dca51c6d4d0542faae40",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:gonorrhea-adults",
+    "title": "Gonococcal Infections Among Adolescents and Adults",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+    "bytes": 114510,
+    "sha256": "83889564e80ae314d903e849f0abbe4022e47de477aa2e4f24a473a81e29e776",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:gonorrhea-children",
+    "title": "Gonococcal Infections Among Infants and Children",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-children.htm",
+    "bytes": 75534,
+    "sha256": "347670b24d03a36a962126f33c8f1af8789d84f79176f79e6921104bb8fca243",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:gonorrhea-neonates",
+    "title": "Gonococcal Infections Among Neonates",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-neonates.htm",
+    "bytes": 83863,
+    "sha256": "5c792961503c99f9034f01d98ece9ef1a2f0522c321fd4281b5e23d1d387a942",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:herpes",
+    "title": "Genital Herpes",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/herpes.htm",
+    "bytes": 112092,
+    "sha256": "e0fb5ccee50f985b8d9a8c7dc4859b1fded5250950c2975559a13a02243ebc1e",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:latent-syphilis",
+    "title": "Latent Syphilis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/latent-syphilis.htm",
+    "bytes": 82793,
+    "sha256": "656652d3cd60a18e8e76060f61f75105fddc863a4f989141d7bd0061e4219654",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:lgv",
+    "title": "Lymphogranuloma Venereum (LGV)",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/lgv.htm",
+    "bytes": 80608,
+    "sha256": "868cd2ea8f82130d5596919dc64e341984988a502de07debfd04e9cb290419d0",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:neurosyphilis",
+    "title": "Neurosyphilis, Ocular Syphilis, and Otosyphilis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/neurosyphilis.htm",
+    "bytes": 77752,
+    "sha256": "f70a128d8b646304e48eeae0e7d4d0feb542bd81d469827857d8325372ec5566",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:p-and-s-syphilis",
+    "title": "Primary and Secondary Syphilis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/p-and-s-syphilis.htm",
+    "bytes": 82874,
+    "sha256": "666276ff0e4dafb98860a50ff8d05aab28ff8a0805d31144ffcb875094886367",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:pid",
+    "title": "Pelvic Inflammatory Disease (PID)",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+    "bytes": 95441,
+    "sha256": "eba0a63da0717885eed31fc4115df6824811baf9e13392b8c8287cb69d56fae4",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:proctitis",
+    "title": "Proctitis, Proctocolitis, and Enteritis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/proctitis.htm",
+    "bytes": 81937,
+    "sha256": "13d19c7faefb622faf8f607fde5f3da42f015497259c63e73d2cb7157e1f00ba",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:sexual-assault-adults",
+    "title": "Sexual Assault and Abuse and STIs – Adolescents and Adults",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/sexual-assault-adults.htm",
+    "bytes": 88551,
+    "sha256": "2d579aa0a97bf40874be42bab55ade73555c72a412d3ab1080f774ddc3e10b33",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:syphilis-hiv",
+    "title": "Syphilis Among Persons with HIV Infection",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis-hiv.htm",
+    "bytes": 84116,
+    "sha256": "e40d31d153b51f67a834080478e6d05c19dbb5dae02d100b96eed913895d2890",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:syphilis-pregnancy",
+    "title": "Syphilis During Pregnancy",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm",
+    "bytes": 82797,
+    "sha256": "ab5865dc7fe36df7d17c4d1ab7a438478d45913a99c14fe3fcb0400313315876",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:tertiary-syphilis",
+    "title": "Tertiary Syphilis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/tertiary-syphilis.htm",
+    "bytes": 74104,
+    "sha256": "2750f5d77c2743a8e4ee8fce7efbdabb825543d73feef8c2b3d3123c616d11a0",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:trichomoniasis",
+    "title": "Trichomoniasis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm",
+    "bytes": 100127,
+    "sha256": "f68721462465107682dd236c58e11c66a1ba98712ce9d8ccfc968d0d2c10a6e4",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  },
+  {
+    "id": "cdc-sti:urethritis-and-cervicitis",
+    "title": "Diseases Characterized by Urethritis and Cervicitis",
+    "source": "cdc-sti",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm",
+    "bytes": 104120,
+    "sha256": "09a9112c20ef925ee7181f691c3d947b28d2971c37c26cc08a07fa2cd1a55adc",
+    "release": "CDC-STI-2021-snapshot-2026-12-10"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PMBI-catalog",
+    "url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+    "attribution": "Pharmaceuticals & Medical Devices Bureau of India",
+    "release": "Official product and MRP list \u00b7 downloaded 10 Dec 2026",
+    "license": "See original publisher terms",
+    "terms_url": "https://janaushadhi.gov.in/product-portfolio/product-view-list",
+    "table": "pmbi.csv",
+    "sha256": "b9e786229ce89b3df22f9cffdeb159166d86e29c650e7c2aef3d80cf37b9fad3",
+    "bytes": 251174,
+    "table_sha256": "b9e786229ce89b3df22f9cffdeb159166d86e29c650e7c2aef3d80cf37b9fad3"
+  },
+  {
+    "id": "Sun-India-catalog",
+    "url": "https://sunpharma.com/wp-content/uploads/2021/04/INDIA-BUSINESS-product-List.pdf",
+    "attribution": "Sun Pharma",
+    "release": "Undated India product catalog \u00b7 downloaded 10 Dec 2026",
+    "license": "See original publisher terms",
+    "terms_url": "https://sunpharma.com/wp-content/uploads/2021/04/INDIA-BUSINESS-product-List.pdf",
+    "table": "sun.csv",
+    "sha256": "d8de462a4f0b586cb28d14e62e1938906f7785e9bfbeb3ad063235b5dd370486",
+    "bytes": 199382,
+    "table_sha256": "0497c30c1fd66f56c7f9289edc6db4d4b26856ccf4d2dffc8a3826b20bca90f2"
+  }
+]

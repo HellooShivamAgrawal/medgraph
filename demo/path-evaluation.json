@@ -1,0 +1,570 @@
+{
+  "file": "medgraph.rl",
+  "sha256": "142ed15d6bc00873402b902e0d2d1d500763fa388e0565d30523754db08251b8",
+  "sources": {
+    "mondo.obo": "925a531c463303ea2c00e00ba9c9b36a9651ffcea288134f0bc5c40ee50d65b9",
+    "phenotype.hpoa": "e89aa39c8f97bf5a52c5d160f9250a603681d630ade8ec2679d84ac5aece1f72",
+    "hp.obo": "93dace952fcb3ec4728818857f6ba76bc2d5312f4d83266519b8694b8e798f22"
+  },
+  "query": "// Keep every source line, including explicit negatives, for the path audit.\nMATCH (d:Disease)-[:EXACT_MATCH]->(s:SourceDisease)-[a:ANNOTATED_WITH]->(p:Phenotype)\nWHERE s.id STARTS WITH 'ORPHA:' AND a.aspect = 'P'\n  AND (a.qualifier IS NULL OR a.qualifier = 'NOT')\nRETURN d.id AS disease, d.name AS diseaseName, s.id AS record, s.name AS recordName,\n       p.id AS finding, p.name AS findingName, a.qualifier AS qualifier, a.source_line AS line\n",
+  "verifiedLines": 115515,
+  "duplicateLines": 31,
+  "counts": {
+    "links": 4319,
+    "sameName": 2916,
+    "diseases": 4311,
+    "multiRecord": 8,
+    "pooled": 2288412,
+    "supported": 2283252,
+    "pooledMulti": 16294,
+    "splitOnly": 5160,
+    "splitDiseases": 8,
+    "negativeOnly": 723
+  },
+  "examples": [
+    {
+      "disease": {
+        "id": "MONDO:0010535",
+        "name": "Bazex-Dupre-Christol syndrome"
+      },
+      "findings": [
+        {
+          "id": "HP:0000969",
+          "name": "Edema"
+        },
+        {
+          "id": "HP:0001056",
+          "name": "Milia"
+        }
+      ],
+      "together": false,
+      "pairCounts": {
+        "pooled": 435,
+        "supported": 210,
+        "splitOnly": 225,
+        "records": [
+          {
+            "id": "ORPHA:113",
+            "name": "Bazex-Dupré-Christol syndrome",
+            "count": 15
+          },
+          {
+            "id": "ORPHA:166113",
+            "name": "Bazex syndrome",
+            "count": 15
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0010535",
+        "name": "Bazex-Dupre-Christol syndrome"
+      },
+      "findings": [
+        {
+          "id": "HP:0000969",
+          "name": "Edema"
+        },
+        {
+          "id": "HP:0001903",
+          "name": "Anemia"
+        }
+      ],
+      "together": true,
+      "pairCounts": {
+        "pooled": 435,
+        "supported": 210,
+        "splitOnly": 225,
+        "records": [
+          {
+            "id": "ORPHA:113",
+            "name": "Bazex-Dupré-Christol syndrome",
+            "count": 15
+          },
+          {
+            "id": "ORPHA:166113",
+            "name": "Bazex syndrome",
+            "count": 15
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0010574",
+        "name": "syndromic X-linked intellectual disability 5"
+      },
+      "findings": [
+        {
+          "id": "HP:0000486",
+          "name": "Strabismus"
+        },
+        {
+          "id": "HP:0003198",
+          "name": "Myopathy"
+        }
+      ],
+      "together": false,
+      "pairCounts": {
+        "pooled": 325,
+        "supported": 192,
+        "splitOnly": 133,
+        "records": [
+          {
+            "id": "ORPHA:1568",
+            "name": "X-linked intellectual disability-Dandy-Walker malformation-basal ganglia disease-seizures syndrome",
+            "count": 7
+          },
+          {
+            "id": "ORPHA:85329",
+            "name": "X-linked intellectual disability-hypotonia-facial dysmorphism-aggressive behavior syndrome",
+            "count": 19
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0010574",
+        "name": "syndromic X-linked intellectual disability 5"
+      },
+      "findings": [
+        {
+          "id": "HP:0000276",
+          "name": "Long face"
+        },
+        {
+          "id": "HP:0003198",
+          "name": "Myopathy"
+        }
+      ],
+      "together": true,
+      "pairCounts": {
+        "pooled": 325,
+        "supported": 192,
+        "splitOnly": 133,
+        "records": [
+          {
+            "id": "ORPHA:1568",
+            "name": "X-linked intellectual disability-Dandy-Walker malformation-basal ganglia disease-seizures syndrome",
+            "count": 7
+          },
+          {
+            "id": "ORPHA:85329",
+            "name": "X-linked intellectual disability-hypotonia-facial dysmorphism-aggressive behavior syndrome",
+            "count": 19
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0012853",
+        "name": "Fontaine progeroid syndrome"
+      },
+      "findings": [
+        {
+          "id": "HP:0000286",
+          "name": "Epicanthus"
+        },
+        {
+          "id": "HP:0000639",
+          "name": "Nystagmus"
+        }
+      ],
+      "together": false,
+      "pairCounts": {
+        "pooled": 1326,
+        "supported": 750,
+        "splitOnly": 576,
+        "records": [
+          {
+            "id": "ORPHA:2095",
+            "name": "Gorlin-Chaudhry-Moss syndrome",
+            "count": 28
+          },
+          {
+            "id": "ORPHA:2963",
+            "name": "Progeroid syndrome, Petty type",
+            "count": 28
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0012853",
+        "name": "Fontaine progeroid syndrome"
+      },
+      "findings": [
+        {
+          "id": "HP:0000286",
+          "name": "Epicanthus"
+        },
+        {
+          "id": "HP:0000486",
+          "name": "Strabismus"
+        }
+      ],
+      "together": true,
+      "pairCounts": {
+        "pooled": 1326,
+        "supported": 750,
+        "splitOnly": 576,
+        "records": [
+          {
+            "id": "ORPHA:2095",
+            "name": "Gorlin-Chaudhry-Moss syndrome",
+            "count": 28
+          },
+          {
+            "id": "ORPHA:2963",
+            "name": "Progeroid syndrome, Petty type",
+            "count": 28
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0012864",
+        "name": "chromosome 2q32-q33 deletion syndrome"
+      },
+      "findings": [
+        {
+          "id": "HP:0000717",
+          "name": "Autism"
+        },
+        {
+          "id": "HP:0001250",
+          "name": "Seizure"
+        }
+      ],
+      "together": false,
+      "pairCounts": {
+        "pooled": 2926,
+        "supported": 1940,
+        "splitOnly": 986,
+        "records": [
+          {
+            "id": "ORPHA:251019",
+            "name": "2q32q33 deletion syndrome",
+            "count": 43
+          },
+          {
+            "id": "ORPHA:576283",
+            "name": "SATB2-associated syndrome due to a pathogenic variant",
+            "count": 48
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0012864",
+        "name": "chromosome 2q32-q33 deletion syndrome"
+      },
+      "findings": [
+        {
+          "id": "HP:0000717",
+          "name": "Autism"
+        },
+        {
+          "id": "HP:0000739",
+          "name": "Anxiety"
+        }
+      ],
+      "together": true,
+      "pairCounts": {
+        "pooled": 2926,
+        "supported": 1940,
+        "splitOnly": 986,
+        "records": [
+          {
+            "id": "ORPHA:251019",
+            "name": "2q32q33 deletion syndrome",
+            "count": 43
+          },
+          {
+            "id": "ORPHA:576283",
+            "name": "SATB2-associated syndrome due to a pathogenic variant",
+            "count": 48
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0013357",
+        "name": "chromosome 17q11.2 deletion syndrome, 1.4Mb"
+      },
+      "findings": [
+        {
+          "id": "HP:0001548",
+          "name": "Overgrowth"
+        },
+        {
+          "id": "HP:0012531",
+          "name": "Pain"
+        }
+      ],
+      "together": false,
+      "pairCounts": {
+        "pooled": 6441,
+        "supported": 4681,
+        "splitOnly": 1760,
+        "records": [
+          {
+            "id": "ORPHA:137634",
+            "name": "Overgrowth-macrocephaly-facial dysmorphism syndrome",
+            "count": 26
+          },
+          {
+            "id": "ORPHA:97685",
+            "name": "17q11 microdeletion syndrome",
+            "count": 94
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0013357",
+        "name": "chromosome 17q11.2 deletion syndrome, 1.4Mb"
+      },
+      "findings": [
+        {
+          "id": "HP:0001297",
+          "name": "Stroke"
+        },
+        {
+          "id": "HP:0012531",
+          "name": "Pain"
+        }
+      ],
+      "together": true,
+      "pairCounts": {
+        "pooled": 6441,
+        "supported": 4681,
+        "splitOnly": 1760,
+        "records": [
+          {
+            "id": "ORPHA:137634",
+            "name": "Overgrowth-macrocephaly-facial dysmorphism syndrome",
+            "count": 26
+          },
+          {
+            "id": "ORPHA:97685",
+            "name": "17q11 microdeletion syndrome",
+            "count": 94
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0017851",
+        "name": "erythrokeratodermia variabilis"
+      },
+      "findings": [
+        {
+          "id": "HP:0012733",
+          "name": "Macule"
+        },
+        {
+          "id": "HP:0200035",
+          "name": "Skin plaque"
+        }
+      ],
+      "together": false,
+      "pairCounts": {
+        "pooled": 465,
+        "supported": 409,
+        "splitOnly": 56,
+        "records": [
+          {
+            "id": "ORPHA:316",
+            "name": "Progressive symmetric erythrokeratodermia",
+            "count": 3
+          },
+          {
+            "id": "ORPHA:317",
+            "name": "Erythrokeratodermia variabilis",
+            "count": 29
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0017851",
+        "name": "erythrokeratodermia variabilis"
+      },
+      "findings": [
+        {
+          "id": "HP:0000501",
+          "name": "Glaucoma"
+        },
+        {
+          "id": "HP:0012733",
+          "name": "Macule"
+        }
+      ],
+      "together": true,
+      "pairCounts": {
+        "pooled": 465,
+        "supported": 409,
+        "splitOnly": 56,
+        "records": [
+          {
+            "id": "ORPHA:316",
+            "name": "Progressive symmetric erythrokeratodermia",
+            "count": 3
+          },
+          {
+            "id": "ORPHA:317",
+            "name": "Erythrokeratodermia variabilis",
+            "count": 29
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0018931",
+        "name": "mucolipidosis type III, alpha/beta"
+      },
+      "findings": [
+        {
+          "id": "HP:0000520",
+          "name": "Proptosis"
+        },
+        {
+          "id": "HP:0012378",
+          "name": "Fatigue"
+        }
+      ],
+      "together": false,
+      "pairCounts": {
+        "pooled": 1891,
+        "supported": 1215,
+        "splitOnly": 676,
+        "records": [
+          {
+            "id": "ORPHA:423461",
+            "name": "Mucolipidosis type III alpha/beta",
+            "count": 36
+          },
+          {
+            "id": "ORPHA:577",
+            "name": "Mucolipidosis type III",
+            "count": 36
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0018931",
+        "name": "mucolipidosis type III, alpha/beta"
+      },
+      "findings": [
+        {
+          "id": "HP:0002650",
+          "name": "Scoliosis"
+        },
+        {
+          "id": "HP:0012378",
+          "name": "Fatigue"
+        }
+      ],
+      "together": true,
+      "pairCounts": {
+        "pooled": 1891,
+        "supported": 1215,
+        "splitOnly": 676,
+        "records": [
+          {
+            "id": "ORPHA:423461",
+            "name": "Mucolipidosis type III alpha/beta",
+            "count": 36
+          },
+          {
+            "id": "ORPHA:577",
+            "name": "Mucolipidosis type III",
+            "count": 36
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0019609",
+        "name": "Zellweger spectrum disorders"
+      },
+      "findings": [
+        {
+          "id": "HP:0000501",
+          "name": "Glaucoma"
+        },
+        {
+          "id": "HP:0001251",
+          "name": "Ataxia"
+        }
+      ],
+      "together": false,
+      "pairCounts": {
+        "pooled": 2485,
+        "supported": 1737,
+        "splitOnly": 748,
+        "records": [
+          {
+            "id": "ORPHA:772",
+            "name": "Infantile Refsum disease",
+            "count": 27
+          },
+          {
+            "id": "ORPHA:912",
+            "name": "Zellweger syndrome",
+            "count": 54
+          }
+        ]
+      }
+    },
+    {
+      "disease": {
+        "id": "MONDO:0019609",
+        "name": "Zellweger spectrum disorders"
+      },
+      "findings": [
+        {
+          "id": "HP:0001250",
+          "name": "Seizure"
+        },
+        {
+          "id": "HP:0001251",
+          "name": "Ataxia"
+        }
+      ],
+      "together": true,
+      "pairCounts": {
+        "pooled": 2485,
+        "supported": 1737,
+        "splitOnly": 748,
+        "records": [
+          {
+            "id": "ORPHA:772",
+            "name": "Infantile Refsum disease",
+            "count": 27
+          },
+          {
+            "id": "ORPHA:912",
+            "name": "Zellweger syndrome",
+            "count": 54
+          }
+        ]
+      }
+    }
+  ]
+}

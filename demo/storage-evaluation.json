@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T21:26:51.077253+00:00",
+  "environment": {
+    "relate": "Relate v1.6.0",
+    "system": "Darwin",
+    "architecture": "arm64"
+  },
+  "query": {
+    "file": "queries/negative-evidence.cypher",
+    "cypher": "// Require dark urine and back pain on the same Orphanet record.\nMATCH (:Phenotype {id:'HP:0040319'})<-[u:ANNOTATED_WITH]-(s:SourceDisease)\n      -[b:ANNOTATED_WITH]->(:Phenotype {id:'HP:0003418'})\nWHERE s.id STARTS WITH 'ORPHA:'\n  AND u.aspect = 'P' AND u.qualifier IS NULL\n  AND b.aspect = 'P' AND b.qualifier IS NULL\nMATCH (d:Disease)-[:EXACT_MATCH]->(s)\n// Inspect fever without excluding records that say nothing about it.\nOPTIONAL MATCH (s)-[f:ANNOTATED_WITH]->(:Phenotype {id:'HP:0001945'})\nWHERE f.aspect = 'P' AND (f.qualifier IS NULL OR f.qualifier = 'NOT')\nWITH d, s, collect(DISTINCT u.source_line) AS darkUrineLines,\n     collect(DISTINCT b.source_line) AS backPainLines,\n     collect(DISTINCT CASE WHEN f.qualifier IS NULL THEN f.source_line END) AS positiveLines,\n     collect(DISTINCT CASE WHEN f.qualifier = 'NOT' THEN f.source_line END) AS negativeLines\nRETURN d.id AS mondo, d.name AS disease, s.id AS source,\n       CASE WHEN size(positiveLines) > 0 AND size(negativeLines) > 0 THEN 'both'\n            WHEN size(positiveLines) > 0 THEN 'yes'\n            WHEN size(negativeLines) > 0 THEN 'no'\n            ELSE 'missing' END AS fever,\n       darkUrineLines, backPainLines, positiveLines, negativeLines\nORDER BY disease, source\n",
+    "sha256": "75411aea18e01791b524955b4951aec5a4360d31c010f578f643ba0a7bbba40b"
+  },
+  "rounds": 3,
+  "editions": [
+    {
+      "id": "starter",
+      "label": "Portable starter",
+      "bundle": {
+        "file": "medgraph.rl",
+        "sha256": "142ed15d6bc00873402b902e0d2d1d500763fa388e0565d30523754db08251b8",
+        "bytes": 10207232,
+        "nodes": 83966,
+        "relationships": 315636
+      },
+      "rows": [
+        {
+          "mondo": "MONDO:0008294",
+          "disease": "acute intermittent porphyria (autosomal dominant)",
+          "source": "ORPHA:79276",
+          "fever": "yes",
+          "darkUrineLines": [
+            286481
+          ],
+          "backPainLines": [
+            286451
+          ],
+          "positiveLines": [
+            286464
+          ],
+          "negativeLines": []
+        },
+        {
+          "mondo": "MONDO:0008753",
+          "disease": "alkaptonuria",
+          "source": "ORPHA:56",
+          "fever": "missing",
+          "darkUrineLines": [
+            183935
+          ],
+          "backPainLines": [
+            183930
+          ],
+          "positiveLines": [],
+          "negativeLines": []
+        },
+        {
+          "mondo": "MONDO:0007369",
+          "disease": "hereditary coproporphyria",
+          "source": "ORPHA:79273",
+          "fever": "no",
+          "darkUrineLines": [
+            286420
+          ],
+          "backPainLines": [
+            286430
+          ],
+          "positiveLines": [],
+          "negativeLines": [
+            286439
+          ]
+        }
+      ],
+      "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c",
+      "modes": [
+        {
+          "id": "memory",
+          "label": "In memory",
+          "files": 0,
+          "bytes": 0,
+          "sourceBytes": 10207232,
+          "requiresExplicitLoad": true,
+          "copyVerified": false,
+          "storeSha256": null,
+          "median": {
+            "openMs": 511.641,
+            "firstResultMs": 686.661,
+            "statementMs": 167.883417,
+            "peakRssBytes": 284491776
+          },
+          "trials": [
+            {
+              "openMs": 519.335,
+              "firstResultMs": 698.465,
+              "statementMs": 170.644292,
+              "peakRssBytes": 284491776,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 500.021,
+              "firstResultMs": 671.676,
+              "statementMs": 165.462542,
+              "peakRssBytes": 284426240,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 511.641,
+              "firstResultMs": 686.661,
+              "statementMs": 167.883417,
+              "peakRssBytes": 286310400,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            }
+          ],
+          "matchingRows": true
+        },
+        {
+          "id": "directory",
+          "label": "Persistent directory",
+          "files": 9,
+          "bytes": 10181111,
+          "sourceBytes": 0,
+          "requiresExplicitLoad": false,
+          "copyVerified": true,
+          "storeSha256": "7d5b2e6e5e60902fe87145f911cd63b5bf9429e66ae73cdd39b73984d92641d7",
+          "median": {
+            "openMs": 547.825,
+            "firstResultMs": 727.139,
+            "statementMs": 171.369,
+            "peakRssBytes": 284983296
+          },
+          "trials": [
+            {
+              "openMs": 547.825,
+              "firstResultMs": 727.139,
+              "statementMs": 171.369,
+              "peakRssBytes": 283590656,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 571.264,
+              "firstResultMs": 819.532,
+              "statementMs": 240.046833,
+              "peakRssBytes": 285294592,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 491.778,
+              "firstResultMs": 667.926,
+              "statementMs": 168.079667,
+              "peakRssBytes": 284983296,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            }
+          ],
+          "matchingRows": true
+        },
+        {
+          "id": "bundle",
+          "label": "Single .rl file",
+          "files": 1,
+          "bytes": 10207232,
+          "sourceBytes": 0,
+          "requiresExplicitLoad": false,
+          "copyVerified": true,
+          "storeSha256": "142ed15d6bc00873402b902e0d2d1d500763fa388e0565d30523754db08251b8",
+          "median": {
+            "openMs": 497.063,
+            "firstResultMs": 672.91,
+            "statementMs": 168.468917,
+            "peakRssBytes": 285261824
+          },
+          "trials": [
+            {
+              "openMs": 496.98,
+              "firstResultMs": 672.91,
+              "statementMs": 168.011375,
+              "peakRssBytes": 285261824,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 497.805,
+              "firstResultMs": 677.237,
+              "statementMs": 170.916625,
+              "peakRssBytes": 283869184,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 497.063,
+              "firstResultMs": 672.024,
+              "statementMs": 168.468917,
+              "peakRssBytes": 286179328,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            }
+          ],
+          "matchingRows": true
+        }
+      ],
+      "restartWithoutLoad": {
+        "openMs": 5.851,
+        "firstResultMs": 6.495,
+        "statementMs": 0.638083,
+        "peakRssBytes": 17186816,
+        "rowCount": 0,
+        "resultSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    {
+      "id": "research",
+      "label": "Full research",
+      "bundle": {
+        "file": "medicine-demo.rl",
+        "sha256": "c20fa11552a289f4c4162fbd8d4eb7862cc2c827f9b65744abd05bdd7ec45b66",
+        "bytes": 85499904,
+        "nodes": 229491,
+        "relationships": 1287133
+      },
+      "rows": [
+        {
+          "mondo": "MONDO:0008294",
+          "disease": "acute intermittent porphyria (autosomal dominant)",
+          "source": "ORPHA:79276",
+          "fever": "yes",
+          "darkUrineLines": [
+            286481
+          ],
+          "backPainLines": [
+            286451
+          ],
+          "positiveLines": [
+            286464
+          ],
+          "negativeLines": []
+        },
+        {
+          "mondo": "MONDO:0008753",
+          "disease": "alkaptonuria",
+          "source": "ORPHA:56",
+          "fever": "missing",
+          "darkUrineLines": [
+            183935
+          ],
+          "backPainLines": [
+            183930
+          ],
+          "positiveLines": [],
+          "negativeLines": []
+        },
+        {
+          "mondo": "MONDO:0007369",
+          "disease": "hereditary coproporphyria",
+          "source": "ORPHA:79273",
+          "fever": "no",
+          "darkUrineLines": [
+            286420
+          ],
+          "backPainLines": [
+            286430
+          ],
+          "positiveLines": [],
+          "negativeLines": [
+            286439
+          ]
+        }
+      ],
+      "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c",
+      "modes": [
+        {
+          "id": "memory",
+          "label": "In memory",
+          "files": 0,
+          "bytes": 0,
+          "sourceBytes": 85499904,
+          "requiresExplicitLoad": true,
+          "copyVerified": false,
+          "storeSha256": null,
+          "median": {
+            "openMs": 2029.297,
+            "firstResultMs": 2223.386,
+            "statementMs": 182.60775,
+            "peakRssBytes": 1351073792
+          },
+          "trials": [
+            {
+              "openMs": 2011.311,
+              "firstResultMs": 2198.196,
+              "statementMs": 175.510708,
+              "peakRssBytes": 1399144448,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 2029.297,
+              "firstResultMs": 2223.386,
+              "statementMs": 182.60775,
+              "peakRssBytes": 1351073792,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 2356.113,
+              "firstResultMs": 2583.052,
+              "statementMs": 215.53,
+              "peakRssBytes": 1311653888,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            }
+          ],
+          "matchingRows": true
+        },
+        {
+          "id": "directory",
+          "label": "Persistent directory",
+          "files": 10,
+          "bytes": 85469105,
+          "sourceBytes": 0,
+          "requiresExplicitLoad": false,
+          "copyVerified": true,
+          "storeSha256": "1c43d7f152a4d3bcbe9cab26fed17e568a5de1448167e45437e450343c390434",
+          "median": {
+            "openMs": 2196.609,
+            "firstResultMs": 2388.851,
+            "statementMs": 182.140625,
+            "peakRssBytes": 1347436544
+          },
+          "trials": [
+            {
+              "openMs": 1993.726,
+              "firstResultMs": 2172.337,
+              "statementMs": 168.441875,
+              "peakRssBytes": 1400864768,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 2196.609,
+              "firstResultMs": 2388.851,
+              "statementMs": 182.140625,
+              "peakRssBytes": 1347436544,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 3010.504,
+              "firstResultMs": 3331.289,
+              "statementMs": 280.88225,
+              "peakRssBytes": 1081933824,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            }
+          ],
+          "matchingRows": true
+        },
+        {
+          "id": "bundle",
+          "label": "Single .rl file",
+          "files": 1,
+          "bytes": 85499904,
+          "sourceBytes": 0,
+          "requiresExplicitLoad": false,
+          "copyVerified": true,
+          "storeSha256": "c20fa11552a289f4c4162fbd8d4eb7862cc2c827f9b65744abd05bdd7ec45b66",
+          "median": {
+            "openMs": 2002.461,
+            "firstResultMs": 2188.305,
+            "statementMs": 174.777834,
+            "peakRssBytes": 1392001024
+          },
+          "trials": [
+            {
+              "openMs": 1978.773,
+              "firstResultMs": 2157.765,
+              "statementMs": 168.475166,
+              "peakRssBytes": 1392001024,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 2002.461,
+              "firstResultMs": 2188.305,
+              "statementMs": 174.816709,
+              "peakRssBytes": 1403142144,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            },
+            {
+              "openMs": 2101.085,
+              "firstResultMs": 2286.218,
+              "statementMs": 174.777834,
+              "peakRssBytes": 1351909376,
+              "rowCount": 3,
+              "resultSha256": "a60fdc80cc467fe821fe2eb05e6aadc32ab3f2900f4fe472821f03723d9d9c0c"
+            }
+          ],
+          "matchingRows": true
+        }
+      ],
+      "restartWithoutLoad": {
+        "openMs": 7.657,
+        "firstResultMs": 8.302,
+        "statementMs": 0.646959,
+        "peakRssBytes": 17235968,
+        "rowCount": 0,
+        "resultSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    }
+  ]
+}

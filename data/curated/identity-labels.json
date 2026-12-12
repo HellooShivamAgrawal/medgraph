@@ -1,0 +1,69 @@
+{
+  "source": "DailyMed",
+  "method": "Three selected SPLs, one per review case. RxCUI keys denote the selection only.",
+  "verification": "SHA-256 covers the SPL XML file inside the versioned archive. HTML and API XML can change.",
+  "namespace": "urn:hl7-org:v3",
+  "moietyPath": "activeMoiety/activeMoiety",
+  "labels": {
+    "15202": {
+      "setid": "514ad15b-d060-9d65-e063-6294a90a6188",
+      "version": 6,
+      "effective": "2026-09-22",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=514ad15b-d060-9d65-e063-6294a90a6188",
+      "xml": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/514ad15b-d060-9d65-e063-6294a90a6188.xml",
+      "archive": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=514ad15b-d060-9d65-e063-6294a90a6188&version=6",
+      "file": "5c0f57fe-2dbd-febc-e063-6294a90aa672.xml",
+      "sha256": "5c93040dc20688a0de09bc9f589d8e501c1f91f4d406159443f5fa4e0435c7c1",
+      "ingredient": {
+        "name": "ARGATROBAN",
+        "unii": "IY90U61Z3S"
+      },
+      "moiety": {
+        "name": "ARGATROBAN ANHYDROUS",
+        "unii": "OCY3U280Y3"
+      },
+      "occurrences": 1,
+      "locator": "//ingredient[@classCode='ACTIM']/ingredientSubstance"
+    },
+    "19552": {
+      "setid": "dc3e9cae-6f4f-4045-a11e-2fbf7f94c3c0",
+      "version": 6,
+      "effective": "2025-05-30",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc3e9cae-6f4f-4045-a11e-2fbf7f94c3c0",
+      "xml": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/dc3e9cae-6f4f-4045-a11e-2fbf7f94c3c0.xml",
+      "archive": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=dc3e9cae-6f4f-4045-a11e-2fbf7f94c3c0&version=6",
+      "file": "2e36bf51-2cc6-441a-ad40-6d752e3e4e9b.xml",
+      "sha256": "79b4d805bc7bfd8908f1e643e2081e8bc99008375f6472d9d9a40d20434375e7",
+      "ingredient": {
+        "name": "CEFPROZIL",
+        "unii": "4W0459ZA4V"
+      },
+      "moiety": {
+        "name": "CEFPROZIL ANHYDROUS",
+        "unii": "1M698F4H4E"
+      },
+      "occurrences": 2,
+      "locator": "//ingredient[@classCode='ACTIM']/ingredientSubstance"
+    },
+    "9913": {
+      "setid": "997394e1-ec1f-4093-e053-2a95a90a0ea0",
+      "version": 5,
+      "effective": "2024-06-26",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=997394e1-ec1f-4093-e053-2a95a90a0ea0",
+      "xml": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/997394e1-ec1f-4093-e053-2a95a90a0ea0.xml",
+      "archive": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=997394e1-ec1f-4093-e053-2a95a90a0ea0&version=5",
+      "file": "5c279d1b-193e-46d3-a28c-43a0d3f14f96.xml",
+      "sha256": "238d0d8ccc39d76585c2af3b91bf909826debf21b4b648fd24ebe6f48122564c",
+      "ingredient": {
+        "name": "SODIUM TETRADECYL SULFATE",
+        "unii": "Q1SUG5KBD6"
+      },
+      "moiety": {
+        "name": "TETRADECYL HYDROGEN SULFATE (ESTER)",
+        "unii": "6326W0DRHY"
+      },
+      "occurrences": 1,
+      "locator": "//ingredient[@classCode='ACTIB']/ingredientSubstance"
+    }
+  }
+}

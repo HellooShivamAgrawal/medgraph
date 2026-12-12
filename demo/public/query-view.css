@@ -1,0 +1,86 @@
+.query-view {
+  clear: both;
+  min-width: 0;
+  margin-top: 10px;
+  overflow: hidden;
+  border: 1px solid #324849;
+  border-radius: 12px;
+  background: #101e20;
+  color: #ecf4ed;
+}
+
+.query-view-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0 12px;
+  padding: 8px 10px 8px 14px;
+  border-bottom: 1px solid #324849;
+  background: #192b2d;
+}
+
+.query-view-label {
+  color: #c0d4cf;
+  font: 550 12px/1.5 var(--mono, monospace);
+}
+
+.query-view .query-view-bar select,
+.query-view .query-view-bar button {
+  min-height: 36px;
+  margin: 0;
+  padding: 0 9px;
+  border: 1px solid #506963;
+  border-radius: 6px;
+  background: #223638;
+  color: #ecf4ed;
+  font: 550 13px/1.4 var(--desk-type, system-ui);
+}
+
+.query-view .query-view-bar select {
+  width: min(100%, 360px);
+  min-width: 0;
+  color-scheme: dark;
+}
+
+.query-view .query-view-bar button {
+  color: #d1fb77;
+  white-space: nowrap;
+}
+
+.query-view .query-view-bar button:hover {
+  border-color: #d1fb77;
+  background: #304337;
+}
+
+.query-view :is(select, button, pre, [tabindex]):focus-visible {
+  outline: 2px solid #d1fb77;
+  outline-offset: -2px;
+}
+
+.query-view-status:not(:empty) {
+  grid-column: 1 / -1;
+  justify-self: end;
+  padding-top: 4px;
+  color: #d1fb77;
+  font: 520 12px/1.5 var(--desk-type, system-ui);
+}
+
+.query-view .query-view-code pre {
+  margin: 0;
+  padding: 12px 15px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: 12.5px/1.65 var(--mono, monospace);
+  white-space: pre;
+  overflow-wrap: normal;
+  overflow-x: auto;
+}
+
+@media (max-width: 560px) {
+  .query-view-bar { gap: 0 7px; padding-inline: 8px; }
+  .query-view .query-view-bar :is(select, button) { min-height: 44px; }
+  .query-view .query-view-bar select { font-size: 16px; }
+  .query-view .query-view-code pre { padding-inline: 10px; }
+}

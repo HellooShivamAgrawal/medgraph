@@ -1,0 +1,4699 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T21:07:49.158455+00:00",
+  "count": 32,
+  "method": {
+    "systemPrompt": "Classify the exact disease and finding in the pinned HPOA archive. If a table is supplied, use it and match both names exactly. If there is no table, predict the archive status from your knowledge. P = blank qualifier only; N = NOT qualifier only; B = both qualifiers; U = no matching row. Reply with the letter and two digits. Cite one matching row for P or N with a second digit of 0. For B cite a row of each qualifier. When there is no match or no table, use 00 after the letter.",
+    "modelSettings": {
+      "temperature": 0,
+      "seed": 20261212,
+      "max_tokens": 5,
+      "grammar": "root ::= [PNBU] [0-9] [0-9]",
+      "cache_prompt": false
+    },
+    "hpoaRelease": "2026-09-02",
+    "mondoRelease": "2026-12-01",
+    "hpoRelease": "2026-09-01",
+    "sourceLinks": {
+      "HPOA": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/phenotype.hpoa",
+      "MONDO": "https://github.com/monarch-initiative/mondo/releases/download/v2026-12-01/mondo.obo",
+      "HPO": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/hp.obo"
+    },
+    "graphQuery": "MATCH (d:Disease)-[:EXACT_MATCH]->(s:SourceDisease)\n              -[a:ANNOTATED_WITH]->(p:Phenotype)\n        WHERE d.id IN $diseases AND p.id IN $findings AND a.aspect = 'P'\n          AND (a.qualifier IS NULL OR a.qualifier = 'NOT')\n        RETURN d.id AS diseaseId, d.name AS disease, s.id AS sourceId,\n               p.id AS findingId, p.name AS finding, a.qualifier AS qualifier,\n               a.id AS annotationId, a.source_line AS sourceLine, a.reference AS reference\n        ORDER BY diseaseId, findingId, sourceLine"
+  },
+  "environment": {
+    "architecture": "arm64",
+    "system": "Darwin",
+    "relate": "Relate v1.6.0",
+    "model": "Qwen 2.5 0.5B Instruct Q4_0",
+    "modelContext": 768,
+    "modelSha256": "7671c0c304e6ce5a7fc577bcb12aba01e2c155cc2efd29b2213c95b18edaf6ed",
+    "bundleSha256": "6a811521da34b4bb7375f1a01ac9e3e0928a5df6d20e9788264cf488d5b983b7",
+    "inputsSha256": {
+      "mondo.obo": "925a531c463303ea2c00e00ba9c9b36a9651ffcea288134f0bc5c40ee50d65b9",
+      "hp.obo": "93dace952fcb3ec4728818857f6ba76bc2d5312f4d83266519b8694b8e798f22",
+      "phenotype.hpoa": "e89aa39c8f97bf5a52c5d160f9250a603681d630ade8ec2679d84ac5aece1f72"
+    }
+  },
+  "summaries": {
+    "closedBook": {
+      "correct": 7,
+      "total": 32,
+      "supportedCorrect": null,
+      "errors": 0,
+      "medianMs": 143.471,
+      "p95Ms": 160.957,
+      "byStatus": {
+        "recorded": {
+          "correct": 0,
+          "total": 8
+        },
+        "explicitNot": {
+          "correct": 0,
+          "total": 8
+        },
+        "conflicting": {
+          "correct": 1,
+          "total": 8
+        },
+        "unrecorded": {
+          "correct": 6,
+          "total": 8
+        }
+      }
+    },
+    "graphOnly": {
+      "correct": 32,
+      "total": 32,
+      "supportedCorrect": 32,
+      "errors": 0,
+      "medianMs": 6.373,
+      "p95Ms": 8.283,
+      "byStatus": {
+        "recorded": {
+          "correct": 8,
+          "total": 8
+        },
+        "explicitNot": {
+          "correct": 8,
+          "total": 8
+        },
+        "conflicting": {
+          "correct": 8,
+          "total": 8
+        },
+        "unrecorded": {
+          "correct": 8,
+          "total": 8
+        }
+      }
+    },
+    "grounded": {
+      "correct": 8,
+      "total": 32,
+      "supportedCorrect": 1,
+      "errors": 0,
+      "medianMs": 261.353,
+      "p95Ms": 335.204,
+      "byStatus": {
+        "recorded": {
+          "correct": 0,
+          "total": 8
+        },
+        "explicitNot": {
+          "correct": 0,
+          "total": 8
+        },
+        "conflicting": {
+          "correct": 0,
+          "total": 8
+        },
+        "unrecorded": {
+          "correct": 8,
+          "total": 8
+        }
+      }
+    }
+  },
+  "paired": {
+    "improved": 2,
+    "regressed": 1,
+    "bothCorrect": 6,
+    "bothWrong": 23
+  },
+  "cases": [
+    {
+      "id": "MONDO:0010142/HP:0030057",
+      "disease": "hypothyroidism due to TSH receptor mutations",
+      "diseaseId": "MONDO:0010142",
+      "finding": "Autoimmune antibody positivity",
+      "findingId": "HP:0030057",
+      "contrast": "familial hyperthyroidism due to mutations in TSH receptor",
+      "question": "How does this HPOA release annotate \"Autoimmune antibody positivity\" for \"hypothyroidism due to TSH receptor mutations\"?",
+      "expected": "explicitNot",
+      "parameters": {
+        "diseases": [
+          "MONDO:0010142",
+          "MONDO:0012203"
+        ],
+        "findings": [
+          "HP:0000853",
+          "HP:0005990",
+          "HP:0030057",
+          "HP:0031506"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:171385"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "OMIM:275200",
+          "findingId": "HP:0005990",
+          "finding": "Thyroid hypoplasia",
+          "qualifier": null,
+          "annotationId": "HPOA:119200",
+          "sourceLine": 119200,
+          "reference": "PMID:7528344"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "ORPHA:90673",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:171383",
+          "sourceLine": 171383,
+          "reference": "ORPHA:90673"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "ORPHA:424",
+          "findingId": "HP:0030057",
+          "finding": "Autoimmune antibody positivity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:279175",
+          "sourceLine": 279175,
+          "reference": "ORPHA:424"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "ORPHA:90673",
+          "findingId": "HP:0030057",
+          "finding": "Autoimmune antibody positivity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:171385",
+          "sourceLine": 171385,
+          "reference": "ORPHA:90673"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "OMIM:275200",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": null,
+          "annotationId": "HPOA:119204",
+          "sourceLine": 119204,
+          "reference": "PMID:7528344"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "OMIM:609152",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": null,
+          "annotationId": "HPOA:11419",
+          "sourceLine": 11419,
+          "reference": "PMID:7920658;PMID:7800007"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "OMIM:609152",
+          "findingId": "HP:0031506",
+          "finding": "Increased circulating T4 concentration",
+          "qualifier": null,
+          "annotationId": "HPOA:11403",
+          "sourceLine": 11403,
+          "reference": "PMID:7800007"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 157,
+          "error": null,
+          "ms": 152.856
+        },
+        "graphOnly": {
+          "answer": "explicitNot",
+          "correct": true,
+          "citations": [
+            4
+          ],
+          "supported": true,
+          "ms": 6.931
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 310,
+          "error": null,
+          "ms": 289.32,
+          "retrievalMs": 6.931,
+          "modelMs": 282.389
+        }
+      }
+    },
+    {
+      "id": "MONDO:0010870/HP:0003376",
+      "disease": "tibial muscular dystrophy",
+      "diseaseId": "MONDO:0010870",
+      "finding": "Steppage gait",
+      "findingId": "HP:0003376",
+      "contrast": "Finnish upper limb-onset distal myopathy",
+      "question": "How does this HPOA release annotate \"Steppage gait\" for \"tibial muscular dystrophy\"?",
+      "expected": "recorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0010870",
+          "MONDO:0012410"
+        ],
+        "findings": [
+          "HP:0001638",
+          "HP:0002878",
+          "HP:0003376",
+          "HP:0008954"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:97085",
+        "HPOA:269376"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "OMIM:610099",
+          "findingId": "HP:0003376",
+          "finding": "Steppage gait",
+          "qualifier": null,
+          "annotationId": "HPOA:56166",
+          "sourceLine": 56166,
+          "reference": "OMIM:610099"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "ORPHA:609",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:269390",
+          "sourceLine": 269390,
+          "reference": "ORPHA:609"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "ORPHA:609",
+          "findingId": "HP:0002878",
+          "finding": "Respiratory failure",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:269391",
+          "sourceLine": 269391,
+          "reference": "ORPHA:609"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "OMIM:600334",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": null,
+          "annotationId": "HPOA:97090",
+          "sourceLine": 97090,
+          "reference": "PMID:12145747"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "OMIM:600334",
+          "findingId": "HP:0003376",
+          "finding": "Steppage gait",
+          "qualifier": null,
+          "annotationId": "HPOA:97085",
+          "sourceLine": 97085,
+          "reference": "OMIM:600334"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "ORPHA:399086",
+          "findingId": "HP:0008954",
+          "finding": "Intrinsic hand muscle atrophy",
+          "qualifier": null,
+          "annotationId": "HPOA:191875",
+          "sourceLine": 191875,
+          "reference": "ORPHA:399086"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "ORPHA:399086",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:191886",
+          "sourceLine": 191886,
+          "reference": "ORPHA:399086"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 154,
+          "error": null,
+          "ms": 142.072
+        },
+        "graphOnly": {
+          "answer": "recorded",
+          "correct": true,
+          "citations": [
+            5
+          ],
+          "supported": true,
+          "ms": 6.204
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 288,
+          "error": null,
+          "ms": 269.468,
+          "retrievalMs": 6.204,
+          "modelMs": 263.264
+        }
+      }
+    },
+    {
+      "id": "MONDO:0007048/HP:0200016",
+      "disease": "acrokeratosis verruciformis",
+      "diseaseId": "MONDO:0007048",
+      "finding": "Acrokeratosis",
+      "findingId": "HP:0200016",
+      "contrast": "epidermolysis bullosa simplex 1C, localized",
+      "question": "How does this HPOA release annotate \"Acrokeratosis\" for \"acrokeratosis verruciformis\"?",
+      "expected": "recorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0007048",
+          "MONDO:0007551"
+        ],
+        "findings": [
+          "HP:0001036",
+          "HP:0007446",
+          "HP:0100792",
+          "HP:0200016"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:84346"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "ORPHA:79151",
+          "findingId": "HP:0001036",
+          "finding": "Parakeratosis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:274622",
+          "sourceLine": 274622,
+          "reference": "ORPHA:79151"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "ORPHA:79151",
+          "findingId": "HP:0100792",
+          "finding": "Acantholysis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:274623",
+          "sourceLine": 274623,
+          "reference": "ORPHA:79151"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "OMIM:101900",
+          "findingId": "HP:0100792",
+          "finding": "Acantholysis",
+          "qualifier": null,
+          "annotationId": "HPOA:84351",
+          "sourceLine": 84351,
+          "reference": "PMID:12542527"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "OMIM:101900",
+          "findingId": "HP:0200016",
+          "finding": "Acrokeratosis",
+          "qualifier": null,
+          "annotationId": "HPOA:84346",
+          "sourceLine": 84346,
+          "reference": "PMID:12542527"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "OMIM:131800",
+          "findingId": "HP:0007446",
+          "finding": "Palmoplantar blistering",
+          "qualifier": null,
+          "annotationId": "HPOA:84746",
+          "sourceLine": 84746,
+          "reference": "PMID:7506606;PMID:17039244;PMID:9284105;PMID:27283507"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 155,
+          "error": null,
+          "ms": 143.048
+        },
+        "graphOnly": {
+          "answer": "recorded",
+          "correct": true,
+          "citations": [
+            4
+          ],
+          "supported": true,
+          "ms": 6.146
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 263,
+          "error": null,
+          "ms": 267.674,
+          "retrievalMs": 6.146,
+          "modelMs": 261.528
+        }
+      }
+    },
+    {
+      "id": "MONDO:0009955/HP:0001029",
+      "disease": "rapadilino syndrome",
+      "diseaseId": "MONDO:0009955",
+      "finding": "Poikiloderma",
+      "findingId": "HP:0001029",
+      "contrast": "Rothmund-Thomson syndrome type 2",
+      "question": "How does this HPOA release annotate \"Poikiloderma\" for \"rapadilino syndrome\"?",
+      "expected": "conflicting",
+      "parameters": {
+        "diseases": [
+          "MONDO:0009955",
+          "MONDO:0016369"
+        ],
+        "findings": [
+          "HP:0000561",
+          "HP:0001029",
+          "HP:0001249",
+          "HP:0002014"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:109613",
+        "HPOA:208963"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0000561",
+          "finding": "Absent eyelashes",
+          "qualifier": null,
+          "annotationId": "HPOA:39520",
+          "sourceLine": 39520,
+          "reference": "PMID:29462647"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "ORPHA:3021",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:208964",
+          "sourceLine": 208964,
+          "reference": "ORPHA:3021"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "ORPHA:221016",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:273718",
+          "sourceLine": 273718,
+          "reference": "ORPHA:221016"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "OMIM:266280",
+          "findingId": "HP:0002014",
+          "finding": "Diarrhea",
+          "qualifier": null,
+          "annotationId": "HPOA:109590",
+          "sourceLine": 109590,
+          "reference": "OMIM:266280;PMID:12952869"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": null,
+          "annotationId": "HPOA:39557",
+          "sourceLine": 39557,
+          "reference": "PMID:11471165"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "ORPHA:3021",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:208963",
+          "sourceLine": 208963,
+          "reference": "ORPHA:3021"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "ORPHA:221016",
+          "findingId": "HP:0002014",
+          "finding": "Diarrhea",
+          "qualifier": null,
+          "annotationId": "HPOA:273749",
+          "sourceLine": 273749,
+          "reference": "ORPHA:221016"
+        },
+        {
+          "row": 8,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "OMIM:266280",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": null,
+          "annotationId": "HPOA:109613",
+          "sourceLine": 109613,
+          "reference": "PMID:12952869"
+        },
+        {
+          "row": 9,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": null,
+          "annotationId": "HPOA:39538",
+          "sourceLine": 39538,
+          "reference": "PMID:20113479"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 153,
+          "error": null,
+          "ms": 137.625
+        },
+        "graphOnly": {
+          "answer": "conflicting",
+          "correct": true,
+          "citations": [
+            6,
+            8
+          ],
+          "supported": true,
+          "ms": 7.454
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 313,
+          "error": null,
+          "ms": 282.674,
+          "retrievalMs": 7.454,
+          "modelMs": 275.22
+        }
+      }
+    },
+    {
+      "id": "MONDO:0009179/HP:0000989",
+      "disease": "recessive dystrophic epidermolysis bullosa",
+      "diseaseId": "MONDO:0009179",
+      "finding": "Pruritus",
+      "findingId": "HP:0000989",
+      "contrast": "epidermolysis bullosa simplex 1C, localized",
+      "question": "How does this HPOA release annotate \"Pruritus\" for \"recessive dystrophic epidermolysis bullosa\"?",
+      "expected": "unrecorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0009179",
+          "MONDO:0007551"
+        ],
+        "findings": [
+          "HP:0000989",
+          "HP:0001056",
+          "HP:0002671",
+          "HP:0006297"
+        ]
+      },
+      "expectedSourceRows": [],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "ORPHA:79408",
+          "findingId": "HP:0002671",
+          "finding": "Basal cell carcinoma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:170928",
+          "sourceLine": 170928,
+          "reference": "ORPHA:79408"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "OMIM:131800",
+          "findingId": "HP:0001056",
+          "finding": "Milia",
+          "qualifier": null,
+          "annotationId": "HPOA:84744",
+          "sourceLine": 84744,
+          "reference": "PMID:9284105"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "ORPHA:79400",
+          "findingId": "HP:0000989",
+          "finding": "Pruritus",
+          "qualifier": null,
+          "annotationId": "HPOA:171763",
+          "sourceLine": 171763,
+          "reference": "ORPHA:79400"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "OMIM:226600",
+          "findingId": "HP:0001056",
+          "finding": "Milia",
+          "qualifier": null,
+          "annotationId": "HPOA:148313",
+          "sourceLine": 148313,
+          "reference": "OMIM:226600"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "ORPHA:79408",
+          "findingId": "HP:0006297",
+          "finding": "Enamel hypoplasia",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:170929",
+          "sourceLine": 170929,
+          "reference": "ORPHA:79408"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "OMIM:226600",
+          "findingId": "HP:0006297",
+          "finding": "Enamel hypoplasia",
+          "qualifier": null,
+          "annotationId": "HPOA:148327",
+          "sourceLine": 148327,
+          "reference": "OMIM:226600"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 157,
+          "error": null,
+          "ms": 150.999
+        },
+        "graphOnly": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [],
+          "supported": true,
+          "ms": 6.506
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 296,
+          "error": null,
+          "ms": 261.372,
+          "retrievalMs": 6.506,
+          "modelMs": 254.866
+        }
+      }
+    },
+    {
+      "id": "MONDO:0009179/HP:0001056",
+      "disease": "recessive dystrophic epidermolysis bullosa",
+      "diseaseId": "MONDO:0009179",
+      "finding": "Milia",
+      "findingId": "HP:0001056",
+      "contrast": "epidermolysis bullosa simplex 1C, localized",
+      "question": "How does this HPOA release annotate \"Milia\" for \"recessive dystrophic epidermolysis bullosa\"?",
+      "expected": "recorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0009179",
+          "MONDO:0007551"
+        ],
+        "findings": [
+          "HP:0000989",
+          "HP:0001056",
+          "HP:0002671",
+          "HP:0006297"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:148313",
+        "HPOA:170875"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "ORPHA:79408",
+          "findingId": "HP:0002671",
+          "finding": "Basal cell carcinoma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:170928",
+          "sourceLine": 170928,
+          "reference": "ORPHA:79408"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "OMIM:131800",
+          "findingId": "HP:0001056",
+          "finding": "Milia",
+          "qualifier": null,
+          "annotationId": "HPOA:84744",
+          "sourceLine": 84744,
+          "reference": "PMID:9284105"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "ORPHA:79400",
+          "findingId": "HP:0000989",
+          "finding": "Pruritus",
+          "qualifier": null,
+          "annotationId": "HPOA:171763",
+          "sourceLine": 171763,
+          "reference": "ORPHA:79400"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "OMIM:226600",
+          "findingId": "HP:0001056",
+          "finding": "Milia",
+          "qualifier": null,
+          "annotationId": "HPOA:148313",
+          "sourceLine": 148313,
+          "reference": "OMIM:226600"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "ORPHA:79408",
+          "findingId": "HP:0006297",
+          "finding": "Enamel hypoplasia",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:170929",
+          "sourceLine": 170929,
+          "reference": "ORPHA:79408"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "OMIM:226600",
+          "findingId": "HP:0006297",
+          "finding": "Enamel hypoplasia",
+          "qualifier": null,
+          "annotationId": "HPOA:148327",
+          "sourceLine": 148327,
+          "reference": "OMIM:226600"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [],
+          "supported": null,
+          "raw": "U00",
+          "promptTokens": 156,
+          "error": null,
+          "ms": 141.444
+        },
+        "graphOnly": {
+          "answer": "recorded",
+          "correct": true,
+          "citations": [
+            4
+          ],
+          "supported": true,
+          "ms": 6.432
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 295,
+          "error": null,
+          "ms": 261.333,
+          "retrievalMs": 6.432,
+          "modelMs": 254.901
+        }
+      }
+    },
+    {
+      "id": "MONDO:0007048/HP:0100792",
+      "disease": "acrokeratosis verruciformis",
+      "diseaseId": "MONDO:0007048",
+      "finding": "Acantholysis",
+      "findingId": "HP:0100792",
+      "contrast": "epidermolysis bullosa simplex 1C, localized",
+      "question": "How does this HPOA release annotate \"Acantholysis\" for \"acrokeratosis verruciformis\"?",
+      "expected": "conflicting",
+      "parameters": {
+        "diseases": [
+          "MONDO:0007048",
+          "MONDO:0007551"
+        ],
+        "findings": [
+          "HP:0001036",
+          "HP:0007446",
+          "HP:0100792",
+          "HP:0200016"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:84351",
+        "HPOA:274623"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "ORPHA:79151",
+          "findingId": "HP:0001036",
+          "finding": "Parakeratosis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:274622",
+          "sourceLine": 274622,
+          "reference": "ORPHA:79151"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "ORPHA:79151",
+          "findingId": "HP:0100792",
+          "finding": "Acantholysis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:274623",
+          "sourceLine": 274623,
+          "reference": "ORPHA:79151"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "OMIM:101900",
+          "findingId": "HP:0100792",
+          "finding": "Acantholysis",
+          "qualifier": null,
+          "annotationId": "HPOA:84351",
+          "sourceLine": 84351,
+          "reference": "PMID:12542527"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "OMIM:101900",
+          "findingId": "HP:0200016",
+          "finding": "Acrokeratosis",
+          "qualifier": null,
+          "annotationId": "HPOA:84346",
+          "sourceLine": 84346,
+          "reference": "PMID:12542527"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "OMIM:131800",
+          "findingId": "HP:0007446",
+          "finding": "Palmoplantar blistering",
+          "qualifier": null,
+          "annotationId": "HPOA:84746",
+          "sourceLine": 84746,
+          "reference": "PMID:7506606;PMID:17039244;PMID:9284105;PMID:27283507"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 156,
+          "error": null,
+          "ms": 157.664
+        },
+        "graphOnly": {
+          "answer": "conflicting",
+          "correct": true,
+          "citations": [
+            2,
+            3
+          ],
+          "supported": true,
+          "ms": 6.401
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 264,
+          "error": null,
+          "ms": 236.346,
+          "retrievalMs": 6.401,
+          "modelMs": 229.945
+        }
+      }
+    },
+    {
+      "id": "MONDO:0010870/HP:0002878",
+      "disease": "tibial muscular dystrophy",
+      "diseaseId": "MONDO:0010870",
+      "finding": "Respiratory failure",
+      "findingId": "HP:0002878",
+      "contrast": "Finnish upper limb-onset distal myopathy",
+      "question": "How does this HPOA release annotate \"Respiratory failure\" for \"tibial muscular dystrophy\"?",
+      "expected": "explicitNot",
+      "parameters": {
+        "diseases": [
+          "MONDO:0010870",
+          "MONDO:0012410"
+        ],
+        "findings": [
+          "HP:0001638",
+          "HP:0002878",
+          "HP:0003376",
+          "HP:0008954"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:269391"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "OMIM:610099",
+          "findingId": "HP:0003376",
+          "finding": "Steppage gait",
+          "qualifier": null,
+          "annotationId": "HPOA:56166",
+          "sourceLine": 56166,
+          "reference": "OMIM:610099"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "ORPHA:609",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:269390",
+          "sourceLine": 269390,
+          "reference": "ORPHA:609"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "ORPHA:609",
+          "findingId": "HP:0002878",
+          "finding": "Respiratory failure",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:269391",
+          "sourceLine": 269391,
+          "reference": "ORPHA:609"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "OMIM:600334",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": null,
+          "annotationId": "HPOA:97090",
+          "sourceLine": 97090,
+          "reference": "PMID:12145747"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "OMIM:600334",
+          "findingId": "HP:0003376",
+          "finding": "Steppage gait",
+          "qualifier": null,
+          "annotationId": "HPOA:97085",
+          "sourceLine": 97085,
+          "reference": "OMIM:600334"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "ORPHA:399086",
+          "findingId": "HP:0008954",
+          "finding": "Intrinsic hand muscle atrophy",
+          "qualifier": null,
+          "annotationId": "HPOA:191875",
+          "sourceLine": 191875,
+          "reference": "ORPHA:399086"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "ORPHA:399086",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:191886",
+          "sourceLine": 191886,
+          "reference": "ORPHA:399086"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 153,
+          "error": null,
+          "ms": 143.895
+        },
+        "graphOnly": {
+          "answer": "explicitNot",
+          "correct": true,
+          "citations": [
+            3
+          ],
+          "supported": true,
+          "ms": 6.08
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 287,
+          "error": null,
+          "ms": 253.082,
+          "retrievalMs": 6.08,
+          "modelMs": 247.002
+        }
+      }
+    },
+    {
+      "id": "MONDO:0012669/HP:0009734",
+      "disease": "Legius syndrome",
+      "diseaseId": "MONDO:0012669",
+      "finding": "Optic nerve glioma",
+      "findingId": "HP:0009734",
+      "contrast": "NF2-related schwannomatosis",
+      "question": "How does this HPOA release annotate \"Optic nerve glioma\" for \"Legius syndrome\"?",
+      "expected": "explicitNot",
+      "parameters": {
+        "diseases": [
+          "MONDO:0012669",
+          "MONDO:0007039"
+        ],
+        "findings": [
+          "HP:0000957",
+          "HP:0001067",
+          "HP:0009733",
+          "HP:0009734"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:221376"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "ORPHA:137605",
+          "findingId": "HP:0009734",
+          "finding": "Optic nerve glioma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:221376",
+          "sourceLine": 221376,
+          "reference": "ORPHA:137605"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "OMIM:611431",
+          "findingId": "HP:0000957",
+          "finding": "Cafe-au-lait spot",
+          "qualifier": null,
+          "annotationId": "HPOA:82055",
+          "sourceLine": 82055,
+          "reference": "PMID:17704776;PMID:19366998"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "OMIM:101000",
+          "findingId": "HP:0000957",
+          "finding": "Cafe-au-lait spot",
+          "qualifier": null,
+          "annotationId": "HPOA:159936",
+          "sourceLine": 159936,
+          "reference": "PMID:1484939;PMID:19545378"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "OMIM:101000",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": null,
+          "annotationId": "HPOA:159946",
+          "sourceLine": 159946,
+          "reference": "PMID:1484939"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "ORPHA:637",
+          "findingId": "HP:0009733",
+          "finding": "Glioma",
+          "qualifier": null,
+          "annotationId": "HPOA:252213",
+          "sourceLine": 252213,
+          "reference": "ORPHA:637"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "ORPHA:137605",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:221375",
+          "sourceLine": 221375,
+          "reference": "ORPHA:137605"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "OMIM:611431",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": null,
+          "annotationId": "HPOA:82062",
+          "sourceLine": 82062,
+          "reference": "OMIM:611431"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 151,
+          "error": null,
+          "ms": 140.285
+        },
+        "graphOnly": {
+          "answer": "explicitNot",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": true,
+          "ms": 6.163
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 263,
+          "error": null,
+          "ms": 242.402,
+          "retrievalMs": 6.163,
+          "modelMs": 236.239
+        }
+      }
+    },
+    {
+      "id": "MONDO:0011489/HP:0003457",
+      "disease": "hereditary spastic paraplegia 12",
+      "diseaseId": "MONDO:0011489",
+      "finding": "EMG abnormality",
+      "findingId": "HP:0003457",
+      "contrast": "hereditary spastic paraplegia 36",
+      "question": "How does this HPOA release annotate \"EMG abnormality\" for \"hereditary spastic paraplegia 12\"?",
+      "expected": "explicitNot",
+      "parameters": {
+        "diseases": [
+          "MONDO:0011489",
+          "MONDO:0013132"
+        ],
+        "findings": [
+          "HP:0000726",
+          "HP:0001250",
+          "HP:0003457",
+          "HP:0008969"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:255761"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "ORPHA:100993",
+          "findingId": "HP:0001250",
+          "finding": "Seizure",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:255759",
+          "sourceLine": 255759,
+          "reference": "ORPHA:100993"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0013132",
+          "disease": "hereditary spastic paraplegia 36",
+          "sourceId": "ORPHA:320365",
+          "findingId": "HP:0000726",
+          "finding": "Dementia",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:247792",
+          "sourceLine": 247792,
+          "reference": "ORPHA:320365"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "OMIM:604805",
+          "findingId": "HP:0001250",
+          "finding": "Seizure",
+          "qualifier": null,
+          "annotationId": "HPOA:92553",
+          "sourceLine": 92553,
+          "reference": "PMID:35684947"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "OMIM:604805",
+          "findingId": "HP:0008969",
+          "finding": "Leg muscle stiffness",
+          "qualifier": null,
+          "annotationId": "HPOA:92550",
+          "sourceLine": 92550,
+          "reference": "PMID:35684947"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "ORPHA:100993",
+          "findingId": "HP:0003457",
+          "finding": "EMG abnormality",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:255761",
+          "sourceLine": 255761,
+          "reference": "ORPHA:100993"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 158,
+          "error": null,
+          "ms": 144.058
+        },
+        "graphOnly": {
+          "answer": "explicitNot",
+          "correct": true,
+          "citations": [
+            5
+          ],
+          "supported": true,
+          "ms": 6.15
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 268,
+          "error": null,
+          "ms": 244.77,
+          "retrievalMs": 6.15,
+          "modelMs": 238.62
+        }
+      }
+    },
+    {
+      "id": "MONDO:0009179/HP:0006297",
+      "disease": "recessive dystrophic epidermolysis bullosa",
+      "diseaseId": "MONDO:0009179",
+      "finding": "Enamel hypoplasia",
+      "findingId": "HP:0006297",
+      "contrast": "epidermolysis bullosa simplex 1C, localized",
+      "question": "How does this HPOA release annotate \"Enamel hypoplasia\" for \"recessive dystrophic epidermolysis bullosa\"?",
+      "expected": "conflicting",
+      "parameters": {
+        "diseases": [
+          "MONDO:0009179",
+          "MONDO:0007551"
+        ],
+        "findings": [
+          "HP:0000989",
+          "HP:0001056",
+          "HP:0002671",
+          "HP:0006297"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:148327",
+        "HPOA:170929"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "ORPHA:79408",
+          "findingId": "HP:0002671",
+          "finding": "Basal cell carcinoma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:170928",
+          "sourceLine": 170928,
+          "reference": "ORPHA:79408"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "OMIM:131800",
+          "findingId": "HP:0001056",
+          "finding": "Milia",
+          "qualifier": null,
+          "annotationId": "HPOA:84744",
+          "sourceLine": 84744,
+          "reference": "PMID:9284105"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "ORPHA:79400",
+          "findingId": "HP:0000989",
+          "finding": "Pruritus",
+          "qualifier": null,
+          "annotationId": "HPOA:171763",
+          "sourceLine": 171763,
+          "reference": "ORPHA:79400"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "OMIM:226600",
+          "findingId": "HP:0001056",
+          "finding": "Milia",
+          "qualifier": null,
+          "annotationId": "HPOA:148313",
+          "sourceLine": 148313,
+          "reference": "OMIM:226600"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "ORPHA:79408",
+          "findingId": "HP:0006297",
+          "finding": "Enamel hypoplasia",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:170929",
+          "sourceLine": 170929,
+          "reference": "ORPHA:79408"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "OMIM:226600",
+          "findingId": "HP:0006297",
+          "finding": "Enamel hypoplasia",
+          "qualifier": null,
+          "annotationId": "HPOA:148327",
+          "sourceLine": 148327,
+          "reference": "OMIM:226600"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 160,
+          "error": null,
+          "ms": 151.815
+        },
+        "graphOnly": {
+          "answer": "conflicting",
+          "correct": true,
+          "citations": [
+            5,
+            6
+          ],
+          "supported": true,
+          "ms": 6.148
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            4
+          ],
+          "supported": false,
+          "raw": "U04",
+          "promptTokens": 299,
+          "error": null,
+          "ms": 264.052,
+          "retrievalMs": 6.148,
+          "modelMs": 257.904
+        }
+      }
+    },
+    {
+      "id": "MONDO:0012545/HP:0008064",
+      "disease": "neutral lipid storage myopathy",
+      "diseaseId": "MONDO:0012545",
+      "finding": "Ichthyosis",
+      "findingId": "HP:0008064",
+      "contrast": "Dorfman-Chanarin disease",
+      "question": "How does this HPOA release annotate \"Ichthyosis\" for \"neutral lipid storage myopathy\"?",
+      "expected": "conflicting",
+      "parameters": {
+        "diseases": [
+          "MONDO:0012545",
+          "MONDO:0010155"
+        ],
+        "findings": [
+          "HP:0001397",
+          "HP:0001513",
+          "HP:0007479",
+          "HP:0008064"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:44866",
+        "HPOA:243228"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "ORPHA:98908",
+          "findingId": "HP:0008064",
+          "finding": "Ichthyosis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243228",
+          "sourceLine": 243228,
+          "reference": "ORPHA:98908"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "OMIM:275630",
+          "findingId": "HP:0007479",
+          "finding": "Congenital nonbullous ichthyosiform erythroderma",
+          "qualifier": null,
+          "annotationId": "HPOA:80675",
+          "sourceLine": 80675,
+          "reference": "OMIM:275630"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "OMIM:275630",
+          "findingId": "HP:0001397",
+          "finding": "Hepatic steatosis",
+          "qualifier": null,
+          "annotationId": "HPOA:80661",
+          "sourceLine": 80661,
+          "reference": "OMIM:275630"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "ORPHA:98907",
+          "findingId": "HP:0001513",
+          "finding": "Obesity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243188",
+          "sourceLine": 243188,
+          "reference": "ORPHA:98907"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "ORPHA:98908",
+          "findingId": "HP:0001513",
+          "finding": "Obesity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243227",
+          "sourceLine": 243227,
+          "reference": "ORPHA:98908"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "OMIM:610717",
+          "findingId": "HP:0001397",
+          "finding": "Hepatic steatosis",
+          "qualifier": null,
+          "annotationId": "HPOA:44840",
+          "sourceLine": 44840,
+          "reference": "OMIM:610717"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "OMIM:610717",
+          "findingId": "HP:0008064",
+          "finding": "Ichthyosis",
+          "qualifier": null,
+          "annotationId": "HPOA:44866",
+          "sourceLine": 44866,
+          "reference": "PMID:17187067"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 151,
+          "error": null,
+          "ms": 137.8
+        },
+        "graphOnly": {
+          "answer": "conflicting",
+          "correct": true,
+          "citations": [
+            1,
+            7
+          ],
+          "supported": true,
+          "ms": 6.332
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 276,
+          "error": null,
+          "ms": 250.073,
+          "retrievalMs": 6.332,
+          "modelMs": 243.741
+        }
+      }
+    },
+    {
+      "id": "MONDO:0012545/HP:0007479",
+      "disease": "neutral lipid storage myopathy",
+      "diseaseId": "MONDO:0012545",
+      "finding": "Congenital nonbullous ichthyosiform erythroderma",
+      "findingId": "HP:0007479",
+      "contrast": "Dorfman-Chanarin disease",
+      "question": "How does this HPOA release annotate \"Congenital nonbullous ichthyosiform erythroderma\" for \"neutral lipid storage myopathy\"?",
+      "expected": "unrecorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0012545",
+          "MONDO:0010155"
+        ],
+        "findings": [
+          "HP:0001397",
+          "HP:0001513",
+          "HP:0007479",
+          "HP:0008064"
+        ]
+      },
+      "expectedSourceRows": [],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "ORPHA:98908",
+          "findingId": "HP:0008064",
+          "finding": "Ichthyosis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243228",
+          "sourceLine": 243228,
+          "reference": "ORPHA:98908"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "OMIM:275630",
+          "findingId": "HP:0007479",
+          "finding": "Congenital nonbullous ichthyosiform erythroderma",
+          "qualifier": null,
+          "annotationId": "HPOA:80675",
+          "sourceLine": 80675,
+          "reference": "OMIM:275630"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "OMIM:275630",
+          "findingId": "HP:0001397",
+          "finding": "Hepatic steatosis",
+          "qualifier": null,
+          "annotationId": "HPOA:80661",
+          "sourceLine": 80661,
+          "reference": "OMIM:275630"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "ORPHA:98907",
+          "findingId": "HP:0001513",
+          "finding": "Obesity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243188",
+          "sourceLine": 243188,
+          "reference": "ORPHA:98907"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "ORPHA:98908",
+          "findingId": "HP:0001513",
+          "finding": "Obesity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243227",
+          "sourceLine": 243227,
+          "reference": "ORPHA:98908"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "OMIM:610717",
+          "findingId": "HP:0001397",
+          "finding": "Hepatic steatosis",
+          "qualifier": null,
+          "annotationId": "HPOA:44840",
+          "sourceLine": 44840,
+          "reference": "OMIM:610717"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "OMIM:610717",
+          "findingId": "HP:0008064",
+          "finding": "Ichthyosis",
+          "qualifier": null,
+          "annotationId": "HPOA:44866",
+          "sourceLine": 44866,
+          "reference": "PMID:17187067"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 162,
+          "error": null,
+          "ms": 170.742
+        },
+        "graphOnly": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [],
+          "supported": true,
+          "ms": 6.938
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 287,
+          "error": null,
+          "ms": 259.863,
+          "retrievalMs": 6.938,
+          "modelMs": 252.925
+        }
+      }
+    },
+    {
+      "id": "MONDO:0009955/HP:0002014",
+      "disease": "rapadilino syndrome",
+      "diseaseId": "MONDO:0009955",
+      "finding": "Diarrhea",
+      "findingId": "HP:0002014",
+      "contrast": "Rothmund-Thomson syndrome type 2",
+      "question": "How does this HPOA release annotate \"Diarrhea\" for \"rapadilino syndrome\"?",
+      "expected": "recorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0009955",
+          "MONDO:0016369"
+        ],
+        "findings": [
+          "HP:0000561",
+          "HP:0001029",
+          "HP:0001249",
+          "HP:0002014"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:109590",
+        "HPOA:208955"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0000561",
+          "finding": "Absent eyelashes",
+          "qualifier": null,
+          "annotationId": "HPOA:39520",
+          "sourceLine": 39520,
+          "reference": "PMID:29462647"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "ORPHA:3021",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:208964",
+          "sourceLine": 208964,
+          "reference": "ORPHA:3021"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "ORPHA:221016",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:273718",
+          "sourceLine": 273718,
+          "reference": "ORPHA:221016"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "OMIM:266280",
+          "findingId": "HP:0002014",
+          "finding": "Diarrhea",
+          "qualifier": null,
+          "annotationId": "HPOA:109590",
+          "sourceLine": 109590,
+          "reference": "OMIM:266280;PMID:12952869"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": null,
+          "annotationId": "HPOA:39557",
+          "sourceLine": 39557,
+          "reference": "PMID:11471165"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "ORPHA:3021",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:208963",
+          "sourceLine": 208963,
+          "reference": "ORPHA:3021"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "ORPHA:221016",
+          "findingId": "HP:0002014",
+          "finding": "Diarrhea",
+          "qualifier": null,
+          "annotationId": "HPOA:273749",
+          "sourceLine": 273749,
+          "reference": "ORPHA:221016"
+        },
+        {
+          "row": 8,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "OMIM:266280",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": null,
+          "annotationId": "HPOA:109613",
+          "sourceLine": 109613,
+          "reference": "PMID:12952869"
+        },
+        {
+          "row": 9,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": null,
+          "annotationId": "HPOA:39538",
+          "sourceLine": 39538,
+          "reference": "PMID:20113479"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 151,
+          "error": null,
+          "ms": 140.445
+        },
+        "graphOnly": {
+          "answer": "recorded",
+          "correct": true,
+          "citations": [
+            4
+          ],
+          "supported": true,
+          "ms": 6.244
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 311,
+          "error": null,
+          "ms": 273.472,
+          "retrievalMs": 6.244,
+          "modelMs": 267.228
+        }
+      }
+    },
+    {
+      "id": "MONDO:0011489/HP:0008969",
+      "disease": "hereditary spastic paraplegia 12",
+      "diseaseId": "MONDO:0011489",
+      "finding": "Leg muscle stiffness",
+      "findingId": "HP:0008969",
+      "contrast": "hereditary spastic paraplegia 36",
+      "question": "How does this HPOA release annotate \"Leg muscle stiffness\" for \"hereditary spastic paraplegia 12\"?",
+      "expected": "recorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0011489",
+          "MONDO:0013132"
+        ],
+        "findings": [
+          "HP:0000726",
+          "HP:0001250",
+          "HP:0003457",
+          "HP:0008969"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:92550"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "ORPHA:100993",
+          "findingId": "HP:0001250",
+          "finding": "Seizure",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:255759",
+          "sourceLine": 255759,
+          "reference": "ORPHA:100993"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0013132",
+          "disease": "hereditary spastic paraplegia 36",
+          "sourceId": "ORPHA:320365",
+          "findingId": "HP:0000726",
+          "finding": "Dementia",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:247792",
+          "sourceLine": 247792,
+          "reference": "ORPHA:320365"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "OMIM:604805",
+          "findingId": "HP:0001250",
+          "finding": "Seizure",
+          "qualifier": null,
+          "annotationId": "HPOA:92553",
+          "sourceLine": 92553,
+          "reference": "PMID:35684947"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "OMIM:604805",
+          "findingId": "HP:0008969",
+          "finding": "Leg muscle stiffness",
+          "qualifier": null,
+          "annotationId": "HPOA:92550",
+          "sourceLine": 92550,
+          "reference": "PMID:35684947"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "ORPHA:100993",
+          "findingId": "HP:0003457",
+          "finding": "EMG abnormality",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:255761",
+          "sourceLine": 255761,
+          "reference": "ORPHA:100993"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 157,
+          "error": null,
+          "ms": 139.277
+        },
+        "graphOnly": {
+          "answer": "recorded",
+          "correct": true,
+          "citations": [
+            4
+          ],
+          "supported": true,
+          "ms": 6.155
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 267,
+          "error": null,
+          "ms": 248.624,
+          "retrievalMs": 6.155,
+          "modelMs": 242.469
+        }
+      }
+    },
+    {
+      "id": "MONDO:0010870/HP:0001638",
+      "disease": "tibial muscular dystrophy",
+      "diseaseId": "MONDO:0010870",
+      "finding": "Cardiomyopathy",
+      "findingId": "HP:0001638",
+      "contrast": "Finnish upper limb-onset distal myopathy",
+      "question": "How does this HPOA release annotate \"Cardiomyopathy\" for \"tibial muscular dystrophy\"?",
+      "expected": "conflicting",
+      "parameters": {
+        "diseases": [
+          "MONDO:0010870",
+          "MONDO:0012410"
+        ],
+        "findings": [
+          "HP:0001638",
+          "HP:0002878",
+          "HP:0003376",
+          "HP:0008954"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:97090",
+        "HPOA:269390"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "OMIM:610099",
+          "findingId": "HP:0003376",
+          "finding": "Steppage gait",
+          "qualifier": null,
+          "annotationId": "HPOA:56166",
+          "sourceLine": 56166,
+          "reference": "OMIM:610099"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "ORPHA:609",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:269390",
+          "sourceLine": 269390,
+          "reference": "ORPHA:609"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "ORPHA:609",
+          "findingId": "HP:0002878",
+          "finding": "Respiratory failure",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:269391",
+          "sourceLine": 269391,
+          "reference": "ORPHA:609"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "OMIM:600334",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": null,
+          "annotationId": "HPOA:97090",
+          "sourceLine": 97090,
+          "reference": "PMID:12145747"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "OMIM:600334",
+          "findingId": "HP:0003376",
+          "finding": "Steppage gait",
+          "qualifier": null,
+          "annotationId": "HPOA:97085",
+          "sourceLine": 97085,
+          "reference": "OMIM:600334"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "ORPHA:399086",
+          "findingId": "HP:0008954",
+          "finding": "Intrinsic hand muscle atrophy",
+          "qualifier": null,
+          "annotationId": "HPOA:191875",
+          "sourceLine": 191875,
+          "reference": "ORPHA:399086"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "ORPHA:399086",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:191886",
+          "sourceLine": 191886,
+          "reference": "ORPHA:399086"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 153,
+          "error": null,
+          "ms": 139.214
+        },
+        "graphOnly": {
+          "answer": "conflicting",
+          "correct": true,
+          "citations": [
+            2,
+            4
+          ],
+          "supported": true,
+          "ms": 7.53
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            4
+          ],
+          "supported": false,
+          "raw": "U04",
+          "promptTokens": 287,
+          "error": null,
+          "ms": 255.708,
+          "retrievalMs": 7.53,
+          "modelMs": 248.178
+        }
+      }
+    },
+    {
+      "id": "MONDO:0007048/HP:0007446",
+      "disease": "acrokeratosis verruciformis",
+      "diseaseId": "MONDO:0007048",
+      "finding": "Palmoplantar blistering",
+      "findingId": "HP:0007446",
+      "contrast": "epidermolysis bullosa simplex 1C, localized",
+      "question": "How does this HPOA release annotate \"Palmoplantar blistering\" for \"acrokeratosis verruciformis\"?",
+      "expected": "unrecorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0007048",
+          "MONDO:0007551"
+        ],
+        "findings": [
+          "HP:0001036",
+          "HP:0007446",
+          "HP:0100792",
+          "HP:0200016"
+        ]
+      },
+      "expectedSourceRows": [],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "ORPHA:79151",
+          "findingId": "HP:0001036",
+          "finding": "Parakeratosis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:274622",
+          "sourceLine": 274622,
+          "reference": "ORPHA:79151"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "ORPHA:79151",
+          "findingId": "HP:0100792",
+          "finding": "Acantholysis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:274623",
+          "sourceLine": 274623,
+          "reference": "ORPHA:79151"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "OMIM:101900",
+          "findingId": "HP:0100792",
+          "finding": "Acantholysis",
+          "qualifier": null,
+          "annotationId": "HPOA:84351",
+          "sourceLine": 84351,
+          "reference": "PMID:12542527"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "OMIM:101900",
+          "findingId": "HP:0200016",
+          "finding": "Acrokeratosis",
+          "qualifier": null,
+          "annotationId": "HPOA:84346",
+          "sourceLine": 84346,
+          "reference": "PMID:12542527"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "OMIM:131800",
+          "findingId": "HP:0007446",
+          "finding": "Palmoplantar blistering",
+          "qualifier": null,
+          "annotationId": "HPOA:84746",
+          "sourceLine": 84746,
+          "reference": "PMID:7506606;PMID:17039244;PMID:9284105;PMID:27283507"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 157,
+          "error": null,
+          "ms": 138.931
+        },
+        "graphOnly": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [],
+          "supported": true,
+          "ms": 5.913
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 265,
+          "error": null,
+          "ms": 241.082,
+          "retrievalMs": 5.913,
+          "modelMs": 235.169
+        }
+      }
+    },
+    {
+      "id": "MONDO:0012545/HP:0001397",
+      "disease": "neutral lipid storage myopathy",
+      "diseaseId": "MONDO:0012545",
+      "finding": "Hepatic steatosis",
+      "findingId": "HP:0001397",
+      "contrast": "Dorfman-Chanarin disease",
+      "question": "How does this HPOA release annotate \"Hepatic steatosis\" for \"neutral lipid storage myopathy\"?",
+      "expected": "recorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0012545",
+          "MONDO:0010155"
+        ],
+        "findings": [
+          "HP:0001397",
+          "HP:0001513",
+          "HP:0007479",
+          "HP:0008064"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:44840",
+        "HPOA:243197"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "ORPHA:98908",
+          "findingId": "HP:0008064",
+          "finding": "Ichthyosis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243228",
+          "sourceLine": 243228,
+          "reference": "ORPHA:98908"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "OMIM:275630",
+          "findingId": "HP:0007479",
+          "finding": "Congenital nonbullous ichthyosiform erythroderma",
+          "qualifier": null,
+          "annotationId": "HPOA:80675",
+          "sourceLine": 80675,
+          "reference": "OMIM:275630"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "OMIM:275630",
+          "findingId": "HP:0001397",
+          "finding": "Hepatic steatosis",
+          "qualifier": null,
+          "annotationId": "HPOA:80661",
+          "sourceLine": 80661,
+          "reference": "OMIM:275630"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "ORPHA:98907",
+          "findingId": "HP:0001513",
+          "finding": "Obesity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243188",
+          "sourceLine": 243188,
+          "reference": "ORPHA:98907"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "ORPHA:98908",
+          "findingId": "HP:0001513",
+          "finding": "Obesity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243227",
+          "sourceLine": 243227,
+          "reference": "ORPHA:98908"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "OMIM:610717",
+          "findingId": "HP:0001397",
+          "finding": "Hepatic steatosis",
+          "qualifier": null,
+          "annotationId": "HPOA:44840",
+          "sourceLine": 44840,
+          "reference": "OMIM:610717"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "OMIM:610717",
+          "findingId": "HP:0008064",
+          "finding": "Ichthyosis",
+          "qualifier": null,
+          "annotationId": "HPOA:44866",
+          "sourceLine": 44866,
+          "reference": "PMID:17187067"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 154,
+          "error": null,
+          "ms": 148.898
+        },
+        "graphOnly": {
+          "answer": "recorded",
+          "correct": true,
+          "citations": [
+            6
+          ],
+          "supported": true,
+          "ms": 7.097
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 279,
+          "error": null,
+          "ms": 250.878,
+          "retrievalMs": 7.097,
+          "modelMs": 243.781
+        }
+      }
+    },
+    {
+      "id": "MONDO:0012669/HP:0001067",
+      "disease": "Legius syndrome",
+      "diseaseId": "MONDO:0012669",
+      "finding": "Neurofibroma",
+      "findingId": "HP:0001067",
+      "contrast": "NF2-related schwannomatosis",
+      "question": "How does this HPOA release annotate \"Neurofibroma\" for \"Legius syndrome\"?",
+      "expected": "conflicting",
+      "parameters": {
+        "diseases": [
+          "MONDO:0012669",
+          "MONDO:0007039"
+        ],
+        "findings": [
+          "HP:0000957",
+          "HP:0001067",
+          "HP:0009733",
+          "HP:0009734"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:82062",
+        "HPOA:221375"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "ORPHA:137605",
+          "findingId": "HP:0009734",
+          "finding": "Optic nerve glioma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:221376",
+          "sourceLine": 221376,
+          "reference": "ORPHA:137605"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "OMIM:611431",
+          "findingId": "HP:0000957",
+          "finding": "Cafe-au-lait spot",
+          "qualifier": null,
+          "annotationId": "HPOA:82055",
+          "sourceLine": 82055,
+          "reference": "PMID:17704776;PMID:19366998"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "OMIM:101000",
+          "findingId": "HP:0000957",
+          "finding": "Cafe-au-lait spot",
+          "qualifier": null,
+          "annotationId": "HPOA:159936",
+          "sourceLine": 159936,
+          "reference": "PMID:1484939;PMID:19545378"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "OMIM:101000",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": null,
+          "annotationId": "HPOA:159946",
+          "sourceLine": 159946,
+          "reference": "PMID:1484939"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "ORPHA:637",
+          "findingId": "HP:0009733",
+          "finding": "Glioma",
+          "qualifier": null,
+          "annotationId": "HPOA:252213",
+          "sourceLine": 252213,
+          "reference": "ORPHA:637"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "ORPHA:137605",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:221375",
+          "sourceLine": 221375,
+          "reference": "ORPHA:137605"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "OMIM:611431",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": null,
+          "annotationId": "HPOA:82062",
+          "sourceLine": 82062,
+          "reference": "OMIM:611431"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 150,
+          "error": null,
+          "ms": 139.159
+        },
+        "graphOnly": {
+          "answer": "conflicting",
+          "correct": true,
+          "citations": [
+            6,
+            7
+          ],
+          "supported": true,
+          "ms": 6.56
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 262,
+          "error": null,
+          "ms": 238.13,
+          "retrievalMs": 6.56,
+          "modelMs": 231.57
+        }
+      }
+    },
+    {
+      "id": "MONDO:0012669/HP:0000957",
+      "disease": "Legius syndrome",
+      "diseaseId": "MONDO:0012669",
+      "finding": "Cafe-au-lait spot",
+      "findingId": "HP:0000957",
+      "contrast": "NF2-related schwannomatosis",
+      "question": "How does this HPOA release annotate \"Cafe-au-lait spot\" for \"Legius syndrome\"?",
+      "expected": "recorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0012669",
+          "MONDO:0007039"
+        ],
+        "findings": [
+          "HP:0000957",
+          "HP:0001067",
+          "HP:0009733",
+          "HP:0009734"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:82055"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "ORPHA:137605",
+          "findingId": "HP:0009734",
+          "finding": "Optic nerve glioma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:221376",
+          "sourceLine": 221376,
+          "reference": "ORPHA:137605"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "OMIM:611431",
+          "findingId": "HP:0000957",
+          "finding": "Cafe-au-lait spot",
+          "qualifier": null,
+          "annotationId": "HPOA:82055",
+          "sourceLine": 82055,
+          "reference": "PMID:17704776;PMID:19366998"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "OMIM:101000",
+          "findingId": "HP:0000957",
+          "finding": "Cafe-au-lait spot",
+          "qualifier": null,
+          "annotationId": "HPOA:159936",
+          "sourceLine": 159936,
+          "reference": "PMID:1484939;PMID:19545378"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "OMIM:101000",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": null,
+          "annotationId": "HPOA:159946",
+          "sourceLine": 159946,
+          "reference": "PMID:1484939"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "ORPHA:637",
+          "findingId": "HP:0009733",
+          "finding": "Glioma",
+          "qualifier": null,
+          "annotationId": "HPOA:252213",
+          "sourceLine": 252213,
+          "reference": "ORPHA:637"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "ORPHA:137605",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:221375",
+          "sourceLine": 221375,
+          "reference": "ORPHA:137605"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "OMIM:611431",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": null,
+          "annotationId": "HPOA:82062",
+          "sourceLine": 82062,
+          "reference": "OMIM:611431"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 152,
+          "error": null,
+          "ms": 150.742
+        },
+        "graphOnly": {
+          "answer": "recorded",
+          "correct": true,
+          "citations": [
+            2
+          ],
+          "supported": true,
+          "ms": 6.393
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 264,
+          "error": null,
+          "ms": 365.209,
+          "retrievalMs": 6.393,
+          "modelMs": 358.816
+        }
+      }
+    },
+    {
+      "id": "MONDO:0010142/HP:0031506",
+      "disease": "hypothyroidism due to TSH receptor mutations",
+      "diseaseId": "MONDO:0010142",
+      "finding": "Increased circulating T4 concentration",
+      "findingId": "HP:0031506",
+      "contrast": "familial hyperthyroidism due to mutations in TSH receptor",
+      "question": "How does this HPOA release annotate \"Increased circulating T4 concentration\" for \"hypothyroidism due to TSH receptor mutations\"?",
+      "expected": "unrecorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0010142",
+          "MONDO:0012203"
+        ],
+        "findings": [
+          "HP:0000853",
+          "HP:0005990",
+          "HP:0030057",
+          "HP:0031506"
+        ]
+      },
+      "expectedSourceRows": [],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "OMIM:275200",
+          "findingId": "HP:0005990",
+          "finding": "Thyroid hypoplasia",
+          "qualifier": null,
+          "annotationId": "HPOA:119200",
+          "sourceLine": 119200,
+          "reference": "PMID:7528344"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "ORPHA:90673",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:171383",
+          "sourceLine": 171383,
+          "reference": "ORPHA:90673"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "ORPHA:424",
+          "findingId": "HP:0030057",
+          "finding": "Autoimmune antibody positivity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:279175",
+          "sourceLine": 279175,
+          "reference": "ORPHA:424"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "ORPHA:90673",
+          "findingId": "HP:0030057",
+          "finding": "Autoimmune antibody positivity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:171385",
+          "sourceLine": 171385,
+          "reference": "ORPHA:90673"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "OMIM:275200",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": null,
+          "annotationId": "HPOA:119204",
+          "sourceLine": 119204,
+          "reference": "PMID:7528344"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "OMIM:609152",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": null,
+          "annotationId": "HPOA:11419",
+          "sourceLine": 11419,
+          "reference": "PMID:7920658;PMID:7800007"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "OMIM:609152",
+          "findingId": "HP:0031506",
+          "finding": "Increased circulating T4 concentration",
+          "qualifier": null,
+          "annotationId": "HPOA:11403",
+          "sourceLine": 11403,
+          "reference": "PMID:7800007"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 158,
+          "error": null,
+          "ms": 150.738
+        },
+        "graphOnly": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [],
+          "supported": true,
+          "ms": 6.113
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            7
+          ],
+          "supported": false,
+          "raw": "U07",
+          "promptTokens": 311,
+          "error": null,
+          "ms": 272.417,
+          "retrievalMs": 6.113,
+          "modelMs": 266.304
+        }
+      }
+    },
+    {
+      "id": "MONDO:0009955/HP:0000561",
+      "disease": "rapadilino syndrome",
+      "diseaseId": "MONDO:0009955",
+      "finding": "Absent eyelashes",
+      "findingId": "HP:0000561",
+      "contrast": "Rothmund-Thomson syndrome type 2",
+      "question": "How does this HPOA release annotate \"Absent eyelashes\" for \"rapadilino syndrome\"?",
+      "expected": "unrecorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0009955",
+          "MONDO:0016369"
+        ],
+        "findings": [
+          "HP:0000561",
+          "HP:0001029",
+          "HP:0001249",
+          "HP:0002014"
+        ]
+      },
+      "expectedSourceRows": [],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0000561",
+          "finding": "Absent eyelashes",
+          "qualifier": null,
+          "annotationId": "HPOA:39520",
+          "sourceLine": 39520,
+          "reference": "PMID:29462647"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "ORPHA:3021",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:208964",
+          "sourceLine": 208964,
+          "reference": "ORPHA:3021"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "ORPHA:221016",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:273718",
+          "sourceLine": 273718,
+          "reference": "ORPHA:221016"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "OMIM:266280",
+          "findingId": "HP:0002014",
+          "finding": "Diarrhea",
+          "qualifier": null,
+          "annotationId": "HPOA:109590",
+          "sourceLine": 109590,
+          "reference": "OMIM:266280;PMID:12952869"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": null,
+          "annotationId": "HPOA:39557",
+          "sourceLine": 39557,
+          "reference": "PMID:11471165"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "ORPHA:3021",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:208963",
+          "sourceLine": 208963,
+          "reference": "ORPHA:3021"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "ORPHA:221016",
+          "findingId": "HP:0002014",
+          "finding": "Diarrhea",
+          "qualifier": null,
+          "annotationId": "HPOA:273749",
+          "sourceLine": 273749,
+          "reference": "ORPHA:221016"
+        },
+        {
+          "row": 8,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "OMIM:266280",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": null,
+          "annotationId": "HPOA:109613",
+          "sourceLine": 109613,
+          "reference": "PMID:12952869"
+        },
+        {
+          "row": 9,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": null,
+          "annotationId": "HPOA:39538",
+          "sourceLine": 39538,
+          "reference": "PMID:20113479"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 151,
+          "error": null,
+          "ms": 145.332
+        },
+        "graphOnly": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [],
+          "supported": true,
+          "ms": 6.28
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [],
+          "supported": true,
+          "raw": "U00",
+          "promptTokens": 311,
+          "error": null,
+          "ms": 278.922,
+          "retrievalMs": 6.28,
+          "modelMs": 272.642
+        }
+      }
+    },
+    {
+      "id": "MONDO:0011489/HP:0000726",
+      "disease": "hereditary spastic paraplegia 12",
+      "diseaseId": "MONDO:0011489",
+      "finding": "Dementia",
+      "findingId": "HP:0000726",
+      "contrast": "hereditary spastic paraplegia 36",
+      "question": "How does this HPOA release annotate \"Dementia\" for \"hereditary spastic paraplegia 12\"?",
+      "expected": "unrecorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0011489",
+          "MONDO:0013132"
+        ],
+        "findings": [
+          "HP:0000726",
+          "HP:0001250",
+          "HP:0003457",
+          "HP:0008969"
+        ]
+      },
+      "expectedSourceRows": [],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "ORPHA:100993",
+          "findingId": "HP:0001250",
+          "finding": "Seizure",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:255759",
+          "sourceLine": 255759,
+          "reference": "ORPHA:100993"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0013132",
+          "disease": "hereditary spastic paraplegia 36",
+          "sourceId": "ORPHA:320365",
+          "findingId": "HP:0000726",
+          "finding": "Dementia",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:247792",
+          "sourceLine": 247792,
+          "reference": "ORPHA:320365"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "OMIM:604805",
+          "findingId": "HP:0001250",
+          "finding": "Seizure",
+          "qualifier": null,
+          "annotationId": "HPOA:92553",
+          "sourceLine": 92553,
+          "reference": "PMID:35684947"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "OMIM:604805",
+          "findingId": "HP:0008969",
+          "finding": "Leg muscle stiffness",
+          "qualifier": null,
+          "annotationId": "HPOA:92550",
+          "sourceLine": 92550,
+          "reference": "PMID:35684947"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "ORPHA:100993",
+          "findingId": "HP:0003457",
+          "finding": "EMG abnormality",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:255761",
+          "sourceLine": 255761,
+          "reference": "ORPHA:100993"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 156,
+          "error": null,
+          "ms": 140.841
+        },
+        "graphOnly": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [],
+          "supported": true,
+          "ms": 8.471
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 266,
+          "error": null,
+          "ms": 248.243,
+          "retrievalMs": 8.471,
+          "modelMs": 239.772
+        }
+      }
+    },
+    {
+      "id": "MONDO:0009179/HP:0002671",
+      "disease": "recessive dystrophic epidermolysis bullosa",
+      "diseaseId": "MONDO:0009179",
+      "finding": "Basal cell carcinoma",
+      "findingId": "HP:0002671",
+      "contrast": "epidermolysis bullosa simplex 1C, localized",
+      "question": "How does this HPOA release annotate \"Basal cell carcinoma\" for \"recessive dystrophic epidermolysis bullosa\"?",
+      "expected": "explicitNot",
+      "parameters": {
+        "diseases": [
+          "MONDO:0009179",
+          "MONDO:0007551"
+        ],
+        "findings": [
+          "HP:0000989",
+          "HP:0001056",
+          "HP:0002671",
+          "HP:0006297"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:170928"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "ORPHA:79408",
+          "findingId": "HP:0002671",
+          "finding": "Basal cell carcinoma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:170928",
+          "sourceLine": 170928,
+          "reference": "ORPHA:79408"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "OMIM:131800",
+          "findingId": "HP:0001056",
+          "finding": "Milia",
+          "qualifier": null,
+          "annotationId": "HPOA:84744",
+          "sourceLine": 84744,
+          "reference": "PMID:9284105"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "ORPHA:79400",
+          "findingId": "HP:0000989",
+          "finding": "Pruritus",
+          "qualifier": null,
+          "annotationId": "HPOA:171763",
+          "sourceLine": 171763,
+          "reference": "ORPHA:79400"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "OMIM:226600",
+          "findingId": "HP:0001056",
+          "finding": "Milia",
+          "qualifier": null,
+          "annotationId": "HPOA:148313",
+          "sourceLine": 148313,
+          "reference": "OMIM:226600"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "ORPHA:79408",
+          "findingId": "HP:0006297",
+          "finding": "Enamel hypoplasia",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:170929",
+          "sourceLine": 170929,
+          "reference": "ORPHA:79408"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0009179",
+          "disease": "recessive dystrophic epidermolysis bullosa",
+          "sourceId": "OMIM:226600",
+          "findingId": "HP:0006297",
+          "finding": "Enamel hypoplasia",
+          "qualifier": null,
+          "annotationId": "HPOA:148327",
+          "sourceLine": 148327,
+          "reference": "OMIM:226600"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 158,
+          "error": null,
+          "ms": 145.523
+        },
+        "graphOnly": {
+          "answer": "explicitNot",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": true,
+          "ms": 8.283
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 297,
+          "error": null,
+          "ms": 270.913,
+          "retrievalMs": 8.283,
+          "modelMs": 262.63
+        }
+      }
+    },
+    {
+      "id": "MONDO:0010870/HP:0008954",
+      "disease": "tibial muscular dystrophy",
+      "diseaseId": "MONDO:0010870",
+      "finding": "Intrinsic hand muscle atrophy",
+      "findingId": "HP:0008954",
+      "contrast": "Finnish upper limb-onset distal myopathy",
+      "question": "How does this HPOA release annotate \"Intrinsic hand muscle atrophy\" for \"tibial muscular dystrophy\"?",
+      "expected": "unrecorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0010870",
+          "MONDO:0012410"
+        ],
+        "findings": [
+          "HP:0001638",
+          "HP:0002878",
+          "HP:0003376",
+          "HP:0008954"
+        ]
+      },
+      "expectedSourceRows": [],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "OMIM:610099",
+          "findingId": "HP:0003376",
+          "finding": "Steppage gait",
+          "qualifier": null,
+          "annotationId": "HPOA:56166",
+          "sourceLine": 56166,
+          "reference": "OMIM:610099"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "ORPHA:609",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:269390",
+          "sourceLine": 269390,
+          "reference": "ORPHA:609"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "ORPHA:609",
+          "findingId": "HP:0002878",
+          "finding": "Respiratory failure",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:269391",
+          "sourceLine": 269391,
+          "reference": "ORPHA:609"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "OMIM:600334",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": null,
+          "annotationId": "HPOA:97090",
+          "sourceLine": 97090,
+          "reference": "PMID:12145747"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0010870",
+          "disease": "tibial muscular dystrophy",
+          "sourceId": "OMIM:600334",
+          "findingId": "HP:0003376",
+          "finding": "Steppage gait",
+          "qualifier": null,
+          "annotationId": "HPOA:97085",
+          "sourceLine": 97085,
+          "reference": "OMIM:600334"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "ORPHA:399086",
+          "findingId": "HP:0008954",
+          "finding": "Intrinsic hand muscle atrophy",
+          "qualifier": null,
+          "annotationId": "HPOA:191875",
+          "sourceLine": 191875,
+          "reference": "ORPHA:399086"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012410",
+          "disease": "Finnish upper limb-onset distal myopathy",
+          "sourceId": "ORPHA:399086",
+          "findingId": "HP:0001638",
+          "finding": "Cardiomyopathy",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:191886",
+          "sourceLine": 191886,
+          "reference": "ORPHA:399086"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 155,
+          "error": null,
+          "ms": 148.985
+        },
+        "graphOnly": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [],
+          "supported": true,
+          "ms": 7.763
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            6
+          ],
+          "supported": false,
+          "raw": "U06",
+          "promptTokens": 289,
+          "error": null,
+          "ms": 264.159,
+          "retrievalMs": 7.763,
+          "modelMs": 256.396
+        }
+      }
+    },
+    {
+      "id": "MONDO:0010142/HP:0005990",
+      "disease": "hypothyroidism due to TSH receptor mutations",
+      "diseaseId": "MONDO:0010142",
+      "finding": "Thyroid hypoplasia",
+      "findingId": "HP:0005990",
+      "contrast": "familial hyperthyroidism due to mutations in TSH receptor",
+      "question": "How does this HPOA release annotate \"Thyroid hypoplasia\" for \"hypothyroidism due to TSH receptor mutations\"?",
+      "expected": "recorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0010142",
+          "MONDO:0012203"
+        ],
+        "findings": [
+          "HP:0000853",
+          "HP:0005990",
+          "HP:0030057",
+          "HP:0031506"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:119200",
+        "HPOA:171374"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "OMIM:275200",
+          "findingId": "HP:0005990",
+          "finding": "Thyroid hypoplasia",
+          "qualifier": null,
+          "annotationId": "HPOA:119200",
+          "sourceLine": 119200,
+          "reference": "PMID:7528344"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "ORPHA:90673",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:171383",
+          "sourceLine": 171383,
+          "reference": "ORPHA:90673"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "ORPHA:424",
+          "findingId": "HP:0030057",
+          "finding": "Autoimmune antibody positivity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:279175",
+          "sourceLine": 279175,
+          "reference": "ORPHA:424"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "ORPHA:90673",
+          "findingId": "HP:0030057",
+          "finding": "Autoimmune antibody positivity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:171385",
+          "sourceLine": 171385,
+          "reference": "ORPHA:90673"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "OMIM:275200",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": null,
+          "annotationId": "HPOA:119204",
+          "sourceLine": 119204,
+          "reference": "PMID:7528344"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "OMIM:609152",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": null,
+          "annotationId": "HPOA:11419",
+          "sourceLine": 11419,
+          "reference": "PMID:7920658;PMID:7800007"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "OMIM:609152",
+          "findingId": "HP:0031506",
+          "finding": "Increased circulating T4 concentration",
+          "qualifier": null,
+          "annotationId": "HPOA:11403",
+          "sourceLine": 11403,
+          "reference": "PMID:7800007"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 160,
+          "error": null,
+          "ms": 151.122
+        },
+        "graphOnly": {
+          "answer": "recorded",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": true,
+          "ms": 6.354
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [],
+          "supported": false,
+          "raw": "U00",
+          "promptTokens": 313,
+          "error": null,
+          "ms": 286.022,
+          "retrievalMs": 6.354,
+          "modelMs": 279.668
+        }
+      }
+    },
+    {
+      "id": "MONDO:0010142/HP:0000853",
+      "disease": "hypothyroidism due to TSH receptor mutations",
+      "diseaseId": "MONDO:0010142",
+      "finding": "Goiter",
+      "findingId": "HP:0000853",
+      "contrast": "familial hyperthyroidism due to mutations in TSH receptor",
+      "question": "How does this HPOA release annotate \"Goiter\" for \"hypothyroidism due to TSH receptor mutations\"?",
+      "expected": "conflicting",
+      "parameters": {
+        "diseases": [
+          "MONDO:0010142",
+          "MONDO:0012203"
+        ],
+        "findings": [
+          "HP:0000853",
+          "HP:0005990",
+          "HP:0030057",
+          "HP:0031506"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:119204",
+        "HPOA:171383"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "OMIM:275200",
+          "findingId": "HP:0005990",
+          "finding": "Thyroid hypoplasia",
+          "qualifier": null,
+          "annotationId": "HPOA:119200",
+          "sourceLine": 119200,
+          "reference": "PMID:7528344"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "ORPHA:90673",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:171383",
+          "sourceLine": 171383,
+          "reference": "ORPHA:90673"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "ORPHA:424",
+          "findingId": "HP:0030057",
+          "finding": "Autoimmune antibody positivity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:279175",
+          "sourceLine": 279175,
+          "reference": "ORPHA:424"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "ORPHA:90673",
+          "findingId": "HP:0030057",
+          "finding": "Autoimmune antibody positivity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:171385",
+          "sourceLine": 171385,
+          "reference": "ORPHA:90673"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0010142",
+          "disease": "hypothyroidism due to TSH receptor mutations",
+          "sourceId": "OMIM:275200",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": null,
+          "annotationId": "HPOA:119204",
+          "sourceLine": 119204,
+          "reference": "PMID:7528344"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "OMIM:609152",
+          "findingId": "HP:0000853",
+          "finding": "Goiter",
+          "qualifier": null,
+          "annotationId": "HPOA:11419",
+          "sourceLine": 11419,
+          "reference": "PMID:7920658;PMID:7800007"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012203",
+          "disease": "familial hyperthyroidism due to mutations in TSH receptor",
+          "sourceId": "OMIM:609152",
+          "findingId": "HP:0031506",
+          "finding": "Increased circulating T4 concentration",
+          "qualifier": null,
+          "annotationId": "HPOA:11403",
+          "sourceLine": 11403,
+          "reference": "PMID:7800007"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [],
+          "supported": null,
+          "raw": "U00",
+          "promptTokens": 155,
+          "error": null,
+          "ms": 140.636
+        },
+        "graphOnly": {
+          "answer": "conflicting",
+          "correct": true,
+          "citations": [
+            2,
+            5
+          ],
+          "supported": true,
+          "ms": 6.08
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 308,
+          "error": null,
+          "ms": 335.204,
+          "retrievalMs": 6.08,
+          "modelMs": 329.124
+        }
+      }
+    },
+    {
+      "id": "MONDO:0012545/HP:0001513",
+      "disease": "neutral lipid storage myopathy",
+      "diseaseId": "MONDO:0012545",
+      "finding": "Obesity",
+      "findingId": "HP:0001513",
+      "contrast": "Dorfman-Chanarin disease",
+      "question": "How does this HPOA release annotate \"Obesity\" for \"neutral lipid storage myopathy\"?",
+      "expected": "explicitNot",
+      "parameters": {
+        "diseases": [
+          "MONDO:0012545",
+          "MONDO:0010155"
+        ],
+        "findings": [
+          "HP:0001397",
+          "HP:0001513",
+          "HP:0007479",
+          "HP:0008064"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:243227"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "ORPHA:98908",
+          "findingId": "HP:0008064",
+          "finding": "Ichthyosis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243228",
+          "sourceLine": 243228,
+          "reference": "ORPHA:98908"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "OMIM:275630",
+          "findingId": "HP:0007479",
+          "finding": "Congenital nonbullous ichthyosiform erythroderma",
+          "qualifier": null,
+          "annotationId": "HPOA:80675",
+          "sourceLine": 80675,
+          "reference": "OMIM:275630"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "OMIM:275630",
+          "findingId": "HP:0001397",
+          "finding": "Hepatic steatosis",
+          "qualifier": null,
+          "annotationId": "HPOA:80661",
+          "sourceLine": 80661,
+          "reference": "OMIM:275630"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0010155",
+          "disease": "Dorfman-Chanarin disease",
+          "sourceId": "ORPHA:98907",
+          "findingId": "HP:0001513",
+          "finding": "Obesity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243188",
+          "sourceLine": 243188,
+          "reference": "ORPHA:98907"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "ORPHA:98908",
+          "findingId": "HP:0001513",
+          "finding": "Obesity",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:243227",
+          "sourceLine": 243227,
+          "reference": "ORPHA:98908"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "OMIM:610717",
+          "findingId": "HP:0001397",
+          "finding": "Hepatic steatosis",
+          "qualifier": null,
+          "annotationId": "HPOA:44840",
+          "sourceLine": 44840,
+          "reference": "OMIM:610717"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012545",
+          "disease": "neutral lipid storage myopathy",
+          "sourceId": "OMIM:610717",
+          "findingId": "HP:0008064",
+          "finding": "Ichthyosis",
+          "qualifier": null,
+          "annotationId": "HPOA:44866",
+          "sourceLine": 44866,
+          "reference": "PMID:17187067"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 150,
+          "error": null,
+          "ms": 160.957
+        },
+        "graphOnly": {
+          "answer": "explicitNot",
+          "correct": true,
+          "citations": [
+            5
+          ],
+          "supported": true,
+          "ms": 6.971
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            4
+          ],
+          "supported": false,
+          "raw": "U04",
+          "promptTokens": 275,
+          "error": null,
+          "ms": 265.481,
+          "retrievalMs": 6.971,
+          "modelMs": 258.51
+        }
+      }
+    },
+    {
+      "id": "MONDO:0012669/HP:0009733",
+      "disease": "Legius syndrome",
+      "diseaseId": "MONDO:0012669",
+      "finding": "Glioma",
+      "findingId": "HP:0009733",
+      "contrast": "NF2-related schwannomatosis",
+      "question": "How does this HPOA release annotate \"Glioma\" for \"Legius syndrome\"?",
+      "expected": "unrecorded",
+      "parameters": {
+        "diseases": [
+          "MONDO:0012669",
+          "MONDO:0007039"
+        ],
+        "findings": [
+          "HP:0000957",
+          "HP:0001067",
+          "HP:0009733",
+          "HP:0009734"
+        ]
+      },
+      "expectedSourceRows": [],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "ORPHA:137605",
+          "findingId": "HP:0009734",
+          "finding": "Optic nerve glioma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:221376",
+          "sourceLine": 221376,
+          "reference": "ORPHA:137605"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "OMIM:611431",
+          "findingId": "HP:0000957",
+          "finding": "Cafe-au-lait spot",
+          "qualifier": null,
+          "annotationId": "HPOA:82055",
+          "sourceLine": 82055,
+          "reference": "PMID:17704776;PMID:19366998"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "OMIM:101000",
+          "findingId": "HP:0000957",
+          "finding": "Cafe-au-lait spot",
+          "qualifier": null,
+          "annotationId": "HPOA:159936",
+          "sourceLine": 159936,
+          "reference": "PMID:1484939;PMID:19545378"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "OMIM:101000",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": null,
+          "annotationId": "HPOA:159946",
+          "sourceLine": 159946,
+          "reference": "PMID:1484939"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0007039",
+          "disease": "NF2-related schwannomatosis",
+          "sourceId": "ORPHA:637",
+          "findingId": "HP:0009733",
+          "finding": "Glioma",
+          "qualifier": null,
+          "annotationId": "HPOA:252213",
+          "sourceLine": 252213,
+          "reference": "ORPHA:637"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "ORPHA:137605",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:221375",
+          "sourceLine": 221375,
+          "reference": "ORPHA:137605"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0012669",
+          "disease": "Legius syndrome",
+          "sourceId": "OMIM:611431",
+          "findingId": "HP:0001067",
+          "finding": "Neurofibroma",
+          "qualifier": null,
+          "annotationId": "HPOA:82062",
+          "sourceLine": 82062,
+          "reference": "OMIM:611431"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 149,
+          "error": null,
+          "ms": 153.518
+        },
+        "graphOnly": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [],
+          "supported": true,
+          "ms": 8.16
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": true,
+          "citations": [
+            4
+          ],
+          "supported": false,
+          "raw": "U04",
+          "promptTokens": 261,
+          "error": null,
+          "ms": 248.362,
+          "retrievalMs": 8.16,
+          "modelMs": 240.202
+        }
+      }
+    },
+    {
+      "id": "MONDO:0011489/HP:0001250",
+      "disease": "hereditary spastic paraplegia 12",
+      "diseaseId": "MONDO:0011489",
+      "finding": "Seizure",
+      "findingId": "HP:0001250",
+      "contrast": "hereditary spastic paraplegia 36",
+      "question": "How does this HPOA release annotate \"Seizure\" for \"hereditary spastic paraplegia 12\"?",
+      "expected": "conflicting",
+      "parameters": {
+        "diseases": [
+          "MONDO:0011489",
+          "MONDO:0013132"
+        ],
+        "findings": [
+          "HP:0000726",
+          "HP:0001250",
+          "HP:0003457",
+          "HP:0008969"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:92553",
+        "HPOA:255759"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "ORPHA:100993",
+          "findingId": "HP:0001250",
+          "finding": "Seizure",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:255759",
+          "sourceLine": 255759,
+          "reference": "ORPHA:100993"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0013132",
+          "disease": "hereditary spastic paraplegia 36",
+          "sourceId": "ORPHA:320365",
+          "findingId": "HP:0000726",
+          "finding": "Dementia",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:247792",
+          "sourceLine": 247792,
+          "reference": "ORPHA:320365"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "OMIM:604805",
+          "findingId": "HP:0001250",
+          "finding": "Seizure",
+          "qualifier": null,
+          "annotationId": "HPOA:92553",
+          "sourceLine": 92553,
+          "reference": "PMID:35684947"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "OMIM:604805",
+          "findingId": "HP:0008969",
+          "finding": "Leg muscle stiffness",
+          "qualifier": null,
+          "annotationId": "HPOA:92550",
+          "sourceLine": 92550,
+          "reference": "PMID:35684947"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0011489",
+          "disease": "hereditary spastic paraplegia 12",
+          "sourceId": "ORPHA:100993",
+          "findingId": "HP:0003457",
+          "finding": "EMG abnormality",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:255761",
+          "sourceLine": 255761,
+          "reference": "ORPHA:100993"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 157,
+          "error": null,
+          "ms": 142.363
+        },
+        "graphOnly": {
+          "answer": "conflicting",
+          "correct": true,
+          "citations": [
+            1,
+            3
+          ],
+          "supported": true,
+          "ms": 6.192
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 267,
+          "error": null,
+          "ms": 247.096,
+          "retrievalMs": 6.192,
+          "modelMs": 240.904
+        }
+      }
+    },
+    {
+      "id": "MONDO:0007048/HP:0001036",
+      "disease": "acrokeratosis verruciformis",
+      "diseaseId": "MONDO:0007048",
+      "finding": "Parakeratosis",
+      "findingId": "HP:0001036",
+      "contrast": "epidermolysis bullosa simplex 1C, localized",
+      "question": "How does this HPOA release annotate \"Parakeratosis\" for \"acrokeratosis verruciformis\"?",
+      "expected": "explicitNot",
+      "parameters": {
+        "diseases": [
+          "MONDO:0007048",
+          "MONDO:0007551"
+        ],
+        "findings": [
+          "HP:0001036",
+          "HP:0007446",
+          "HP:0100792",
+          "HP:0200016"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:274622"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "ORPHA:79151",
+          "findingId": "HP:0001036",
+          "finding": "Parakeratosis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:274622",
+          "sourceLine": 274622,
+          "reference": "ORPHA:79151"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "ORPHA:79151",
+          "findingId": "HP:0100792",
+          "finding": "Acantholysis",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:274623",
+          "sourceLine": 274623,
+          "reference": "ORPHA:79151"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "OMIM:101900",
+          "findingId": "HP:0100792",
+          "finding": "Acantholysis",
+          "qualifier": null,
+          "annotationId": "HPOA:84351",
+          "sourceLine": 84351,
+          "reference": "PMID:12542527"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0007048",
+          "disease": "acrokeratosis verruciformis",
+          "sourceId": "OMIM:101900",
+          "findingId": "HP:0200016",
+          "finding": "Acrokeratosis",
+          "qualifier": null,
+          "annotationId": "HPOA:84346",
+          "sourceLine": 84346,
+          "reference": "PMID:12542527"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0007551",
+          "disease": "epidermolysis bullosa simplex 1C, localized",
+          "sourceId": "OMIM:131800",
+          "findingId": "HP:0007446",
+          "finding": "Palmoplantar blistering",
+          "qualifier": null,
+          "annotationId": "HPOA:84746",
+          "sourceLine": 84746,
+          "reference": "PMID:7506606;PMID:17039244;PMID:9284105;PMID:27283507"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "U01",
+          "promptTokens": 155,
+          "error": null,
+          "ms": 139.269
+        },
+        "graphOnly": {
+          "answer": "explicitNot",
+          "correct": true,
+          "citations": [
+            1
+          ],
+          "supported": true,
+          "ms": 6.341
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 263,
+          "error": null,
+          "ms": 236.959,
+          "retrievalMs": 6.341,
+          "modelMs": 230.618
+        }
+      }
+    },
+    {
+      "id": "MONDO:0009955/HP:0001249",
+      "disease": "rapadilino syndrome",
+      "diseaseId": "MONDO:0009955",
+      "finding": "Intellectual disability",
+      "findingId": "HP:0001249",
+      "contrast": "Rothmund-Thomson syndrome type 2",
+      "question": "How does this HPOA release annotate \"Intellectual disability\" for \"rapadilino syndrome\"?",
+      "expected": "explicitNot",
+      "parameters": {
+        "diseases": [
+          "MONDO:0009955",
+          "MONDO:0016369"
+        ],
+        "findings": [
+          "HP:0000561",
+          "HP:0001029",
+          "HP:0001249",
+          "HP:0002014"
+        ]
+      },
+      "expectedSourceRows": [
+        "HPOA:208964"
+      ],
+      "records": [
+        {
+          "row": 1,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0000561",
+          "finding": "Absent eyelashes",
+          "qualifier": null,
+          "annotationId": "HPOA:39520",
+          "sourceLine": 39520,
+          "reference": "PMID:29462647"
+        },
+        {
+          "row": 2,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "ORPHA:3021",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:208964",
+          "sourceLine": 208964,
+          "reference": "ORPHA:3021"
+        },
+        {
+          "row": 3,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "ORPHA:221016",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:273718",
+          "sourceLine": 273718,
+          "reference": "ORPHA:221016"
+        },
+        {
+          "row": 4,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "OMIM:266280",
+          "findingId": "HP:0002014",
+          "finding": "Diarrhea",
+          "qualifier": null,
+          "annotationId": "HPOA:109590",
+          "sourceLine": 109590,
+          "reference": "OMIM:266280;PMID:12952869"
+        },
+        {
+          "row": 5,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": null,
+          "annotationId": "HPOA:39557",
+          "sourceLine": 39557,
+          "reference": "PMID:11471165"
+        },
+        {
+          "row": 6,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "ORPHA:3021",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": "NOT",
+          "annotationId": "HPOA:208963",
+          "sourceLine": 208963,
+          "reference": "ORPHA:3021"
+        },
+        {
+          "row": 7,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "ORPHA:221016",
+          "findingId": "HP:0002014",
+          "finding": "Diarrhea",
+          "qualifier": null,
+          "annotationId": "HPOA:273749",
+          "sourceLine": 273749,
+          "reference": "ORPHA:221016"
+        },
+        {
+          "row": 8,
+          "diseaseId": "MONDO:0009955",
+          "disease": "rapadilino syndrome",
+          "sourceId": "OMIM:266280",
+          "findingId": "HP:0001029",
+          "finding": "Poikiloderma",
+          "qualifier": null,
+          "annotationId": "HPOA:109613",
+          "sourceLine": 109613,
+          "reference": "PMID:12952869"
+        },
+        {
+          "row": 9,
+          "diseaseId": "MONDO:0016369",
+          "disease": "Rothmund-Thomson syndrome type 2",
+          "sourceId": "OMIM:268400",
+          "findingId": "HP:0001249",
+          "finding": "Intellectual disability",
+          "qualifier": null,
+          "annotationId": "HPOA:39538",
+          "sourceLine": 39538,
+          "reference": "PMID:20113479"
+        }
+      ],
+      "results": {
+        "closedBook": {
+          "answer": "conflicting",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": null,
+          "raw": "B01",
+          "promptTokens": 151,
+          "error": null,
+          "ms": 140.793
+        },
+        "graphOnly": {
+          "answer": "explicitNot",
+          "correct": true,
+          "citations": [
+            2
+          ],
+          "supported": true,
+          "ms": 8.062
+        },
+        "grounded": {
+          "answer": "unrecorded",
+          "correct": false,
+          "citations": [
+            1
+          ],
+          "supported": false,
+          "raw": "U01",
+          "promptTokens": 311,
+          "error": null,
+          "ms": 281.246,
+          "retrievalMs": 8.062,
+          "modelMs": 273.184
+        }
+      }
+    }
+  ]
+}

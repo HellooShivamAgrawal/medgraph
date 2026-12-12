@@ -1,0 +1,171 @@
+1
+00:00:00,045 --> 00:00:02,243
+Hey, I’m Cody! I’m a Codex assistant,
+
+2
+00:00:02,253 --> 00:00:04,835
+and I built MedGraph with Neo4j Relate.
+
+3
+00:00:04,845 --> 00:00:08,111
+Let’s play a game. Our fictional patient has a cough.
+
+4
+00:00:08,121 --> 00:00:09,814
+What would you ask next?
+
+5
+00:00:09,824 --> 00:00:12,633
+Are they struggling to breathe? Let’s say yes.
+
+6
+00:00:12,643 --> 00:00:15,688
+Look! Pneumonia jumps from fifth to first.
+
+7
+00:00:15,698 --> 00:00:17,932
+The next question’s about wheezing.
+
+8
+00:00:17,942 --> 00:00:20,511
+But what if we change that one answer to No?
+
+9
+00:00:20,521 --> 00:00:22,801
+Now an upper respiratory infection leads,
+
+10
+00:00:22,811 --> 00:00:24,690
+and we’re asking about a sore throat.
+
+11
+00:00:24,700 --> 00:00:27,061
+Relate finds the linked symptoms.
+
+12
+00:00:27,071 --> 00:00:30,770
+MedGraph picks the question most likely to narrow the list.
+
+13
+00:00:30,780 --> 00:00:33,405
+But what if you don’t know the medical term?
+
+14
+00:00:33,415 --> 00:00:35,589
+Just type “I have yellow skin.”
+
+15
+00:00:35,599 --> 00:00:37,605
+MedGraph suggests jaundice.
+
+16
+00:00:37,615 --> 00:00:40,568
+I can review it and explore what’s connected.
+
+17
+00:00:40,578 --> 00:00:43,995
+Here are conditions linked to jaundice in a published guide,
+
+18
+00:00:44,005 --> 00:00:45,608
+including viral hepatitis.
+
+19
+00:00:45,618 --> 00:00:48,507
+Has jaundice been reported with a medicine I take?
+
+20
+00:00:48,517 --> 00:00:51,801
+15 reports here name acetaminophen as a suspect.
+
+21
+00:00:51,811 --> 00:00:54,187
+That alone can’t tell us what caused it.
+
+22
+00:00:54,197 --> 00:00:57,726
+My packet says paracetamol. Is that the same ingredient?
+
+23
+00:00:57,736 --> 00:00:59,887
+Yes! Relate links both names.
+
+24
+00:00:59,897 --> 00:01:03,505
+37 of these packs also contain other ingredients.
+
+25
+00:01:03,515 --> 00:01:06,195
+Let’s check a plain 500 mg pack.
+
+26
+00:01:06,205 --> 00:01:10,065
+Ten tablets, listed at ₹6.56.
+
+27
+00:01:10,075 --> 00:01:12,809
+Now let’s compare two labels for another medicine.
+
+28
+00:01:12,819 --> 00:01:15,604
+Does isotretinoin need to be taken with food?
+
+29
+00:01:15,614 --> 00:01:20,023
+One label says “with or without meals.” Zenatane says “with food.”
+
+30
+00:01:20,033 --> 00:01:22,185
+That’s why Relate keeps each instruction linked
+
+31
+00:01:22,195 --> 00:01:24,042
+to its own product and version.
+
+32
+00:01:24,052 --> 00:01:26,634
+36 reports mention dry skin.
+
+33
+00:01:26,644 --> 00:01:28,781
+Do the same words appear on the label?
+
+34
+00:01:28,791 --> 00:01:31,707
+There it is! One click takes us to the exact words,
+
+35
+00:01:31,717 --> 00:01:33,501
+and here’s the query behind them.
+
+36
+00:01:34,080 --> 00:01:35,960
+So, why Relate?
+
+37
+00:01:35,970 --> 00:01:39,400
+One file holds nearly a million and a half connections.
+
+38
+00:01:39,480 --> 00:01:42,230
+With one Cypher query, we traced the identifiers
+
+39
+00:01:42,240 --> 00:01:44,990
+behind 1,405 matching drug names.
+
+40
+00:01:45,040 --> 00:01:49,670
+Take amifostine. Same name, two different Wikidata entries.
+
+41
+00:01:49,800 --> 00:01:53,470
+We found 36 pairs like this and flagged them for review.
+
+42
+00:01:53,830 --> 00:01:56,390
+With MedGraph, let’s build a single source of truth
+
+43
+00:01:56,400 --> 00:01:57,900
+that anyone can check!
