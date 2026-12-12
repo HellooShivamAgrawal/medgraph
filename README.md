@@ -17,19 +17,38 @@
 - **[Start an interview](https://medgraph-relate.netlify.app/?view=interview).** Answer **Yes** twice. Change the second reply to **No** and watch the next question switch from wheezing to sore throat.
 - **[Review a case note](https://medgraph-relate.netlify.app/?view=case).** Choose **Dark urine and back pain**. Confirm the findings, select **Not sure**, then compare fever. One record lists it, one explicitly marks it absent, and one says nothing.
 
-The [research edition](docs/research-build.md) adds medicine catalogs and labels. [Compare two ten-tablet packs](docs/DEMO.md#compare-pack-prices) listed at ₹18.75 and ₹30.94. Matching ingredients and strengths alone cannot establish interchangeability.
+The [research edition](#run-locally) adds medicine catalogs and labels. [Compare two ten-tablet packs](docs/DEMO.md#compare-pack-prices) listed at ₹18.75 and ₹30.94. Matching ingredients and strengths alone cannot establish interchangeability.
 
 ## Run locally
 
-With Python 3.9+, Node.js 20+, curl and OpenSSH installed, run
+| Choose a graph | What you can explore | Get the file |
+| --- | --- | --- |
+| **Starter · ~10 MB** | Case notes, interviews and citation checks · 83,966 nodes | [Included in the repo](starter/medgraph.rl) · Same graph as the live demo |
+| **Research · ~100 MB** | Everything in Starter plus medicine prices, labels and safety reports · 293,529 nodes | [Download medicine-demo.rl from Google Drive](https://drive.google.com/file/d/1syqbs1fPw4ZKJCuEHovW2GzocpiWqfw-/view?usp=sharing) |
+
+With Git, Python 3.9+, Node.js 20+, curl and OpenSSH installed, clone the repo once.
 
 ```sh
 git clone https://github.com/HellooShivamAgrawal/medgraph.git
 cd medgraph
+```
+
+**Starter** runs with the included graph.
+
+```sh
 python3 scripts/start.py
 ```
 
-[Open MedGraph locally](http://127.0.0.1:4178/). Relate’s **single-file mode** keeps the graph and its source references together in [medgraph.rl](starter/medgraph.rl). After setup, you can replay the queries offline without an API key.
+**Research** — Save the [Drive download](https://drive.google.com/file/d/1syqbs1fPw4ZKJCuEHovW2GzocpiWqfw-/view?usp=sharing) as `~/Downloads/medicine-demo.rl`. Stop any running starter with Ctrl+C. The first command sets up Relate and checks the starter. The second opens the research graph.
+
+```sh
+python3 scripts/start.py --check
+MEDGRAPH_RESEARCH_BUNDLE="$HOME/Downloads/medicine-demo.rl" node demo/server.mjs
+```
+
+[Open MedGraph locally](http://127.0.0.1:4178/) · [Check the active graph](http://127.0.0.1:4178/api/replay) · [Research sources and reuse terms](docs/research-build.md)
+
+Relate’s **single-file mode** keeps each graph and its source references together. After setup, you can replay the queries offline without an API key.
 
 ## Guides
 

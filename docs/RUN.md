@@ -4,6 +4,8 @@
 
 ## Setup and run
 
+The commands below launch the **10 MB starter** used on Netlify. For medicine prices, labels and safety reports, [download and run the 100 MB research graph](../README.md#run-locally).
+
 Use Git, Python 3.9+, Node.js 20+, curl and OpenSSH with `ssh-keygen -Y verify`. Tested on Apple Silicon macOS.
 
 ```sh

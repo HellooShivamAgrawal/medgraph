@@ -1,5 +1,13 @@
 # Build the local research edition
 
+## Open the prebuilt graph
+
+For the **10 MB starter** or the **100 MB research graph**, follow the [README launch instructions](../README.md#run-locally). The [research download](https://drive.google.com/file/d/1syqbs1fPw4ZKJCuEHovW2GzocpiWqfw-/view?usp=sharing) already includes the expanded graph. You can skip the build steps below.
+
+To verify the download, run `shasum -a 256 "$HOME/Downloads/medicine-demo.rl"`. The expected SHA-256 is `de9e1b4f957bf919a0a65be62ebf591349374f29c08e778a606b2531c866053b`. After launch, [check the active graph](http://127.0.0.1:4178/api/replay) for the same hash and `"starter":false`.
+
+## Rebuild from source
+
 For the quickest way to explore the graph, run `python3 scripts/start.py` from the repository root. It checks and opens the included [starter file](../starter/medgraph.rl). It can download the Relate executable on first use. The [starter source notes](../starter/SOURCES.md) describe its contents and separate rebuild procedure.
 
 Use the research build for medicine labels, catalog and reporting data, clinical publications, coding examples and the optional model features in [Case notes](case-workspace.md). Basic note review and source comparisons run in the starter. The extra sources require local downloads. **A fresh build depends on access to the exact pinned releases.** Some publishers replace files at the same URL.
